@@ -1,0 +1,191 @@
+{
+ "target": "clean",
+ "checks": [
+  {
+   "id": "C-01",
+   "entity": "customers",
+   "check": "Documents in collection",
+   "count": 300
+  },
+  {
+   "id": "C-02",
+   "entity": "customers",
+   "check": "Duplicate customer records (extra copies sharing a normalised e-mail)",
+   "count": 0
+  },
+  {
+   "id": "C-03",
+   "entity": "customers",
+   "check": "E-mail missing or blank",
+   "count": 6
+  },
+  {
+   "id": "C-04",
+   "entity": "customers",
+   "check": "City missing or blank",
+   "count": 0
+  },
+  {
+   "id": "C-05",
+   "entity": "customers",
+   "check": "City present but not a canonical spelling",
+   "count": 0
+  },
+  {
+   "id": "C-06",
+   "entity": "customers",
+   "check": "Segment not in {Regular, Premium}",
+   "count": 0
+  },
+  {
+   "id": "C-07",
+   "entity": "customers",
+   "check": "joined_on not stored as a BSON date",
+   "count": 0
+  },
+  {
+   "id": "C-08",
+   "entity": "customers",
+   "check": "joined_on later than the customer's first order",
+   "count": 0
+  },
+  {
+   "id": "C-09",
+   "entity": "customers",
+   "check": "City holds the placeholder 'Unknown' (legal, flags a missing city)",
+   "count": 10
+  },
+  {
+   "id": "O-01",
+   "entity": "orders",
+   "check": "Documents in collection",
+   "count": 1479
+  },
+  {
+   "id": "O-02",
+   "entity": "orders",
+   "check": "Duplicate orders (extra copies: same customer, date, items, amount)",
+   "count": 0
+  },
+  {
+   "id": "O-03",
+   "entity": "orders",
+   "check": "order_date not stored as a BSON date",
+   "count": 0
+  },
+  {
+   "id": "O-04",
+   "entity": "orders",
+   "check": "order_date outside 2025-01-01..2026-11-30 (or unparseable)",
+   "count": 0
+  },
+  {
+   "id": "O-05",
+   "entity": "orders",
+   "check": "Status not in the allowed list",
+   "count": 0
+  },
+  {
+   "id": "O-06",
+   "entity": "orders",
+   "check": "Payment method present but not canonical",
+   "count": 0
+  },
+  {
+   "id": "O-07",
+   "entity": "orders",
+   "check": "Payment method missing or blank",
+   "count": 0
+  },
+  {
+   "id": "O-08",
+   "entity": "orders",
+   "check": "ship_city missing or blank",
+   "count": 0
+  },
+  {
+   "id": "O-09",
+   "entity": "orders",
+   "check": "ship_city present but not canonical",
+   "count": 0
+  },
+  {
+   "id": "O-10",
+   "entity": "orders",
+   "check": "Orders with an item quantity stored as text",
+   "count": 0
+  },
+  {
+   "id": "O-11",
+   "entity": "orders",
+   "check": "Orders with an item quantity <= 0",
+   "count": 0
+  },
+  {
+   "id": "O-12",
+   "entity": "orders",
+   "check": "customer_id with no matching customer (broken reference)",
+   "count": 0
+  },
+  {
+   "id": "O-13",
+   "entity": "orders",
+   "check": "Orders with an item whose product_id has no matching product",
+   "count": 0
+  },
+  {
+   "id": "O-14",
+   "entity": "orders",
+   "check": "amount_inr != sum(qty x unit_price) - discount (orders with positive quantities)",
+   "count": 0
+  },
+  {
+   "id": "O-15",
+   "entity": "orders",
+   "check": "Payment method holds the placeholder 'Unknown' (legal, flags a missing method)",
+   "count": 10
+  },
+  {
+   "id": "P-01",
+   "entity": "products",
+   "check": "Documents in collection",
+   "count": 60
+  },
+  {
+   "id": "P-02",
+   "entity": "products",
+   "check": "Category not a canonical spelling",
+   "count": 0
+  },
+  {
+   "id": "P-03",
+   "entity": "products",
+   "check": "price_inr stored as text",
+   "count": 0
+  },
+  {
+   "id": "P-04",
+   "entity": "products",
+   "check": "price_inr <= 0 or not numeric",
+   "count": 0
+  },
+  {
+   "id": "P-05",
+   "entity": "products",
+   "check": "stock stored as text",
+   "count": 0
+  },
+  {
+   "id": "P-06",
+   "entity": "products",
+   "check": "Author missing (legal: anthologies / unknown)",
+   "count": 4
+  },
+  {
+   "id": "P-07",
+   "entity": "products",
+   "check": "Duplicate products (same title + author)",
+   "count": 0
+  }
+ ]
+}

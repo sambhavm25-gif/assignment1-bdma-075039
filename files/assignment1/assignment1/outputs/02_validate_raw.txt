@@ -1,0 +1,32 @@
+Data-quality checks on the RAW collections (raw_customers, raw_products, raw_orders)
+C-01    312  Documents in collection
+C-02     12  Duplicate customer records (extra copies sharing a normalised e-mail)
+C-03      6  E-mail missing or blank
+C-04     10  City missing or blank
+C-05     32  City present but not a canonical spelling
+C-06     42  Segment not in {Regular, Premium}
+C-07    312  joined_on not stored as a BSON date
+C-08      5  joined_on later than the customer's first order
+C-09      0  City holds the placeholder 'Unknown' (legal, flags a missing city)
+O-01   1515  Documents in collection
+O-02     15  Duplicate orders (extra copies: same customer, date, items, amount)
+O-03   1515  order_date not stored as a BSON date
+O-04      6  order_date outside 2025-01-01..2026-11-30 (or unparseable)
+O-05    123  Status not in the allowed list
+O-06     75  Payment method present but not canonical
+O-07     10  Payment method missing or blank
+O-08     14  ship_city missing or blank
+O-09     76  ship_city present but not canonical
+O-10     20  Orders with an item quantity stored as text
+O-11      7  Orders with an item quantity <= 0
+O-12      9  customer_id with no matching customer (broken reference)
+O-13      5  Orders with an item whose product_id has no matching product
+O-14     10  amount_inr != sum(qty x unit_price) - discount (orders with positive quantities)
+O-15      0  Payment method holds the placeholder 'Unknown' (legal, flags a missing method)
+P-01     60  Documents in collection
+P-02     14  Category not a canonical spelling
+P-03      6  price_inr stored as text
+P-04      2  price_inr <= 0 or not numeric
+P-05      4  stock stored as text
+P-06      4  Author missing (legal: anthologies / unknown)
+P-07      0  Duplicate products (same title + author)

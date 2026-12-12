@@ -1,0 +1,227 @@
+{
+ "seed": 20261212,
+ "note": "Counts of problems injected into the RAW copy. Used only to reconcile the cleaning log.",
+ "duplicate_customers": {
+  "count": 12,
+  "duplicate_id_to_original_id": {
+   "C0301": "C0075",
+   "C0302": "C0264",
+   "C0303": "C0039",
+   "C0304": "C0205",
+   "C0305": "C0160",
+   "C0306": "C0112",
+   "C0307": "C0134",
+   "C0308": "C0282",
+   "C0309": "C0265",
+   "C0310": "C0259",
+   "C0311": "C0162",
+   "C0312": "C0227"
+  },
+  "orders_pointing_at_duplicate_ids": 24
+ },
+ "orders": {
+  "duplicate_orders": {
+   "count": 15,
+   "duplicate_id_to_original_id": {
+    "O01501": "O00115",
+    "O01502": "O00607",
+    "O01503": "O01274",
+    "O01504": "O01415",
+    "O01505": "O01157",
+    "O01506": "O00072",
+    "O01507": "O00249",
+    "O01508": "O00049",
+    "O01509": "O01412",
+    "O01510": "O01213",
+    "O01511": "O00747",
+    "O01512": "O01220",
+    "O01513": "O00036",
+    "O01514": "O00125",
+    "O01515": "O01361"
+   }
+  },
+  "orphan_customer_ref": [
+   "O00133",
+   "O00136",
+   "O00197",
+   "O00383",
+   "O00574",
+   "O00709",
+   "O00751",
+   "O01204",
+   "O01276"
+  ],
+  "orphan_product_ref": [
+   "O00191",
+   "O00246",
+   "O00506",
+   "O00553",
+   "O01240"
+  ],
+  "non_positive_qty": [
+   "O00074",
+   "O00239",
+   "O00573",
+   "O00732",
+   "O00806",
+   "O00870",
+   "O00926"
+  ],
+  "year_typo_2026_to_2062": [
+   "O00353",
+   "O00382",
+   "O00505",
+   "O00880",
+   "O01073",
+   "O01223"
+  ],
+  "wrong_amount": [
+   "O00101",
+   "O00575",
+   "O00625",
+   "O00754",
+   "O00944",
+   "O01018",
+   "O01065",
+   "O01092",
+   "O01128",
+   "O01470"
+  ],
+  "qty_stored_as_text": [
+   "O00006",
+   "O00012",
+   "O00157",
+   "O00202",
+   "O00236",
+   "O00288",
+   "O00675",
+   "O00687",
+   "O00694",
+   "O00731",
+   "O00792",
+   "O01119",
+   "O01136",
+   "O01174",
+   "O01260",
+   "O01270",
+   "O01279",
+   "O01457",
+   "O01464",
+   "O01469"
+  ],
+  "missing_payment_method": [
+   "O00070",
+   "O00111",
+   "O00242",
+   "O00504",
+   "O00590",
+   "O00899",
+   "O00985",
+   "O01244",
+   "O01264",
+   "O01439"
+  ],
+  "missing_ship_city": [
+   "O00104",
+   "O00117",
+   "O00302",
+   "O00364",
+   "O00452",
+   "O00498",
+   "O00551",
+   "O01027",
+   "O01134",
+   "O01333",
+   "O01365",
+   "O01402",
+   "O01422",
+   "O01489"
+  ],
+  "expected_quarantined": [
+   "O00074",
+   "O00133",
+   "O00136",
+   "O00191",
+   "O00197",
+   "O00239",
+   "O00246",
+   "O00383",
+   "O00506",
+   "O00553",
+   "O00573",
+   "O00574",
+   "O00709",
+   "O00732",
+   "O00751",
+   "O00806",
+   "O00870",
+   "O00926",
+   "O01204",
+   "O01240",
+   "O01276"
+  ]
+ },
+ "customers_joined_after_first_order": [
+  "C0019",
+  "C0261",
+  "C0266",
+  "C0268",
+  "C0280"
+ ],
+ "products": {
+  "category_variants": [
+   "P004",
+   "P005",
+   "P008",
+   "P013",
+   "P024",
+   "P025",
+   "P029",
+   "P038",
+   "P044",
+   "P045",
+   "P047",
+   "P053",
+   "P056",
+   "P058"
+  ],
+  "price_stored_as_text": [
+   "P006",
+   "P009",
+   "P010",
+   "P034",
+   "P043",
+   "P060"
+  ],
+  "negative_price": [
+   "P011",
+   "P033"
+  ],
+  "stock_stored_as_text": [
+   "P017",
+   "P023",
+   "P037",
+   "P040"
+  ],
+  "missing_author": [
+   "P002",
+   "P016",
+   "P021",
+   "P048"
+  ]
+ },
+ "noise_counts_in_raw": {
+  "customers_city_non_canonical": 32,
+  "customers_segment_non_canonical": 42,
+  "customers_email_missing": 6,
+  "customers_city_missing": 10,
+  "orders_status_non_canonical": 123,
+  "orders_method_non_canonical": 75,
+  "orders_ship_city_non_canonical": 76
+ },
+ "raw_row_counts": {
+  "customers": 312,
+  "products": 60,
+  "orders": 1515
+ }
+}

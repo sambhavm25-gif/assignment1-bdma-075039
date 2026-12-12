@@ -1,0 +1,9 @@
+2026-12-12T17:10:57.035+0000	connected to: mongodb://127.0.0.1:27017
+2026-12-12T17:10:57.036+0000	dropping: bdma_a1.raw_customers
+2026-12-12T17:10:57.043+0000	312 document(s) imported successfully. 0 document(s) failed to import.
+2026-12-12T17:10:57.049+0000	connected to: mongodb://127.0.0.1:27017
+2026-12-12T17:10:57.049+0000	dropping: bdma_a1.raw_products
+2026-12-12T17:10:57.053+0000	60 document(s) imported successfully. 0 document(s) failed to import.
+2026-12-12T17:10:57.058+0000	connected to: mongodb://127.0.0.1:27017
+2026-12-12T17:10:57.058+0000	dropping: bdma_a1.raw_orders
+2026-12-12T17:10:57.098+0000	1515 document(s) imported successfully. 0 document(s) failed to import.
