@@ -1,9 +1,9 @@
 # BDMA Assignment 1 — MongoDB Basics \& Data Preparation
 
-**Name:** `Sambhav Mittal`  **Roll no.:** `<075039>`
-**Topic:** PageTurn, a fictional online bookstore (customers, books, orders) · MongoDB 7.0, database `bdma\_a1`
+Name: Sambhav Mittal  Roll no.: 075039
+Topic: PageTurn, a fictional online bookstore (customers, books, orders) · MongoDB 7.0, database `bdma\_a1`
 
-**AI use:** I used Claude (Anthropic) to help design the dataset, write the scripts and draft the documentation. I ran and reviewed everything and can explain it.
+AI use: I used Claude (Anthropic) to help design the dataset, write the scripts and draft the documentation. I ran and reviewed everything and can explain it.
 
 ## Files
 
