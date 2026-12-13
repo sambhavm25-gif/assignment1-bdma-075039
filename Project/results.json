@@ -1,0 +1,965 @@
+{
+"p1_branch": [
+{
+"branch_id": "BR006",
+"accts": 128.0,
+"inactive": 13.0,
+"dormant_bal": 1801975.1,
+"closed_bal": 821282.8,
+"total_bal": 23881089.9,
+"inactive_bal": 2623257.9,
+"inactive_share_pct": 11.0,
+"branch_name": "Jaipur Central"
+},
+{
+"branch_id": "BR003",
+"accts": 135.0,
+"inactive": 15.0,
+"dormant_bal": 1658689.1,
+"closed_bal": 875760.2,
+"total_bal": 23663635.7,
+"inactive_bal": 2534449.3,
+"inactive_share_pct": 10.7,
+"branch_name": "Dwarka"
+},
+{
+"branch_id": "BR007",
+"accts": 134.0,
+"inactive": 15.0,
+"dormant_bal": 1215015.7,
+"closed_bal": 943365.9,
+"total_bal": 21500307.4,
+"inactive_bal": 2158381.6,
+"inactive_share_pct": 10.0,
+"branch_name": "Mumbai Fort"
+},
+{
+"branch_id": "BR005",
+"accts": 119.0,
+"inactive": 10.0,
+"dormant_bal": 1468970.2,
+"closed_bal": 563221.1,
+"total_bal": 20209394.8,
+"inactive_bal": 2032191.3,
+"inactive_share_pct": 10.1,
+"branch_name": "Gurugram Cyber City"
+},
+{
+"branch_id": "BR010",
+"accts": 116.0,
+"inactive": 10.0,
+"dormant_bal": 1756747.2,
+"closed_bal": 259380.0,
+"total_bal": 19216396.7,
+"inactive_bal": 2016127.2,
+"inactive_share_pct": 10.5,
+"branch_name": "Chennai T Nagar"
+},
+{
+"branch_id": "BR009",
+"accts": 109.0,
+"inactive": 11.0,
+"dormant_bal": 1049391.8,
+"closed_bal": 958767.0,
+"total_bal": 20056960.5,
+"inactive_bal": 2008158.8,
+"inactive_share_pct": 10.0,
+"branch_name": "Bengaluru MG Road"
+},
+{
+"branch_id": "BR002",
+"accts": 123.0,
+"inactive": 11.0,
+"dormant_bal": 1850444.1,
+"closed_bal": 36056.8,
+"total_bal": 20279985.5,
+"inactive_bal": 1886500.9,
+"inactive_share_pct": 9.3,
+"branch_name": "Karol Bagh"
+},
+{
+"branch_id": "BR004",
+"accts": 116.0,
+"inactive": 7.0,
+"dormant_bal": 1125483.2,
+"closed_bal": 460620.7,
+"total_bal": 20925194.8,
+"inactive_bal": 1586103.9,
+"inactive_share_pct": 7.6,
+"branch_name": "Noida Sector 18"
+},
+{
+"branch_id": "BR001",
+"accts": 104.0,
+"inactive": 10.0,
+"dormant_bal": 872690.3,
+"closed_bal": 638694.0,
+"total_bal": 17132282.2,
+"inactive_bal": 1511384.2,
+"inactive_share_pct": 8.8,
+"branch_name": "Connaught Place"
+},
+{
+"branch_id": "BR008",
+"accts": 116.0,
+"inactive": 8.0,
+"dormant_bal": 328392.3,
+"closed_bal": 1018568.6,
+"total_bal": 20091255.0,
+"inactive_bal": 1346960.9,
+"inactive_share_pct": 6.7,
+"branch_name": "Pune Camp"
+}
+],
+"p1_tot": {
+"n": 110,
+"bal": 19703516.15,
+"all_bal": 206956502.57999998,
+"dormant_n": 76,
+"closed_n": 34,
+"closed_with_bal": 34
+},
+"p1_top20_share": 0.32783439467477987,
+"p1_top20": [
+{
+"account_id": "A000380",
+"branch_id": "BR006",
+"account_status": "dormant",
+"balance_inr": 349194.37
+},
+{
+"account_id": "A000459",
+"branch_id": "BR004",
+"account_status": "dormant",
+"balance_inr": 345937.51
+},
+{
+"account_id": "A000052",
+"branch_id": "BR006",
+"account_status": "closed",
+"balance_inr": 341472.56
+},
+{
+"account_id": "A000871",
+"branch_id": "BR010",
+"account_status": "dormant",
+"balance_inr": 336997.39
+},
+{
+"account_id": "A000952",
+"branch_id": "BR003",
+"account_status": "closed",
+"balance_inr": 334335.18
+},
+{
+"account_id": "A000636",
+"branch_id": "BR001",
+"account_status": "closed",
+"balance_inr": 328686.41
+},
+{
+"account_id": "A000586",
+"branch_id": "BR010",
+"account_status": "dormant",
+"balance_inr": 326622.45
+},
+{
+"account_id": "A000504",
+"branch_id": "BR002",
+"account_status": "dormant",
+"balance_inr": 325830.15
+},
+{
+"account_id": "A001153",
+"branch_id": "BR008",
+"account_status": "dormant",
+"balance_inr": 323406.74
+},
+{
+"account_id": "A000513",
+"branch_id": "BR006",
+"account_status": "dormant",
+"balance_inr": 323384.7
+}
+],
+"p1_n_for_50pct": 33,
+"p2_dist": {
+"1": 341,
+"2": 228,
+"3": 70,
+"4": 31,
+"5": 10,
+"6": 2,
+"7": 1
+},
+"p2_cust_with_acct": 683,
+"p2_multi_branch": 321,
+"p2_top10pct_share": 0.25131357213526023,
+"p2_bal_q": {
+"0.5": 269038.0,
+"0.9": 583453.0,
+"0.95": 712421.0
+},
+"p2_rm_n": 123,
+"p2_rm_bal_share": 0.3578151508980724,
+"p2_n3br2": 114,
+"p2_p90": 583452.7740000002,
+"p2_top10": [
+{
+"customer_id": "C00335",
+"full_name": "Riya Mehta",
+"n": 6,
+"br": 5,
+"bal": 1457924.0,
+"kyc_status": "pending"
+},
+{
+"customer_id": "C00281",
+"full_name": "Aditya Kapoor",
+"n": 5,
+"br": 3,
+"bal": 1139489.0,
+"kyc_status": "verified"
+},
+{
+"customer_id": "C00760",
+"full_name": "Reyansh Das",
+"n": 5,
+"br": 3,
+"bal": 1062160.0,
+"kyc_status": "verified"
+},
+{
+"customer_id": "C00131",
+"full_name": "Aadhya Agarwal",
+"n": 5,
+"br": 4,
+"bal": 1034208.0,
+"kyc_status": "verified"
+},
+{
+"customer_id": "C00230",
+"full_name": "Myra Mehta",
+"n": 4,
+"br": 4,
+"bal": 1024621.0,
+"kyc_status": "verified"
+},
+{
+"customer_id": "C00343",
+"full_name": "Arjun Malhotra",
+"n": 4,
+"br": 4,
+"bal": 1014191.0,
+"kyc_status": "verified"
+},
+{
+"customer_id": "C00130",
+"full_name": "Ira Das",
+"n": 4,
+"br": 3,
+"bal": 964525.0,
+"kyc_status": "verified"
+},
+{
+"customer_id": "C00408",
+"full_name": "Aarav Khan",
+"n": 7,
+"br": 6,
+"bal": 960872.0,
+"kyc_status": "verified"
+},
+{
+"customer_id": "C00285",
+"full_name": "Ananya Gupta",
+"n": 4,
+"br": 3,
+"bal": 940970.0,
+"kyc_status": "verified"
+},
+{
+"customer_id": "C00949",
+"full_name": "Diya Gupta",
+"n": 5,
+"br": 4,
+"bal": 940904.0,
+"kyc_status": "verified"
+}
+],
+"p2_rm_kyc": {
+"verified": 110,
+"pending": 10,
+"rejected": 3
+},
+"bp_branch": [
+{
+"branch_id": "BR008",
+"loans": 28.0,
+"review": 7.0,
+"review_prin": 13155176.3,
+"avg_age": 1498.1,
+"review_pct": 25.0,
+"branch_name": "Pune Camp"
+},
+{
+"branch_id": "BR010",
+"loans": 24.0,
+"review": 4.0,
+"review_prin": 9750521.6,
+"avg_age": 1546.5,
+"review_pct": 16.7,
+"branch_name": "Chennai T Nagar"
+},
+{
+"branch_id": "BR001",
+"loans": 24.0,
+"review": 3.0,
+"review_prin": 9370596.6,
+"avg_age": 1648.7,
+"review_pct": 12.5,
+"branch_name": "Connaught Place"
+},
+{
+"branch_id": "BR009",
+"loans": 40.0,
+"review": 4.0,
+"review_prin": 9282353.1,
+"avg_age": 1597.2,
+"review_pct": 10.0,
+"branch_name": "Bengaluru MG Road"
+},
+{
+"branch_id": "BR007",
+"loans": 33.0,
+"review": 2.0,
+"review_prin": 6339070.6,
+"avg_age": 478.0,
+"review_pct": 6.1,
+"branch_name": "Mumbai Fort"
+},
+{
+"branch_id": "BR002",
+"loans": 30.0,
+"review": 1.0,
+"review_prin": 3909925.8,
+"avg_age": 1204.0,
+"review_pct": 3.3,
+"branch_name": "Karol Bagh"
+},
+{
+"branch_id": "BR006",
+"loans": 31.0,
+"review": 2.0,
+"review_prin": 3856696.0,
+"avg_age": 1002.5,
+"review_pct": 6.5,
+"branch_name": "Jaipur Central"
+},
+{
+"branch_id": "BR004",
+"loans": 26.0,
+"review": 1.0,
+"review_prin": 2948262.8,
+"avg_age": 1649.0,
+"review_pct": 3.8,
+"branch_name": "Noida Sector 18"
+},
+{
+"branch_id": "BR005",
+"loans": 34.0,
+"review": 1.0,
+"review_prin": 2440575.5,
+"avg_age": 1734.0,
+"review_pct": 2.9,
+"branch_name": "Gurugram Cyber City"
+},
+{
+"branch_id": "BR003",
+"loans": 30.0,
+"review": 0.0,
+"review_prin": 0.0,
+"avg_age": NaN,
+"review_pct": 0.0,
+"branch_name": "Dwarka"
+}
+],
+"bp_chi_p": 0.024274452343907422,
+"bp_tot": {
+"n": 25,
+"prin": 61053178.25999999,
+"oldest": 2392,
+"median": 1649.0
+},
+"bp_type": {
+"education": 8,
+"home": 8,
+"vehicle": 5,
+"personal": 4
+},
+"tx_channel": [
+{
+"channel": "UPI",
+"n": 1946.0,
+"failed": 88.0,
+"pending": 31.0,
+"failed_val": 3298690.66,
+"fail_pct": 4.52,
+"pend_pct": 1.59,
+"unsucc_pct": 6.12
+},
+{
+"channel": "branch",
+"n": 2050.0,
+"failed": 90.0,
+"pending": 34.0,
+"failed_val": 3363758.43,
+"fail_pct": 4.39,
+"pend_pct": 1.66,
+"unsucc_pct": 6.05
+},
+{
+"channel": "internet_banking",
+"n": 2039.0,
+"failed": 75.0,
+"pending": 36.0,
+"failed_val": 3023613.29,
+"fail_pct": 3.68,
+"pend_pct": 1.77,
+"unsucc_pct": 5.44
+},
+{
+"channel": "mobile_app",
+"n": 2027.0,
+"failed": 70.0,
+"pending": 45.0,
+"failed_val": 2540684.69,
+"fail_pct": 3.45,
+"pend_pct": 2.22,
+"unsucc_pct": 5.67
+},
+{
+"channel": "ATM",
+"n": 1936.0,
+"failed": 58.0,
+"pending": 28.0,
+"failed_val": 2333502.72,
+"fail_pct": 3.0,
+"pend_pct": 1.45,
+"unsucc_pct": 4.44
+}
+],
+"tx_chi_p_fail": 0.0642881575100333,
+"tx_chi_p_unsucc": 0.14725486465513007,
+"tx_overall_fail": 3.8107621524304855,
+"atm_types": {
+"withdrawal": 689,
+"deposit": 681,
+"transfer": 566
+},
+"atm_month": [
+{
+"m": 1,
+"days": 24,
+"avg_daily": 81936.0,
+"peak": 237736.0,
+"total": 1966469.0,
+"p90": 176389.0,
+"avg_cal_daily": 63434.0
+},
+{
+"m": 2,
+"days": 26,
+"avg_daily": 100800.0,
+"peak": 230471.0,
+"total": 2620802.0,
+"p90": 193084.0,
+"avg_cal_daily": 93600.0
+},
+{
+"m": 3,
+"days": 21,
+"avg_daily": 72209.0,
+"peak": 186298.0,
+"total": 1516385.0,
+"p90": 109764.0,
+"avg_cal_daily": 48916.0
+},
+{
+"m": 4,
+"days": 25,
+"avg_daily": 67523.0,
+"peak": 176169.0,
+"total": 1688080.0,
+"p90": 136657.0,
+"avg_cal_daily": 56269.0
+},
+{
+"m": 5,
+"days": 25,
+"avg_daily": 91373.0,
+"peak": 253345.0,
+"total": 2284334.0,
+"p90": 146347.0,
+"avg_cal_daily": 73688.0
+},
+{
+"m": 6,
+"days": 21,
+"avg_daily": 65472.0,
+"peak": 129959.0,
+"total": 1374911.0,
+"p90": 127748.0,
+"avg_cal_daily": 45830.0
+},
+{
+"m": 7,
+"days": 26,
+"avg_daily": 104747.0,
+"peak": 246908.0,
+"total": 2723421.0,
+"p90": 203676.0,
+"avg_cal_daily": 87852.0
+},
+{
+"m": 8,
+"days": 27,
+"avg_daily": 69990.0,
+"peak": 154312.0,
+"total": 1889739.0,
+"p90": 128430.0,
+"avg_cal_daily": 60959.0
+},
+{
+"m": 9,
+"days": 28,
+"avg_daily": 62678.0,
+"peak": 190465.0,
+"total": 1754982.0,
+"p90": 101679.0,
+"avg_cal_daily": 58499.0
+},
+{
+"m": 10,
+"days": 27,
+"avg_daily": 91474.0,
+"peak": 175940.0,
+"total": 2469796.0,
+"p90": 152174.0,
+"avg_cal_daily": 79671.0
+},
+{
+"m": 11,
+"days": 26,
+"avg_daily": 86166.0,
+"peak": 235643.0,
+"total": 2240329.0,
+"p90": 153891.0,
+"avg_cal_daily": 74678.0
+},
+{
+"m": 12,
+"days": 24,
+"avg_daily": 88101.0,
+"peak": 218738.0,
+"total": 2114422.0,
+"p90": 171665.0,
+"avg_cal_daily": 68207.0
+}
+],
+"atm_n": 656,
+"kyc_city": [
+{
+"city": "Delhi",
+"cust": 89,
+"pending": 14,
+"rejected": 1,
+"nv": 15,
+"nv_pct": 16.85
+},
+{
+"city": "Mumbai",
+"cust": 101,
+"pending": 12,
+"rejected": 2,
+"nv": 14,
+"nv_pct": 13.86
+},
+{
+"city": "Hyderabad",
+"cust": 125,
+"pending": 14,
+"rejected": 3,
+"nv": 17,
+"nv_pct": 13.6
+},
+{
+"city": "Noida",
+"cust": 107,
+"pending": 9,
+"rejected": 3,
+"nv": 12,
+"nv_pct": 11.21
+},
+{
+"city": "Bengaluru",
+"cust": 102,
+"pending": 6,
+"rejected": 5,
+"nv": 11,
+"nv_pct": 10.78
+},
+{
+"city": "Pune",
+"cust": 101,
+"pending": 8,
+"rejected": 2,
+"nv": 10,
+"nv_pct": 9.9
+},
+{
+"city": "Gurugram",
+"cust": 101,
+"pending": 9,
+"rejected": 1,
+"nv": 10,
+"nv_pct": 9.9
+},
+{
+"city": "Chennai",
+"cust": 95,
+"pending": 5,
+"rejected": 4,
+"nv": 9,
+"nv_pct": 9.47
+},
+{
+"city": "Lucknow",
+"cust": 86,
+"pending": 6,
+"rejected": 1,
+"nv": 7,
+"nv_pct": 8.14
+},
+{
+"city": "Jaipur",
+"cust": 93,
+"pending": 5,
+"rejected": 2,
+"nv": 7,
+"nv_pct": 7.53
+}
+],
+"kyc_chi_p": 0.6349841642954241,
+"kyc_overall": 11.200000000000001,
+"ten_q": {
+"0.0": 0.0,
+"0.25": 3.0,
+"0.5": 5.95,
+"0.75": 8.58,
+"1.0": 11.76
+},
+"life_city": [
+{
+"city": "Bengaluru",
+"New (<2y)": 21,
+"Established (2-6y)": 30,
+"Long-standing (6y+)": 51,
+"tot": 102,
+"New (<2y) %": 20.6,
+"Established (2-6y) %": 29.4,
+"Long-standing (6y+) %": 50.0
+},
+{
+"city": "Chennai",
+"New (<2y)": 17,
+"Established (2-6y)": 36,
+"Long-standing (6y+)": 42,
+"tot": 95,
+"New (<2y) %": 17.9,
+"Established (2-6y) %": 37.9,
+"Long-standing (6y+) %": 44.2
+},
+{
+"city": "Delhi",
+"New (<2y)": 13,
+"Established (2-6y)": 23,
+"Long-standing (6y+)": 53,
+"tot": 89,
+"New (<2y) %": 14.6,
+"Established (2-6y) %": 25.8,
+"Long-standing (6y+) %": 59.6
+},
+{
+"city": "Gurugram",
+"New (<2y)": 22,
+"Established (2-6y)": 30,
+"Long-standing (6y+)": 49,
+"tot": 101,
+"New (<2y) %": 21.8,
+"Established (2-6y) %": 29.7,
+"Long-standing (6y+) %": 48.5
+},
+{
+"city": "Hyderabad",
+"New (<2y)": 28,
+"Established (2-6y)": 35,
+"Long-standing (6y+)": 62,
+"tot": 125,
+"New (<2y) %": 22.4,
+"Established (2-6y) %": 28.0,
+"Long-standing (6y+) %": 49.6
+},
+{
+"city": "Jaipur",
+"New (<2y)": 18,
+"Established (2-6y)": 30,
+"Long-standing (6y+)": 45,
+"tot": 93,
+"New (<2y) %": 19.4,
+"Established (2-6y) %": 32.3,
+"Long-standing (6y+) %": 48.4
+},
+{
+"city": "Lucknow",
+"New (<2y)": 17,
+"Established (2-6y)": 26,
+"Long-standing (6y+)": 43,
+"tot": 86,
+"New (<2y) %": 19.8,
+"Established (2-6y) %": 30.2,
+"Long-standing (6y+) %": 50.0
+},
+{
+"city": "Mumbai",
+"New (<2y)": 18,
+"Established (2-6y)": 31,
+"Long-standing (6y+)": 52,
+"tot": 101,
+"New (<2y) %": 17.8,
+"Established (2-6y) %": 30.7,
+"Long-standing (6y+) %": 51.5
+},
+{
+"city": "Noida",
+"New (<2y)": 14,
+"Established (2-6y)": 44,
+"Long-standing (6y+)": 49,
+"tot": 107,
+"New (<2y) %": 13.1,
+"Established (2-6y) %": 41.1,
+"Long-standing (6y+) %": 45.8
+},
+{
+"city": "Pune",
+"New (<2y)": 13,
+"Established (2-6y)": 44,
+"Long-standing (6y+)": 44,
+"tot": 101,
+"New (<2y) %": 12.9,
+"Established (2-6y) %": 43.6,
+"Long-standing (6y+) %": 43.6
+}
+],
+"life_overall": {
+"Long-standing (6y+)": 490,
+"Established (2-6y)": 329,
+"New (<2y)": 181
+},
+"life_chi_p": 0.3670281860512035,
+"new_nv": {
+"false": {
+"New (<2y)": 159,
+"Established (2-6y)": 289,
+"Long-standing (6y+)": 440
+},
+"true": {
+"New (<2y)": 22,
+"Established (2-6y)": 40,
+"Long-standing (6y+)": 50
+}
+},
+"bpi": [
+{
+"branch_id": "BR006",
+"branch_name": "Jaipur Central",
+"inactive_bal": 2623257.91,
+"inactive_share_pct": 10.98,
+"review": 2.0,
+"review_prin": 3856695.96,
+"review_pct": 6.45,
+"kyc_nv_pct": 13.28,
+"fail_pct": 4.29,
+"failed_val": 1904195.1,
+"inactive_bal_r": 1.0,
+"review_prin_r": 7.0,
+"kyc_nv_pct_r": 2.0,
+"fail_pct_r": 3.0,
+"score": 3.25
+},
+{
+"branch_id": "BR010",
+"branch_name": "Chennai T Nagar",
+"inactive_bal": 2016127.19,
+"inactive_share_pct": 10.49,
+"review": 4.0,
+"review_prin": 9750521.55,
+"review_pct": 16.67,
+"kyc_nv_pct": 11.21,
+"fail_pct": 4.9,
+"failed_val": 1855631.12,
+"inactive_bal_r": 5.0,
+"review_prin_r": 2.0,
+"kyc_nv_pct_r": 6.0,
+"fail_pct_r": 1.0,
+"score": 3.5
+},
+{
+"branch_id": "BR009",
+"branch_name": "Bengaluru MG Road",
+"inactive_bal": 2008158.78,
+"inactive_share_pct": 10.01,
+"review": 4.0,
+"review_prin": 9282353.08,
+"review_pct": 10.0,
+"kyc_nv_pct": 11.93,
+"fail_pct": 4.03,
+"failed_val": 1144451.2,
+"inactive_bal_r": 6.0,
+"review_prin_r": 4.0,
+"kyc_nv_pct_r": 5.0,
+"fail_pct_r": 5.0,
+"score": 5.0
+},
+{
+"branch_id": "BR007",
+"branch_name": "Mumbai Fort",
+"inactive_bal": 2158381.63,
+"inactive_share_pct": 10.04,
+"review": 2.0,
+"review_prin": 6339070.55,
+"review_pct": 6.06,
+"kyc_nv_pct": 11.94,
+"fail_pct": 3.2,
+"failed_val": 1187459.93,
+"inactive_bal_r": 3.0,
+"review_prin_r": 5.0,
+"kyc_nv_pct_r": 4.0,
+"fail_pct_r": 8.0,
+"score": 5.0
+},
+{
+"branch_id": "BR003",
+"branch_name": "Dwarka",
+"inactive_bal": 2534449.27,
+"inactive_share_pct": 10.71,
+"review": 0.0,
+"review_prin": 0.0,
+"review_pct": 0.0,
+"kyc_nv_pct": 13.33,
+"fail_pct": 3.12,
+"failed_val": 1287348.77,
+"inactive_bal_r": 2.0,
+"review_prin_r": 10.0,
+"kyc_nv_pct_r": 1.0,
+"fail_pct_r": 9.0,
+"score": 5.5
+},
+{
+"branch_id": "BR008",
+"branch_name": "Pune Camp",
+"inactive_bal": 1346960.91,
+"inactive_share_pct": 6.7,
+"review": 7.0,
+"review_prin": 13155176.33,
+"review_pct": 25.0,
+"kyc_nv_pct": 10.34,
+"fail_pct": 4.2,
+"failed_val": 1387385.82,
+"inactive_bal_r": 10.0,
+"review_prin_r": 1.0,
+"kyc_nv_pct_r": 8.0,
+"fail_pct_r": 4.0,
+"score": 5.75
+},
+{
+"branch_id": "BR004",
+"branch_name": "Noida Sector 18",
+"inactive_bal": 1586103.94,
+"inactive_share_pct": 7.58,
+"review": 1.0,
+"review_prin": 2948262.85,
+"review_pct": 3.85,
+"kyc_nv_pct": 12.93,
+"fail_pct": 3.61,
+"failed_val": 1573067.6,
+"inactive_bal_r": 8.0,
+"review_prin_r": 8.0,
+"kyc_nv_pct_r": 3.0,
+"fail_pct_r": 6.0,
+"score": 6.25
+},
+{
+"branch_id": "BR005",
+"branch_name": "Gurugram Cyber City",
+"inactive_bal": 2032191.34,
+"inactive_share_pct": 10.06,
+"review": 1.0,
+"review_prin": 2440575.5,
+"review_pct": 2.94,
+"kyc_nv_pct": 9.24,
+"fail_pct": 4.35,
+"failed_val": 1748770.54,
+"inactive_bal_r": 4.0,
+"review_prin_r": 9.0,
+"kyc_nv_pct_r": 10.0,
+"fail_pct_r": 2.0,
+"score": 6.25
+},
+{
+"branch_id": "BR002",
+"branch_name": "Karol Bagh",
+"inactive_bal": 1886500.94,
+"inactive_share_pct": 9.3,
+"review": 1.0,
+"review_prin": 3909925.83,
+"review_pct": 3.33,
+"kyc_nv_pct": 10.57,
+"fail_pct": 3.4,
+"failed_val": 1342388.59,
+"inactive_bal_r": 7.0,
+"review_prin_r": 6.0,
+"kyc_nv_pct_r": 7.0,
+"fail_pct_r": 7.0,
+"score": 6.75
+},
+{
+"branch_id": "BR001",
+"branch_name": "Connaught Place",
+"inactive_bal": 1511384.24,
+"inactive_share_pct": 8.82,
+"review": 3.0,
+"review_prin": 9370596.61,
+"review_pct": 12.5,
+"kyc_nv_pct": 9.62,
+"fail_pct": 3.08,
+"failed_val": 1129551.12,
+"inactive_bal_r": 9.0,
+"review_prin_r": 3.0,
+"kyc_nv_pct_r": 9.0,
+"fail_pct_r": 10.0,
+"score": 7.75
+}
+],
+"bpi_chi": {
+"fail": 0.39943821371202104,
+"kyc": 0.9846932189426683,
+"inactive": 0.9253401680236069
+},
+"dq": {
+"minors": 9,
+"acct_before_cust": 566,
+"cust_no_acct": 317,
+"txn_on_inactive": 935,
+"txn_before_open": 1150
+}
+}
