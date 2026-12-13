@@ -1,0 +1,265 @@
+{
+  "V1_total_documents": 1200,
+  "V2_duplicate_account_id": [
+    {
+      "duplicate_ids": 0
+    }
+  ],
+  "V3_missing_or_null_fields": 0,
+  "V4_bad_id_format": 0,
+  "V5_invalid_category": 0,
+  "V6_balance_not_numeric_or_negative": 0,
+  "V7_bad_date_format": 0,
+  "V8_opened_after_2026_12_13": 0,
+  "V9_closed_with_nonzero_balance": 34,
+  "V10_date_and_balance_range": [
+    {
+      "first_opened": "2016-01-01",
+      "last_opened": "2026-09-03",
+      "min_balance": 586.28,
+      "max_balance": 349983.99,
+      "total_balance": 206956502.58
+    }
+  ],
+  "P1A_dormant_by_branch": [
+    {
+      "accounts": 123,
+      "dormant_accounts": 10,
+      "branch": "BR002",
+      "dormant_rate_pct": 8.13,
+      "dormant_balance_inr": 1850444.12
+    },
+    {
+      "accounts": 128,
+      "dormant_accounts": 10,
+      "branch": "BR006",
+      "dormant_rate_pct": 7.81,
+      "dormant_balance_inr": 1801975.12
+    },
+    {
+      "accounts": 116,
+      "dormant_accounts": 9,
+      "branch": "BR010",
+      "dormant_rate_pct": 7.76,
+      "dormant_balance_inr": 1756747.23
+    },
+    {
+      "accounts": 135,
+      "dormant_accounts": 10,
+      "branch": "BR003",
+      "dormant_rate_pct": 7.41,
+      "dormant_balance_inr": 1658689.12
+    },
+    {
+      "accounts": 119,
+      "dormant_accounts": 8,
+      "branch": "BR005",
+      "dormant_rate_pct": 6.72,
+      "dormant_balance_inr": 1468970.25
+    },
+    {
+      "accounts": 134,
+      "dormant_accounts": 9,
+      "branch": "BR007",
+      "dormant_rate_pct": 6.72,
+      "dormant_balance_inr": 1215015.73
+    },
+    {
+      "accounts": 116,
+      "dormant_accounts": 5,
+      "branch": "BR004",
+      "dormant_rate_pct": 4.31,
+      "dormant_balance_inr": 1125483.25
+    },
+    {
+      "accounts": 109,
+      "dormant_accounts": 6,
+      "branch": "BR009",
+      "dormant_rate_pct": 5.5,
+      "dormant_balance_inr": 1049391.82
+    },
+    {
+      "accounts": 104,
+      "dormant_accounts": 7,
+      "branch": "BR001",
+      "dormant_rate_pct": 6.73,
+      "dormant_balance_inr": 872690.27
+    },
+    {
+      "accounts": 116,
+      "dormant_accounts": 2,
+      "branch": "BR008",
+      "dormant_rate_pct": 1.72,
+      "dormant_balance_inr": 328392.32
+    }
+  ],
+  "P1B_closed_with_balance_by_branch": [
+    {
+      "closed_accounts_with_balance": 6,
+      "branch": "BR008",
+      "stranded_balance_inr": 1018568.59
+    },
+    {
+      "closed_accounts_with_balance": 5,
+      "branch": "BR009",
+      "stranded_balance_inr": 958766.96
+    },
+    {
+      "closed_accounts_with_balance": 6,
+      "branch": "BR007",
+      "stranded_balance_inr": 943365.9
+    },
+    {
+      "closed_accounts_with_balance": 5,
+      "branch": "BR003",
+      "stranded_balance_inr": 875760.15
+    },
+    {
+      "closed_accounts_with_balance": 3,
+      "branch": "BR006",
+      "stranded_balance_inr": 821282.79
+    },
+    {
+      "closed_accounts_with_balance": 3,
+      "branch": "BR001",
+      "stranded_balance_inr": 638693.97
+    },
+    {
+      "closed_accounts_with_balance": 2,
+      "branch": "BR005",
+      "stranded_balance_inr": 563221.09
+    },
+    {
+      "closed_accounts_with_balance": 2,
+      "branch": "BR004",
+      "stranded_balance_inr": 460620.69
+    },
+    {
+      "closed_accounts_with_balance": 1,
+      "branch": "BR010",
+      "stranded_balance_inr": 259379.96
+    },
+    {
+      "closed_accounts_with_balance": 1,
+      "branch": "BR002",
+      "stranded_balance_inr": 36056.82
+    }
+  ],
+  "P1C_status_reconciliation": [
+    {
+      "accounts": 1090,
+      "status": "active",
+      "balance_inr": 187252986.43
+    },
+    {
+      "accounts": 76,
+      "status": "dormant",
+      "balance_inr": 13127799.23
+    },
+    {
+      "accounts": 34,
+      "status": "closed",
+      "balance_inr": 6575716.92
+    }
+  ],
+  "P2A_top10_customers": [
+    {
+      "active_accounts": 5,
+      "branch_count": 5,
+      "customer_id": "C00335",
+      "total_balance_inr": 1269934.03
+    },
+    {
+      "active_accounts": 5,
+      "branch_count": 3,
+      "customer_id": "C00760",
+      "total_balance_inr": 1062159.67
+    },
+    {
+      "active_accounts": 5,
+      "branch_count": 4,
+      "customer_id": "C00131",
+      "total_balance_inr": 1034208.43
+    },
+    {
+      "active_accounts": 4,
+      "branch_count": 4,
+      "customer_id": "C00343",
+      "total_balance_inr": 1014190.56
+    },
+    {
+      "active_accounts": 4,
+      "branch_count": 3,
+      "customer_id": "C00130",
+      "total_balance_inr": 964525.17
+    },
+    {
+      "active_accounts": 7,
+      "branch_count": 6,
+      "customer_id": "C00408",
+      "total_balance_inr": 960871.94
+    },
+    {
+      "active_accounts": 4,
+      "branch_count": 3,
+      "customer_id": "C00285",
+      "total_balance_inr": 940969.93
+    },
+    {
+      "active_accounts": 5,
+      "branch_count": 4,
+      "customer_id": "C00949",
+      "total_balance_inr": 940904.41
+    },
+    {
+      "active_accounts": 4,
+      "branch_count": 3,
+      "customer_id": "C00592",
+      "total_balance_inr": 912743.41
+    },
+    {
+      "active_accounts": 4,
+      "branch_count": 3,
+      "customer_id": "C00281",
+      "total_balance_inr": 881427.39
+    }
+  ],
+  "P2B_top65_customers": [
+    {
+      "customers": 65,
+      "balance_inr": 47302678.28
+    }
+  ],
+  "P2B_all_active_customers": [
+    {
+      "customers": 651,
+      "balance_inr": 187252986.43
+    }
+  ],
+  "P2C_segments_by_active_accounts": [
+    {
+      "customers": 354,
+      "segment": "1 account",
+      "balance_inr": 62300814.63,
+      "avg_balance_per_customer_inr": 175991.0
+    },
+    {
+      "customers": 201,
+      "segment": "2 accounts",
+      "balance_inr": 69458115.13,
+      "avg_balance_per_customer_inr": 345562.76
+    },
+    {
+      "customers": 96,
+      "segment": "3+ accounts",
+      "balance_inr": 55494056.67,
+      "avg_balance_per_customer_inr": 578063.09
+    }
+  ],
+  "P2D_multi_branch_customers": [
+    {
+      "customers": 280,
+      "balance_inr": 118633968.15
+    }
+  ]
+}

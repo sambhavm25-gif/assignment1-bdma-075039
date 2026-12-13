@@ -1,0 +1,1 @@
+Chi-square test of independence, branch vs dormant (yes/no), 10 branches x 2: p = 0.64
