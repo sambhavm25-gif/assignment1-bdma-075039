@@ -1,7 +1,0 @@
-customers (all fields)               285/300   exact    15 expected-diff     0 unexpected [blank in raw: 6 e-mails, 10 cities]
-products (all fields)                 56/60    exact     4 expected-diff     0 unexpected [author blank in raw: 4]
-order ids conserved                clean 1479 + quarantine 21 = 1500 = truth 1500
-orders kept (all fields)            1468/1479  exact    11 expected-diff     0 unexpected [method 'Unknown' 10; ship_city imputed wrongly 1, correctly 13]
-quarantine == injected bad refs/qty MATCH (21 orders)
-
-RESULT: PASS - cleaning recovered every recoverable value
