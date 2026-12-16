@@ -3,7 +3,7 @@
 | Item | Detail |
 |---|---|
 | File | `accounts.json` (JSON array of documents) |
-| Source / licence | Supplied for this assignment — **<confirm the source and any licence with the instructor and fill in>** |
+| Source / licence | Supplied for this assignment — Kaggle Banking Analytics Dataset |
 | Record meaning | One document is one bank account; a customer can hold several accounts |
 | Size | 1,200 accounts, 683 customers, 10 branches (BR001–BR010) |
 | Account types | 974 savings, 226 current |
