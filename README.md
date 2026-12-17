@@ -58,6 +58,8 @@ Differences in branch dormancy rates are not statistically distinguishable from 
 
 Pilot joint reviews at **Jaipur Central and Mumbai Fort**. Each has 9 qualifying cases, together 18 of 60 (30%). A case is one customer at one branch with at least two different signals.
 
+![G1: Which branches should pilot a joint review](Group_Project/G1.png)
+
 ### Team
 
 | Member | Roll number | Vertical | Problems |
