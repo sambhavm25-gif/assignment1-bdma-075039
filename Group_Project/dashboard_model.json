@@ -1,0 +1,102 @@
+[
+  [
+    "G1",
+    "Whole group · Branch Priority",
+    "Branch Priority · Which branches should pilot a joint review?",
+    "cases",
+    "Customer–branch pairs",
+    "Jaipur Central and Mumbai Fort tie with 9 cases each",
+    "Pilot both branches. Together they cover 18 of 60 cases (30%). Check customer IDs before contacting anyone.",
+    "At least two distinct signals at one branch. Repeated failures count once. A customer can appear at several branches."
+  ],
+  [
+    "A1",
+    "Sambhav Mittal 075039 · Accounts",
+    "Where should Operations reconcile balances first?",
+    "INR",
+    "INR in dormant or closed accounts",
+    "Jaipur Central holds ₹26.23 lakh across 13 flagged accounts",
+    "Review the three closed balances separately. Start the dormant queue with A000380 at ₹349,194.37.",
+    "76 dormant and 34 closed accounts hold ₹19,703,516.15 in total. Confirm ledger status before action."
+  ],
+  [
+    "A2",
+    "Sambhav Mittal 075039 · Accounts",
+    "Who needs one relationship manager across branches?",
+    "INR",
+    "Active balance in INR",
+    "C00335 holds ₹12.70 lakh across five branches",
+    "Start with C00335 and check for duplicate coverage. The ten largest holders represent 5.33% of active balances.",
+    "Sum active accounts per customer. The chart shows ten of 651 holders for a ten-slot pilot. Balance alone cannot establish profitability."
+  ],
+  [
+    "L1",
+    "Suyash Raj Sitlani 075046 · Loans",
+    "Where is the largest loan review backlog?",
+    "reviews",
+    "Loans under review",
+    "Pune Camp has 7 of the 25 open reviews",
+    "Inspect the seven files at Pune Camp first. Review dates are missing, so obtain queue age before moving staff.",
+    "Count under_review records by originating branch. Pune has 28 loans overall. Backlog size does not measure processing speed."
+  ],
+  [
+    "L2",
+    "Suyash Raj Sitlani 075046 · Loans",
+    "Which origination cohort merits a closure audit?",
+    "pct",
+    "Closed share (%)",
+    "22 of 61 loans from 2024 are marked closed",
+    "Check the 2024 cohort for product mix and coding differences before changing loan policy.",
+    "Closed records divided by all loans started that year, including reviews. All cohorts have ≥40 loans. No closure date or maturity is available."
+  ],
+  [
+    "C1",
+    "Piyush Deswal 075036 · Customers",
+    "Where should KYC follow-ups begin?",
+    "cases",
+    "Pending or rejected customers",
+    "Hyderabad leads by count, Delhi by rate",
+    "Plan 17 checks in Hyderabad. Review Delhi separately, where 15 of 89 records (16.85%) lack verified status.",
+    "Pending plus rejected divided by all customers in each city. At least 80 records per city. Verify status before outreach."
+  ],
+  [
+    "C2",
+    "Piyush Deswal 075036 · Customers",
+    "Which city needs the most onboarding support?",
+    "new",
+    "Customers under one year",
+    "Hyderabad has 16 new customers out of 125",
+    "Plan onboarding in Hyderabad and a separate retention review for its 74 long-standing customers.",
+    "At 13 Dec 2026, 72 customers have under one year, 335 have one to under five years and 593 have at least five years."
+  ],
+  [
+    "T1",
+    "Harsh Sharma 075025 · Transactions",
+    "Which channel needs a reliability review?",
+    "failurePct",
+    "Failed attempts (%)",
+    "UPI has the highest failure share at 4.52%",
+    "Investigate UPI error logs first. Branches recorded 90 failures versus 88 on UPI but handled 104 more attempts.",
+    "2025 failures divided by all channel attempts, including pending. At least 1,000 attempts. The gap is only 0.13 percentage points."
+  ],
+  [
+    "T2",
+    "Harsh Sharma 075025 · Transactions",
+    "Which month needs the highest daily ATM cash supply?",
+    "dailyINR",
+    "INR per calendar day",
+    "February averaged ₹93,600 a day",
+    "Stress-test daily replenishment against February. Use July for monthly funding planning at ₹2,723,421.11.",
+    "656 successful ATM withdrawals in 2025. Divide each monthly value by calendar days, including zero days. Terminal peaks are unknown."
+  ],
+  [
+    "B1",
+    "Manjeet Kumar 075031 · Branches",
+    "Which branches carry the largest servicing load?",
+    "active",
+    "Active accounts per branch",
+    "Dwarka has 120 active accounts and Mumbai Fort has 119",
+    "Compare service visits and staff hours at both offices before changing staffing.",
+    "The 1,090 active accounts indicate potential demand. A customer can hold several accounts. No visit or staffing data is available."
+  ]
+]

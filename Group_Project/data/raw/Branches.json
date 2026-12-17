@@ -1,0 +1,52 @@
+[
+  {
+    "branch_id": "BR001",
+    "branch_name": "Connaught Place",
+    "city": "Delhi"
+  },
+  {
+    "branch_id": "BR002",
+    "branch_name": "Karol Bagh",
+    "city": "Noida"
+  },
+  {
+    "branch_id": "BR003",
+    "branch_name": "Dwarka",
+    "city": "Gurugram"
+  },
+  {
+    "branch_id": "BR004",
+    "branch_name": "Noida Sector 18",
+    "city": "Jaipur"
+  },
+  {
+    "branch_id": "BR005",
+    "branch_name": "Gurugram Cyber City",
+    "city": "Lucknow"
+  },
+  {
+    "branch_id": "BR006",
+    "branch_name": "Jaipur Central",
+    "city": "Mumbai"
+  },
+  {
+    "branch_id": "BR007",
+    "branch_name": "Mumbai Fort",
+    "city": "Pune"
+  },
+  {
+    "branch_id": "BR008",
+    "branch_name": "Pune Camp",
+    "city": "Bengaluru"
+  },
+  {
+    "branch_id": "BR009",
+    "branch_name": "Bengaluru MG Road",
+    "city": "Chennai"
+  },
+  {
+    "branch_id": "BR010",
+    "branch_name": "Chennai T Nagar",
+    "city": "Hyderabad"
+  }
+]

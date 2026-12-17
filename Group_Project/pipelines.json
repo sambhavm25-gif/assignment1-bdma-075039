@@ -1,0 +1,998 @@
+{
+  "A1": {
+    "source": "Accounts",
+    "pipeline": [
+      {
+        "$match": {
+          "account_status": {
+            "$in": [
+              "closed",
+              "dormant"
+            ]
+          }
+        }
+      },
+      {
+        "$group": {
+          "_id": "$branch_id",
+          "accounts": {
+            "$sum": 1
+          },
+          "closed": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$account_status",
+                    "closed"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          },
+          "paise": {
+            "$sum": {
+              "$round": [
+                {
+                  "$multiply": [
+                    "$balance_inr",
+                    100
+                  ]
+                },
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$set": {
+          "INR": {
+            "$divide": [
+              "$paise",
+              100
+            ]
+          }
+        }
+      },
+      {
+        "$sort": {
+          "paise": -1,
+          "_id": 1
+        }
+      }
+    ]
+  },
+  "queue": {
+    "source": "Accounts",
+    "pipeline": [
+      {
+        "$match": {
+          "account_status": {
+            "$in": [
+              "closed",
+              "dormant"
+            ]
+          }
+        }
+      },
+      {
+        "$project": {
+          "_id": 0,
+          "account_id": 1,
+          "branch_id": 1,
+          "balance_inr": 1,
+          "account_status": 1
+        }
+      },
+      {
+        "$sort": {
+          "balance_inr": -1,
+          "account_id": 1
+        }
+      }
+    ]
+  },
+  "A2": {
+    "source": "Accounts",
+    "pipeline": [
+      {
+        "$match": {
+          "account_status": "active"
+        }
+      },
+      {
+        "$group": {
+          "_id": "$customer_id",
+          "accounts": {
+            "$sum": 1
+          },
+          "offices": {
+            "$addToSet": "$branch_id"
+          },
+          "paise": {
+            "$sum": {
+              "$round": [
+                {
+                  "$multiply": [
+                    "$balance_inr",
+                    100
+                  ]
+                },
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$project": {
+          "INR": {
+            "$divide": [
+              "$paise",
+              100
+            ]
+          },
+          "branches": {
+            "$size": "$offices"
+          },
+          "accounts": 1
+        }
+      },
+      {
+        "$sort": {
+          "INR": -1,
+          "_id": 1
+        }
+      }
+    ]
+  },
+  "C1": {
+    "source": "Customers",
+    "pipeline": [
+      {
+        "$group": {
+          "_id": "$city",
+          "customers": {
+            "$sum": 1
+          },
+          "pending": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$kyc_status",
+                    "pending"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          },
+          "rejected": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$kyc_status",
+                    "rejected"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$set": {
+          "cases": {
+            "$add": [
+              "$pending",
+              "$rejected"
+            ]
+          }
+        }
+      },
+      {
+        "$set": {
+          "pct": {
+            "$round": [
+              {
+                "$multiply": [
+                  100,
+                  {
+                    "$divide": [
+                      "$cases",
+                      "$customers"
+                    ]
+                  }
+                ]
+              },
+              2
+            ]
+          }
+        }
+      },
+      {
+        "$sort": {
+          "cases": -1,
+          "_id": 1
+        }
+      }
+    ]
+  },
+  "C2": {
+    "source": "Customers",
+    "pipeline": [
+      {
+        "$set": {
+          "stage": {
+            "$cond": [
+              {
+                "$gt": [
+                  "$customer_since",
+                  "2025-12-13"
+                ]
+              },
+              "new",
+              {
+                "$cond": [
+                  {
+                    "$gt": [
+                      "$customer_since",
+                      "2021-12-13"
+                    ]
+                  },
+                  "established",
+                  "long"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "$group": {
+          "_id": "$city",
+          "new": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$stage",
+                    "new"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          },
+          "established": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$stage",
+                    "established"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          },
+          "long": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$stage",
+                    "long"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$sort": {
+          "new": -1,
+          "_id": 1
+        }
+      }
+    ]
+  },
+  "T1": {
+    "source": "Transactions",
+    "pipeline": [
+      {
+        "$group": {
+          "_id": "$channel",
+          "attempts": {
+            "$sum": 1
+          },
+          "failed": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$status",
+                    "failed"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          },
+          "pending": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$status",
+                    "pending"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$set": {
+          "failurePct": {
+            "$multiply": [
+              100,
+              {
+                "$divide": [
+                  "$failed",
+                  "$attempts"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "$sort": {
+          "failurePct": -1,
+          "_id": 1
+        }
+      }
+    ]
+  },
+  "T2": {
+    "source": "Transactions",
+    "pipeline": [
+      {
+        "$match": {
+          "channel": "ATM",
+          "transaction_type": "withdrawal",
+          "status": "success"
+        }
+      },
+      {
+        "$group": {
+          "_id": {
+            "$substrBytes": [
+              "$transaction_date",
+              0,
+              7
+            ]
+          },
+          "withdrawals": {
+            "$sum": 1
+          },
+          "paise": {
+            "$sum": {
+              "$toLong": {
+                "$round": [
+                  {
+                    "$multiply": [
+                      "$amount_inr",
+                      100
+                    ]
+                  },
+                  0
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "$set": {
+          "start": {
+            "$dateFromString": {
+              "dateString": {
+                "$concat": [
+                  "$_id",
+                  "-01"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "$set": {
+          "days": {
+            "$dateDiff": {
+              "startDate": "$start",
+              "endDate": {
+                "$dateAdd": {
+                  "startDate": "$start",
+                  "unit": "month",
+                  "amount": 1
+                }
+              },
+              "unit": "day"
+            }
+          }
+        }
+      },
+      {
+        "$project": {
+          "withdrawals": 1,
+          "days": 1,
+          "paise": 1,
+          "dailyINR": {
+            "$divide": [
+              "$paise",
+              {
+                "$multiply": [
+                  100,
+                  "$days"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "$sort": {
+          "dailyINR": -1,
+          "_id": 1
+        }
+      }
+    ]
+  },
+  "pairs": {
+    "source": "Accounts",
+    "pipeline": [
+      {
+        "$match": {
+          "account_status": {
+            "$in": [
+              "closed",
+              "dormant"
+            ]
+          }
+        }
+      },
+      {
+        "$project": {
+          "_id": 0,
+          "customer_id": 1,
+          "branch_id": 1,
+          "signal": {
+            "$literal": "balance"
+          }
+        }
+      },
+      {
+        "$unionWith": {
+          "coll": "Loans",
+          "pipeline": [
+            {
+              "$match": {
+                "loan_status": "under_review"
+              }
+            },
+            {
+              "$project": {
+                "_id": 0,
+                "customer_id": 1,
+                "branch_id": 1,
+                "signal": {
+                  "$literal": "review"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "$unionWith": {
+          "coll": "Transactions",
+          "pipeline": [
+            {
+              "$match": {
+                "status": "failed"
+              }
+            },
+            {
+              "$lookup": {
+                "from": "Accounts",
+                "localField": "account_id",
+                "foreignField": "account_id",
+                "as": "ref"
+              }
+            },
+            {
+              "$unwind": "$ref"
+            },
+            {
+              "$match": {
+                "$expr": {
+                  "$gte": [
+                    "$transaction_date",
+                    "$ref.opened_date"
+                  ]
+                }
+              }
+            },
+            {
+              "$set": {
+                "customer_id": "$ref.customer_id",
+                "branch_id": "$ref.branch_id"
+              }
+            },
+            {
+              "$lookup": {
+                "from": "Customers",
+                "localField": "customer_id",
+                "foreignField": "customer_id",
+                "as": "ref"
+              }
+            },
+            {
+              "$unwind": "$ref"
+            },
+            {
+              "$match": {
+                "$expr": {
+                  "$gte": [
+                    "$transaction_date",
+                    "$ref.customer_since"
+                  ]
+                }
+              }
+            },
+            {
+              "$project": {
+                "_id": 0,
+                "customer_id": 1,
+                "branch_id": 1,
+                "signal": {
+                  "$literal": "failure"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "$unionWith": {
+          "coll": "Accounts",
+          "pipeline": [
+            {
+              "$lookup": {
+                "from": "Customers",
+                "localField": "customer_id",
+                "foreignField": "customer_id",
+                "as": "ref"
+              }
+            },
+            {
+              "$unwind": "$ref"
+            },
+            {
+              "$match": {
+                "ref.kyc_status": {
+                  "$ne": "verified"
+                }
+              }
+            },
+            {
+              "$project": {
+                "_id": 0,
+                "customer_id": 1,
+                "branch_id": 1,
+                "signal": {
+                  "$literal": "KYC"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "$group": {
+          "_id": {
+            "branch": "$branch_id",
+            "customer": "$customer_id"
+          },
+          "signals": {
+            "$addToSet": "$signal"
+          }
+        }
+      },
+      {
+        "$match": {
+          "signals.1": {
+            "$exists": true
+          }
+        }
+      },
+      {
+        "$sort": {
+          "_id.branch": 1,
+          "_id.customer": 1
+        }
+      }
+    ]
+  },
+  "G1": {
+    "source": "Accounts",
+    "pipeline": [
+      {
+        "$match": {
+          "account_status": {
+            "$in": [
+              "closed",
+              "dormant"
+            ]
+          }
+        }
+      },
+      {
+        "$project": {
+          "_id": 0,
+          "customer_id": 1,
+          "branch_id": 1,
+          "signal": {
+            "$literal": "balance"
+          }
+        }
+      },
+      {
+        "$unionWith": {
+          "coll": "Loans",
+          "pipeline": [
+            {
+              "$match": {
+                "loan_status": "under_review"
+              }
+            },
+            {
+              "$project": {
+                "_id": 0,
+                "customer_id": 1,
+                "branch_id": 1,
+                "signal": {
+                  "$literal": "review"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "$unionWith": {
+          "coll": "Transactions",
+          "pipeline": [
+            {
+              "$match": {
+                "status": "failed"
+              }
+            },
+            {
+              "$lookup": {
+                "from": "Accounts",
+                "localField": "account_id",
+                "foreignField": "account_id",
+                "as": "ref"
+              }
+            },
+            {
+              "$unwind": "$ref"
+            },
+            {
+              "$match": {
+                "$expr": {
+                  "$gte": [
+                    "$transaction_date",
+                    "$ref.opened_date"
+                  ]
+                }
+              }
+            },
+            {
+              "$set": {
+                "customer_id": "$ref.customer_id",
+                "branch_id": "$ref.branch_id"
+              }
+            },
+            {
+              "$lookup": {
+                "from": "Customers",
+                "localField": "customer_id",
+                "foreignField": "customer_id",
+                "as": "ref"
+              }
+            },
+            {
+              "$unwind": "$ref"
+            },
+            {
+              "$match": {
+                "$expr": {
+                  "$gte": [
+                    "$transaction_date",
+                    "$ref.customer_since"
+                  ]
+                }
+              }
+            },
+            {
+              "$project": {
+                "_id": 0,
+                "customer_id": 1,
+                "branch_id": 1,
+                "signal": {
+                  "$literal": "failure"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "$unionWith": {
+          "coll": "Accounts",
+          "pipeline": [
+            {
+              "$lookup": {
+                "from": "Customers",
+                "localField": "customer_id",
+                "foreignField": "customer_id",
+                "as": "ref"
+              }
+            },
+            {
+              "$unwind": "$ref"
+            },
+            {
+              "$match": {
+                "ref.kyc_status": {
+                  "$ne": "verified"
+                }
+              }
+            },
+            {
+              "$project": {
+                "_id": 0,
+                "customer_id": 1,
+                "branch_id": 1,
+                "signal": {
+                  "$literal": "KYC"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "$group": {
+          "_id": {
+            "branch": "$branch_id",
+            "customer": "$customer_id"
+          },
+          "signals": {
+            "$addToSet": "$signal"
+          }
+        }
+      },
+      {
+        "$match": {
+          "signals.1": {
+            "$exists": true
+          }
+        }
+      },
+      {
+        "$group": {
+          "_id": "$_id.branch",
+          "cases": {
+            "$sum": 1
+          }
+        }
+      },
+      {
+        "$set": {
+          "branch_id": "$_id"
+        }
+      },
+      {
+        "$lookup": {
+          "from": "Branches",
+          "localField": "branch_id",
+          "foreignField": "branch_id",
+          "as": "ref"
+        }
+      },
+      {
+        "$unwind": "$ref"
+      },
+      {
+        "$project": {
+          "branch": "$ref.branch_name",
+          "cases": 1
+        }
+      },
+      {
+        "$sort": {
+          "cases": -1,
+          "_id": 1
+        }
+      }
+    ]
+  },
+  "L2": {
+    "source": "Loans",
+    "pipeline": [
+      {
+        "$group": {
+          "_id": {
+            "$substrBytes": [
+              "$start_date",
+              0,
+              4
+            ]
+          },
+          "loans": {
+            "$sum": 1
+          },
+          "closed": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$loan_status",
+                    "closed"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$set": {
+          "pct": {
+            "$round": [
+              {
+                "$multiply": [
+                  100,
+                  {
+                    "$divide": [
+                      "$closed",
+                      "$loans"
+                    ]
+                  }
+                ]
+              },
+              2
+            ]
+          }
+        }
+      },
+      {
+        "$sort": {
+          "_id": 1
+        }
+      }
+    ]
+  },
+  "L1": {
+    "source": "Loans",
+    "pipeline": [
+      {
+        "$lookup": {
+          "from": "Branches",
+          "localField": "branch_id",
+          "foreignField": "branch_id",
+          "as": "ref"
+        }
+      },
+      {
+        "$unwind": "$ref"
+      },
+      {
+        "$group": {
+          "_id": "$branch_id",
+          "branch": {
+            "$first": "$ref.branch_name"
+          },
+          "loans": {
+            "$sum": 1
+          },
+          "reviews": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$loan_status",
+                    "under_review"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$sort": {
+          "reviews": -1,
+          "_id": 1
+        }
+      }
+    ]
+  },
+  "B1": {
+    "source": "Branches",
+    "pipeline": [
+      {
+        "$lookup": {
+          "from": "Accounts",
+          "localField": "branch_id",
+          "foreignField": "branch_id",
+          "as": "accounts"
+        }
+      },
+      {
+        "$project": {
+          "_id": "$branch_id",
+          "branch": "$branch_name",
+          "active": {
+            "$size": {
+              "$filter": {
+                "input": "$accounts",
+                "as": "a",
+                "cond": {
+                  "$eq": [
+                    "$$a.account_status",
+                    "active"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "$sort": {
+          "active": -1,
+          "_id": 1
+        }
+      }
+    ]
+  }
+}

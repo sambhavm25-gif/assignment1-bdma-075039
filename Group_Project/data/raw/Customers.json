@@ -1,0 +1,6002 @@
+[
+  {
+    "customer_id": "C00001",
+    "city": "Delhi",
+    "customer_since": "2015-08-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00002",
+    "city": "Chennai",
+    "customer_since": "2015-02-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00003",
+    "city": "Gurugram",
+    "customer_since": "2019-10-30",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00004",
+    "city": "Mumbai",
+    "customer_since": "2023-01-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00005",
+    "city": "Hyderabad",
+    "customer_since": "2017-10-19",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00006",
+    "city": "Pune",
+    "customer_since": "2019-04-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00007",
+    "city": "Delhi",
+    "customer_since": "2020-03-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00008",
+    "city": "Pune",
+    "customer_since": "2018-08-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00009",
+    "city": "Jaipur",
+    "customer_since": "2018-11-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00010",
+    "city": "New Delhi",
+    "customer_since": "2019-12-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00011",
+    "city": "Delhi",
+    "customer_since": "2023-12-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00012",
+    "city": "Jaipur",
+    "customer_since": "2019-10-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00013",
+    "city": "Pune",
+    "customer_since": "2020-07-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00014",
+    "city": "Chennai",
+    "customer_since": "2023-12-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00015",
+    "city": "Gurugram",
+    "customer_since": "2017-06-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00016",
+    "city": "Gurugram",
+    "customer_since": "2023-07-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00017",
+    "city": "Bengaluru",
+    "customer_since": "2017-07-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00018",
+    "city": "Chennai",
+    "customer_since": "2017-07-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00019",
+    "city": "Gurugram",
+    "customer_since": "2026-03-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00020",
+    "city": "Chennai",
+    "customer_since": "2026-05-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00021",
+    "city": "Gurugram",
+    "customer_since": "2015-01-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00022",
+    "city": "Bengaluru",
+    "customer_since": "2020-05-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00023",
+    "city": "Hyderabad",
+    "customer_since": "2016-07-20",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00024",
+    "city": "Chennai",
+    "customer_since": "2018-09-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00025",
+    "city": "Hyderabad",
+    "customer_since": "2021-12-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00026",
+    "city": "Mumbai",
+    "customer_since": "2017-09-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00027",
+    "city": "Noida",
+    "customer_since": "2019-12-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00028",
+    "city": "Delhi",
+    "customer_since": "2016-08-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00029",
+    "city": "Lucknow",
+    "customer_since": "2025-08-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00030",
+    "city": "Bengaluru",
+    "customer_since": "2024-09-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00031",
+    "city": "Pune",
+    "customer_since": "2017-03-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00032",
+    "city": "Mumbai",
+    "customer_since": "2025-01-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00033",
+    "city": "Gurugram",
+    "customer_since": "2024-12-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00034",
+    "city": "Chennai",
+    "customer_since": "2015-05-01",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00035",
+    "city": "Jaipur",
+    "customer_since": "2019-10-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00036",
+    "city": "Delhi",
+    "customer_since": "2020-12-12",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00037",
+    "city": "Bengaluru",
+    "customer_since": "2018-06-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00038",
+    "city": "Jaipur",
+    "customer_since": "2016-05-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00039",
+    "city": "Delhi",
+    "customer_since": "2018-07-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00040",
+    "city": "Chennai",
+    "customer_since": "2016-07-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00041",
+    "city": "Jaipur",
+    "customer_since": "2015-11-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00042",
+    "city": "Pune",
+    "customer_since": "2020-11-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00043",
+    "city": "Mumbai",
+    "customer_since": "2021-09-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00044",
+    "city": "Noida",
+    "customer_since": "2016-08-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00045",
+    "city": "Chennai",
+    "customer_since": "2020-06-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00046",
+    "city": "Gurugram",
+    "customer_since": "2015-03-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00047",
+    "city": "Chennai",
+    "customer_since": "2018-01-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00048",
+    "city": "Noida",
+    "customer_since": "2019-09-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00049",
+    "city": "Jaipur",
+    "customer_since": "2016-02-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00050",
+    "city": "Pune",
+    "customer_since": "2017-12-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00051",
+    "city": "Lucknow",
+    "customer_since": "2015-03-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00052",
+    "city": "Gurugram",
+    "customer_since": "2018-04-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00053",
+    "city": "Delhi",
+    "customer_since": "2023-01-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00054",
+    "city": "Jaipur",
+    "customer_since": "2018-06-20",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00055",
+    "city": "Jaipur",
+    "customer_since": "2024-03-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00056",
+    "city": "Mumbai",
+    "customer_since": "2020-12-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00057",
+    "city": "Noida",
+    "customer_since": "2019-12-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00058",
+    "city": "Bengaluru",
+    "customer_since": "2020-01-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00059",
+    "city": "Jaipur",
+    "customer_since": "2021-04-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00060",
+    "city": "Chennai",
+    "customer_since": "2015-08-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00061",
+    "city": "Lucknow",
+    "customer_since": "2017-06-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00062",
+    "city": "Mumbai",
+    "customer_since": "2017-08-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00063",
+    "city": "Hyderabad",
+    "customer_since": "2015-01-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00064",
+    "city": "Chennai",
+    "customer_since": "2022-05-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00065",
+    "city": "Noida",
+    "customer_since": "2022-04-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00066",
+    "city": "Lucknow",
+    "customer_since": "2023-07-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00067",
+    "city": "Gurugram",
+    "customer_since": "2015-01-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00068",
+    "city": "Jaipur",
+    "customer_since": "2025-06-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00069",
+    "city": "Jaipur",
+    "customer_since": "2016-11-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00070",
+    "city": "Hyderabad",
+    "customer_since": "2021-12-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00071",
+    "city": "Jaipur",
+    "customer_since": "2025-08-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00072",
+    "city": "Noida",
+    "customer_since": "2023-08-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00073",
+    "city": "Jaipur",
+    "customer_since": "2017-05-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00074",
+    "city": "Jaipur",
+    "customer_since": "2025-06-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00075",
+    "city": "Jaipur",
+    "customer_since": "2022-02-12",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00076",
+    "city": "Bengaluru",
+    "customer_since": "2024-07-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00077",
+    "city": "Chennai",
+    "customer_since": "2025-02-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00078",
+    "city": "Jaipur",
+    "customer_since": "2025-11-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00079",
+    "city": "Lucknow",
+    "customer_since": "2020-04-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00080",
+    "city": "Mumbai",
+    "customer_since": "2020-03-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00081",
+    "city": "Gurugram",
+    "customer_since": "2022-06-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00082",
+    "city": "Pune",
+    "customer_since": "2023-09-26",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00083",
+    "city": "Hyderabad",
+    "customer_since": "2025-09-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00084",
+    "city": "Mumbai",
+    "customer_since": "2019-12-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00085",
+    "city": "Lucknow",
+    "customer_since": "2022-07-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00086",
+    "city": "Pune",
+    "customer_since": "2015-08-09",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00087",
+    "city": "Hyderabad",
+    "customer_since": "2024-08-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00088",
+    "city": "Bengaluru",
+    "customer_since": "2022-05-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00089",
+    "city": "Mumbai",
+    "customer_since": "2024-06-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00090",
+    "city": "Noida",
+    "customer_since": "2016-03-02",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00091",
+    "city": "Mumbai",
+    "customer_since": "2015-09-12",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00092",
+    "city": "Jaipur",
+    "customer_since": "2017-10-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00093",
+    "city": "Noida",
+    "customer_since": "2023-04-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00094",
+    "city": "Hyderabad",
+    "customer_since": "2021-12-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00095",
+    "city": "Delhi",
+    "customer_since": "2023-11-24",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00096",
+    "city": "Jaipur",
+    "customer_since": "2017-04-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00097",
+    "city": "Lucknow",
+    "customer_since": "2022-10-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00098",
+    "city": "Mumbai",
+    "customer_since": "2015-04-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00099",
+    "city": "Bengaluru",
+    "customer_since": "2018-06-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00100",
+    "city": "Chennai",
+    "customer_since": "2025-11-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00101",
+    "city": "Hyderabad",
+    "customer_since": "2021-04-03",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00102",
+    "city": "Jaipur",
+    "customer_since": "2022-07-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00103",
+    "city": "Mumbai",
+    "customer_since": "2020-10-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00104",
+    "city": "Hyderabad",
+    "customer_since": "2019-04-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00105",
+    "city": "Pune",
+    "customer_since": "2025-09-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00106",
+    "city": "Bengaluru",
+    "customer_since": "2021-08-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00107",
+    "city": "Jaipur",
+    "customer_since": "2025-08-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00108",
+    "city": "Mumbai",
+    "customer_since": "2022-11-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00109",
+    "city": "Lucknow",
+    "customer_since": "2019-04-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00110",
+    "city": "Chennai",
+    "customer_since": "2021-03-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00111",
+    "city": "Chennai",
+    "customer_since": "2021-08-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00112",
+    "city": "Gurugram",
+    "customer_since": "2017-11-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00113",
+    "city": "Delhi",
+    "customer_since": "2026-01-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00114",
+    "city": "Delhi",
+    "customer_since": "2024-11-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00115",
+    "city": "Delhi",
+    "customer_since": "2016-06-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00116",
+    "city": "Noida",
+    "customer_since": "2018-05-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00117",
+    "city": "Hyderabad",
+    "customer_since": "2024-05-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00118",
+    "city": "Hyderabad",
+    "customer_since": "2025-02-07",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00119",
+    "city": "Lucknow",
+    "customer_since": "2017-03-23",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00120",
+    "city": "Jaipur",
+    "customer_since": "2018-07-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00121",
+    "city": "Chennai",
+    "customer_since": "2025-02-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00122",
+    "city": "Bengaluru",
+    "customer_since": "2021-05-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00123",
+    "city": "Bengaluru",
+    "customer_since": "2019-06-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00124",
+    "city": "Chennai",
+    "customer_since": "2018-03-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00125",
+    "city": "Gurugram",
+    "customer_since": "2024-11-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00126",
+    "city": "Lucknow",
+    "customer_since": "2026-01-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00127",
+    "city": "Hyderabad",
+    "customer_since": "2020-08-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00128",
+    "city": "Jaipur",
+    "customer_since": "2015-11-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00129",
+    "city": "Gurugram",
+    "customer_since": "2021-03-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00130",
+    "city": "Hyderabad",
+    "customer_since": "2017-01-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00131",
+    "city": "Pune",
+    "customer_since": "2018-08-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00132",
+    "city": "Bengaluru",
+    "customer_since": "2025-03-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00133",
+    "city": "Lucknow",
+    "customer_since": "2026-07-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00134",
+    "city": "Delhi",
+    "customer_since": "2019-03-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00135",
+    "city": "Hyderabad",
+    "customer_since": "2019-07-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00136",
+    "city": "Gurugram",
+    "customer_since": "2017-09-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00137",
+    "city": "Hyderabad",
+    "customer_since": "2015-04-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00138",
+    "city": "Noida",
+    "customer_since": "2017-08-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00139",
+    "city": "Gurugram",
+    "customer_since": "2026-05-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00140",
+    "city": "Pune",
+    "customer_since": "2018-03-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00141",
+    "city": "Hyderabad",
+    "customer_since": "2021-03-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00142",
+    "city": "Pune",
+    "customer_since": "2020-12-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00143",
+    "city": "Lucknow",
+    "customer_since": "2018-05-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00144",
+    "city": "Bengaluru",
+    "customer_since": "2023-06-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00145",
+    "city": "Mumbai",
+    "customer_since": "2020-03-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00146",
+    "city": "Pune",
+    "customer_since": "2023-07-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00147",
+    "city": "Gurugram",
+    "customer_since": "2022-06-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00148",
+    "city": "Bengaluru",
+    "customer_since": "2018-03-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00149",
+    "city": "Gurugram",
+    "customer_since": "2022-08-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00150",
+    "city": "Pune",
+    "customer_since": "2023-07-11",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00151",
+    "city": "Bengaluru",
+    "customer_since": "2020-04-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00152",
+    "city": "Lucknow",
+    "customer_since": "2017-03-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00153",
+    "city": "Noida",
+    "customer_since": "2015-08-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00154",
+    "city": "Delhi",
+    "customer_since": "2018-04-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00155",
+    "city": "Pune",
+    "customer_since": "2018-10-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00156",
+    "city": "Hyderabad",
+    "customer_since": "2026-02-28",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00157",
+    "city": "Gurugram",
+    "customer_since": "2025-04-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00158",
+    "city": "Delhi",
+    "customer_since": "2018-07-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00159",
+    "city": "Mumbai",
+    "customer_since": "2020-08-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00160",
+    "city": "Lucknow",
+    "customer_since": "2020-04-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00161",
+    "city": "Mumbai",
+    "customer_since": "2015-06-29",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00162",
+    "city": "Pune",
+    "customer_since": "2026-02-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00163",
+    "city": "Lucknow",
+    "customer_since": "2019-11-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00164",
+    "city": "Hyderabad",
+    "customer_since": "2017-03-06",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00165",
+    "city": "Delhi",
+    "customer_since": "2023-03-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00166",
+    "city": "Noida",
+    "customer_since": "2018-12-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00167",
+    "city": "Chennai",
+    "customer_since": "2018-09-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00168",
+    "city": "Bengaluru",
+    "customer_since": "2025-07-03",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00169",
+    "city": "Gurugram",
+    "customer_since": "2023-03-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00170",
+    "city": "Pune",
+    "customer_since": "2025-03-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00171",
+    "city": "Lucknow",
+    "customer_since": "2017-06-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00172",
+    "city": "Bengaluru",
+    "customer_since": "2019-12-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00173",
+    "city": "Bengaluru",
+    "customer_since": "2018-02-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00174",
+    "city": "Delhi",
+    "customer_since": "2020-04-07",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00175",
+    "city": "Gurugram",
+    "customer_since": "2024-05-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00176",
+    "city": "Gurugram",
+    "customer_since": "2024-02-26",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00177",
+    "city": "Lucknow",
+    "customer_since": "2024-12-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00178",
+    "city": "Jaipur",
+    "customer_since": "2023-01-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00179",
+    "city": "Lucknow",
+    "customer_since": "2017-01-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00180",
+    "city": "Hyderabad",
+    "customer_since": "2020-06-18",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00181",
+    "city": "Hyderabad",
+    "customer_since": "2019-11-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00182",
+    "city": "Jaipur",
+    "customer_since": "2021-03-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00183",
+    "city": "Gurugram",
+    "customer_since": "2017-06-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00184",
+    "city": "Delhi",
+    "customer_since": "2022-04-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00185",
+    "city": "Lucknow",
+    "customer_since": "2017-07-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00186",
+    "city": "Bengaluru",
+    "customer_since": "2017-06-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00187",
+    "city": "Jaipur",
+    "customer_since": "2021-10-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00188",
+    "city": "Delhi",
+    "customer_since": "2017-06-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00189",
+    "city": "Bengaluru",
+    "customer_since": "2018-04-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00190",
+    "city": "Lucknow",
+    "customer_since": "2022-04-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00191",
+    "city": "Hyderabad",
+    "customer_since": "2024-08-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00192",
+    "city": "Noida",
+    "customer_since": "2025-02-16",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00193",
+    "city": "Pune",
+    "customer_since": "2024-04-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00194",
+    "city": "Mumbai",
+    "customer_since": "2023-05-25",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00195",
+    "city": "Bengaluru",
+    "customer_since": "2017-02-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00196",
+    "city": "Mumbai",
+    "customer_since": "2017-09-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00197",
+    "city": "Pune",
+    "customer_since": "2022-11-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00198",
+    "city": "Chennai",
+    "customer_since": "2020-01-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00199",
+    "city": "Mumbai",
+    "customer_since": "2020-01-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00200",
+    "city": "Chennai",
+    "customer_since": "2020-12-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00201",
+    "city": "Lucknow",
+    "customer_since": "2015-02-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00202",
+    "city": "Gurugram",
+    "customer_since": "2018-03-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00203",
+    "city": "Delhi",
+    "customer_since": "2023-06-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00204",
+    "city": "Mumbai",
+    "customer_since": "2016-11-26",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00205",
+    "city": "Gurugram",
+    "customer_since": "2016-10-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00206",
+    "city": "Pune",
+    "customer_since": "2021-02-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00207",
+    "city": "Chennai",
+    "customer_since": "2021-05-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00208",
+    "city": "Hyderabad",
+    "customer_since": "2016-01-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00209",
+    "city": "Hyderabad",
+    "customer_since": "2019-09-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00210",
+    "city": "Lucknow",
+    "customer_since": "2026-02-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00211",
+    "city": "Gurugram",
+    "customer_since": "2026-03-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00212",
+    "city": "Mumbai",
+    "customer_since": "2024-10-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00213",
+    "city": "Noida",
+    "customer_since": "2024-05-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00214",
+    "city": "Pune",
+    "customer_since": "2023-02-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00215",
+    "city": "Noida",
+    "customer_since": "2026-10-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00216",
+    "city": "Lucknow",
+    "customer_since": "2016-09-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00217",
+    "city": "Noida",
+    "customer_since": "2022-11-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00218",
+    "city": "Gurugram",
+    "customer_since": "2019-06-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00219",
+    "city": "Gurugram",
+    "customer_since": "2025-05-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00220",
+    "city": "Hyderabad",
+    "customer_since": "2022-02-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00221",
+    "city": "Noida",
+    "customer_since": "2021-02-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00222",
+    "city": "Mumbai",
+    "customer_since": "2025-02-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00223",
+    "city": "Mumbai",
+    "customer_since": "2026-05-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00224",
+    "city": "Hyderabad",
+    "customer_since": "2025-02-01",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00225",
+    "city": "Hyderabad",
+    "customer_since": "2026-03-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00226",
+    "city": "Delhi",
+    "customer_since": "2016-11-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00227",
+    "city": "Gurugram",
+    "customer_since": "2024-11-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00228",
+    "city": "Hyderabad",
+    "customer_since": "2023-09-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00229",
+    "city": "Mumbai",
+    "customer_since": "2016-06-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00230",
+    "city": "Chennai",
+    "customer_since": "2022-06-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00231",
+    "city": "Gurugram",
+    "customer_since": "2017-11-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00232",
+    "city": "Noida",
+    "customer_since": "2017-11-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00233",
+    "city": "Chennai",
+    "customer_since": "2026-05-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00234",
+    "city": "Mumbai",
+    "customer_since": "2025-11-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00235",
+    "city": "Gurugram",
+    "customer_since": "2026-05-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00236",
+    "city": "Chennai",
+    "customer_since": "2023-06-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00237",
+    "city": "Gurugram",
+    "customer_since": "2015-12-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00238",
+    "city": "Jaipur",
+    "customer_since": "2020-03-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00239",
+    "city": "Lucknow",
+    "customer_since": "2023-04-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00240",
+    "city": "Hyderabad",
+    "customer_since": "2023-07-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00241",
+    "city": "Pune",
+    "customer_since": "2020-08-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00242",
+    "city": "Bengaluru",
+    "customer_since": "2017-10-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00243",
+    "city": "Gurugram",
+    "customer_since": "2024-10-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00244",
+    "city": "Jaipur",
+    "customer_since": "2024-04-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00245",
+    "city": "Chennai",
+    "customer_since": "2023-05-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00246",
+    "city": "Mumbai",
+    "customer_since": "2018-04-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00247",
+    "city": "Lucknow",
+    "customer_since": "2025-07-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00248",
+    "city": "Delhi",
+    "customer_since": "2018-05-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00249",
+    "city": "Hyderabad",
+    "customer_since": "2020-04-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00250",
+    "city": "Delhi",
+    "customer_since": "2016-05-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00251",
+    "city": "Bengaluru",
+    "customer_since": "2020-06-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00252",
+    "city": "Lucknow",
+    "customer_since": "2020-05-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00253",
+    "city": "Gurugram",
+    "customer_since": "2026-05-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00254",
+    "city": "Chennai",
+    "customer_since": "2015-12-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00255",
+    "city": "Mumbai",
+    "customer_since": "2016-07-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00256",
+    "city": "Noida",
+    "customer_since": "2017-12-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00257",
+    "city": "Chennai",
+    "customer_since": "2025-06-03",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00258",
+    "city": "Bengaluru",
+    "customer_since": "2025-04-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00259",
+    "city": "Jaipur",
+    "customer_since": "2022-01-29",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00260",
+    "city": "Chennai",
+    "customer_since": "2020-09-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00261",
+    "city": "Jaipur",
+    "customer_since": "2022-06-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00262",
+    "city": "Mumbai",
+    "customer_since": "2023-09-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00263",
+    "city": "Gurugram",
+    "customer_since": "2026-08-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00264",
+    "city": "Noida",
+    "customer_since": "2021-08-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00265",
+    "city": "Noida",
+    "customer_since": "2024-12-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00266",
+    "city": "Pune",
+    "customer_since": "2025-01-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00267",
+    "city": "Mumbai",
+    "customer_since": "2016-09-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00268",
+    "city": "Pune",
+    "customer_since": "2015-09-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00269",
+    "city": "Hyderabad",
+    "customer_since": "2020-04-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00270",
+    "city": "Mumbai",
+    "customer_since": "2018-06-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00271",
+    "city": "Mumbai",
+    "customer_since": "2018-02-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00272",
+    "city": "Pune",
+    "customer_since": "2017-07-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00273",
+    "city": "Gurugram",
+    "customer_since": "2020-11-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00274",
+    "city": "Bengaluru",
+    "customer_since": "2019-06-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00275",
+    "city": "Noida",
+    "customer_since": "2016-12-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00276",
+    "city": "Mumbai",
+    "customer_since": "2021-07-06",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00277",
+    "city": "Gurugram",
+    "customer_since": "2020-01-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00278",
+    "city": "Jaipur",
+    "customer_since": "2015-08-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00279",
+    "city": "Hyderabad",
+    "customer_since": "2016-12-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00280",
+    "city": "Pune",
+    "customer_since": "2016-08-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00281",
+    "city": "Mumbai",
+    "customer_since": "2022-09-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00282",
+    "city": "Chennai",
+    "customer_since": "2024-09-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00283",
+    "city": "Delhi",
+    "customer_since": "2018-09-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00284",
+    "city": "Jaipur",
+    "customer_since": "2020-08-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00285",
+    "city": "Chennai",
+    "customer_since": "2017-02-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00286",
+    "city": "Gurugram",
+    "customer_since": "2022-07-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00287",
+    "city": "Hyderabad",
+    "customer_since": "2016-01-08",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00288",
+    "city": "Hyderabad",
+    "customer_since": "2015-09-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00289",
+    "city": "Chennai",
+    "customer_since": "2020-06-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00290",
+    "city": "Pune",
+    "customer_since": "2018-07-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00291",
+    "city": "Bengaluru",
+    "customer_since": "2022-01-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00292",
+    "city": "Mumbai",
+    "customer_since": "2026-07-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00293",
+    "city": "Mumbai",
+    "customer_since": "2025-01-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00294",
+    "city": "Noida",
+    "customer_since": "2020-07-26",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00295",
+    "city": "Gurugram",
+    "customer_since": "2019-04-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00296",
+    "city": "Bengaluru",
+    "customer_since": "2026-02-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00297",
+    "city": "Pune",
+    "customer_since": "2022-11-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00298",
+    "city": "Lucknow",
+    "customer_since": "2021-05-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00299",
+    "city": "Noida",
+    "customer_since": "2024-01-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00300",
+    "city": "Pune",
+    "customer_since": "2023-02-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00301",
+    "city": "Noida",
+    "customer_since": "2017-08-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00302",
+    "city": "Noida",
+    "customer_since": "2023-03-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00303",
+    "city": "Jaipur",
+    "customer_since": "2015-11-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00304",
+    "city": "Gurugram",
+    "customer_since": "2025-04-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00305",
+    "city": "Chennai",
+    "customer_since": "2018-08-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00306",
+    "city": "Hyderabad",
+    "customer_since": "2026-06-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00307",
+    "city": "Hyderabad",
+    "customer_since": "2023-04-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00308",
+    "city": "Noida",
+    "customer_since": "2025-08-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00309",
+    "city": "Hyderabad",
+    "customer_since": "2025-10-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00310",
+    "city": "Hyderabad",
+    "customer_since": "2015-09-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00311",
+    "city": "Noida",
+    "customer_since": "2024-05-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00312",
+    "city": "Jaipur",
+    "customer_since": "2016-05-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00313",
+    "city": "Chennai",
+    "customer_since": "2023-06-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00314",
+    "city": "Gurugram",
+    "customer_since": "2022-12-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00315",
+    "city": "Lucknow",
+    "customer_since": "2021-04-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00316",
+    "city": "Jaipur",
+    "customer_since": "2025-12-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00317",
+    "city": "Mumbai",
+    "customer_since": "2021-06-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00318",
+    "city": "Chennai",
+    "customer_since": "2018-04-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00319",
+    "city": "Lucknow",
+    "customer_since": "2025-09-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00320",
+    "city": "Chennai",
+    "customer_since": "2018-01-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00321",
+    "city": "Hyderabad",
+    "customer_since": "2020-01-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00322",
+    "city": "Delhi",
+    "customer_since": "2017-04-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00323",
+    "city": "Gurugram",
+    "customer_since": "2025-09-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00324",
+    "city": "Jaipur",
+    "customer_since": "2017-01-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00325",
+    "city": "Jaipur",
+    "customer_since": "2018-12-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00326",
+    "city": "Gurugram",
+    "customer_since": "2019-03-07",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00327",
+    "city": "Lucknow",
+    "customer_since": "2022-07-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00328",
+    "city": "Chennai",
+    "customer_since": "2025-07-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00329",
+    "city": "Noida",
+    "customer_since": "2020-10-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00330",
+    "city": "Delhi",
+    "customer_since": "2018-12-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00331",
+    "city": "Pune",
+    "customer_since": "2023-12-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00332",
+    "city": "Gurugram",
+    "customer_since": "2015-02-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00333",
+    "city": "Jaipur",
+    "customer_since": "2021-10-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00334",
+    "city": "Hyderabad",
+    "customer_since": "2020-04-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00335",
+    "city": "Noida",
+    "customer_since": "2026-04-09",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00336",
+    "city": "Lucknow",
+    "customer_since": "2019-12-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00337",
+    "city": "Gurugram",
+    "customer_since": "2024-04-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00338",
+    "city": "Bengaluru",
+    "customer_since": "2020-07-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00339",
+    "city": "Hyderabad",
+    "customer_since": "2023-02-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00340",
+    "city": "Hyderabad",
+    "customer_since": "2026-05-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00341",
+    "city": "Chennai",
+    "customer_since": "2024-11-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00342",
+    "city": "Jaipur",
+    "customer_since": "2024-12-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00343",
+    "city": "Bengaluru",
+    "customer_since": "2016-04-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00344",
+    "city": "Lucknow",
+    "customer_since": "2019-11-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00345",
+    "city": "Delhi",
+    "customer_since": "2016-05-08",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00346",
+    "city": "Noida",
+    "customer_since": "2019-01-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00347",
+    "city": "Pune",
+    "customer_since": "2023-06-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00348",
+    "city": "Chennai",
+    "customer_since": "2019-01-02",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00349",
+    "city": "Pune",
+    "customer_since": "2015-01-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00350",
+    "city": "Lucknow",
+    "customer_since": "2024-07-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00351",
+    "city": "Jaipur",
+    "customer_since": "2021-03-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00352",
+    "city": "Noida",
+    "customer_since": "2015-05-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00353",
+    "city": "Noida",
+    "customer_since": "2016-02-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00354",
+    "city": "Delhi",
+    "customer_since": "2019-11-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00355",
+    "city": "Delhi",
+    "customer_since": "2022-02-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00356",
+    "city": "Mumbai",
+    "customer_since": "2019-12-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00357",
+    "city": "Lucknow",
+    "customer_since": "2024-07-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00358",
+    "city": "Delhi",
+    "customer_since": "2026-10-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00359",
+    "city": "Pune",
+    "customer_since": "2019-02-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00360",
+    "city": "Bengaluru",
+    "customer_since": "2018-03-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00361",
+    "city": "Delhi",
+    "customer_since": "2018-01-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00362",
+    "city": "Lucknow",
+    "customer_since": "2025-02-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00363",
+    "city": "Noida",
+    "customer_since": "2016-02-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00364",
+    "city": "Hyderabad",
+    "customer_since": "2019-11-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00365",
+    "city": "Mumbai",
+    "customer_since": "2019-04-06",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00366",
+    "city": "Noida",
+    "customer_since": "2023-11-24",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00367",
+    "city": "Chennai",
+    "customer_since": "2025-06-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00368",
+    "city": "Mumbai",
+    "customer_since": "2026-02-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00369",
+    "city": "Bengaluru",
+    "customer_since": "2022-01-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00370",
+    "city": "Hyderabad",
+    "customer_since": "2020-11-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00371",
+    "city": "Hyderabad",
+    "customer_since": "2018-06-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00372",
+    "city": "Jaipur",
+    "customer_since": "2026-03-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00373",
+    "city": "Mumbai",
+    "customer_since": "2026-01-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00374",
+    "city": "Mumbai",
+    "customer_since": "2025-12-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00375",
+    "city": "Chennai",
+    "customer_since": "2016-02-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00376",
+    "city": "Pune",
+    "customer_since": "2016-07-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00377",
+    "city": "Delhi",
+    "customer_since": "2016-05-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00378",
+    "city": "Hyderabad",
+    "customer_since": "2015-02-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00379",
+    "city": "Pune",
+    "customer_since": "2021-06-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00380",
+    "city": "Pune",
+    "customer_since": "2018-05-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00381",
+    "city": "Hyderabad",
+    "customer_since": "2020-12-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00382",
+    "city": "Noida",
+    "customer_since": "2020-01-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00383",
+    "city": "Noida",
+    "customer_since": "2023-06-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00384",
+    "city": "Delhi",
+    "customer_since": "2026-03-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00385",
+    "city": "Mumbai",
+    "customer_since": "2015-12-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00386",
+    "city": "Hyderabad",
+    "customer_since": "2021-04-15",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00387",
+    "city": "Hyderabad",
+    "customer_since": "2019-08-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00388",
+    "city": "Pune",
+    "customer_since": "2023-09-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00389",
+    "city": "Chennai",
+    "customer_since": "2016-10-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00390",
+    "city": "Mumbai",
+    "customer_since": "2016-09-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00391",
+    "city": "Hyderabad",
+    "customer_since": "2015-08-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00392",
+    "city": "Bengaluru",
+    "customer_since": "2024-09-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00393",
+    "city": "Hyderabad",
+    "customer_since": "2020-07-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00394",
+    "city": "Noida",
+    "customer_since": "2023-09-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00395",
+    "city": "Noida",
+    "customer_since": "2023-01-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00396",
+    "city": "Noida",
+    "customer_since": "2025-01-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00397",
+    "city": "Chennai",
+    "customer_since": "2022-12-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00398",
+    "city": "Hyderabad",
+    "customer_since": "2015-04-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00399",
+    "city": "Pune",
+    "customer_since": "2026-09-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00400",
+    "city": "Pune",
+    "customer_since": "2021-01-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00401",
+    "city": "Noida",
+    "customer_since": "2021-09-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00402",
+    "city": "Noida",
+    "customer_since": "2019-05-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00403",
+    "city": "Gurugram",
+    "customer_since": "2023-07-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00404",
+    "city": "Mumbai",
+    "customer_since": "2021-09-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00405",
+    "city": "Jaipur",
+    "customer_since": "2022-02-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00406",
+    "city": "Bengaluru",
+    "customer_since": "2023-06-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00407",
+    "city": "Pune",
+    "customer_since": "2019-01-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00408",
+    "city": "Chennai",
+    "customer_since": "2024-10-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00409",
+    "city": "Noida",
+    "customer_since": "2021-10-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00410",
+    "city": "Gurugram",
+    "customer_since": "2025-01-26",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00411",
+    "city": "Bengaluru",
+    "customer_since": "2024-05-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00412",
+    "city": "Mumbai",
+    "customer_since": "2017-06-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00413",
+    "city": "Mumbai",
+    "customer_since": "2023-12-18",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00414",
+    "city": "Mumbai",
+    "customer_since": "2020-10-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00415",
+    "city": "Chennai",
+    "customer_since": "2024-12-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00416",
+    "city": "Bengaluru",
+    "customer_since": "2022-09-26",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00417",
+    "city": "Bengaluru",
+    "customer_since": "2017-08-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00418",
+    "city": "Gurugram",
+    "customer_since": "2019-08-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00419",
+    "city": "Mumbai",
+    "customer_since": "2022-02-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00420",
+    "city": "Delhi",
+    "customer_since": "2018-09-08",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00421",
+    "city": "Jaipur",
+    "customer_since": "2022-06-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00422",
+    "city": "Bengaluru",
+    "customer_since": "2019-03-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00423",
+    "city": "Pune",
+    "customer_since": "2025-01-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00424",
+    "city": "Pune",
+    "customer_since": "2021-03-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00425",
+    "city": "Noida",
+    "customer_since": "2019-03-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00426",
+    "city": "Jaipur",
+    "customer_since": "2022-01-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00427",
+    "city": "Hyderabad",
+    "customer_since": "2022-11-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00428",
+    "city": "Hyderabad",
+    "customer_since": "2016-11-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00429",
+    "city": "Mumbai",
+    "customer_since": "2019-02-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00430",
+    "city": "Gurugram",
+    "customer_since": "2023-08-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00431",
+    "city": "Bengaluru",
+    "customer_since": "2018-09-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00432",
+    "city": "Gurugram",
+    "customer_since": "2023-01-20",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00433",
+    "city": "Bengaluru",
+    "customer_since": "2026-05-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00434",
+    "city": "Pune",
+    "customer_since": "2025-12-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00435",
+    "city": "Hyderabad",
+    "customer_since": "2021-07-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00436",
+    "city": "Jaipur",
+    "customer_since": "2026-02-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00437",
+    "city": "Noida",
+    "customer_since": "2023-03-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00438",
+    "city": "Delhi",
+    "customer_since": "2017-04-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00439",
+    "city": "Jaipur",
+    "customer_since": "2020-11-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00440",
+    "city": "Noida",
+    "customer_since": "2019-09-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00441",
+    "city": "Hyderabad",
+    "customer_since": "2018-09-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00442",
+    "city": "Jaipur",
+    "customer_since": "2021-04-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00443",
+    "city": "Gurugram",
+    "customer_since": "2020-12-30",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00444",
+    "city": "Chennai",
+    "customer_since": "2016-04-30",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00445",
+    "city": "Gurugram",
+    "customer_since": "2020-07-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00446",
+    "city": "Pune",
+    "customer_since": "2024-04-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00447",
+    "city": "Noida",
+    "customer_since": "2023-04-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00448",
+    "city": "Bengaluru",
+    "customer_since": "2025-04-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00449",
+    "city": "Mumbai",
+    "customer_since": "2019-11-20",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00450",
+    "city": "Jaipur",
+    "customer_since": "2022-07-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00451",
+    "city": "Gurugram",
+    "customer_since": "2016-02-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00452",
+    "city": "Bengaluru",
+    "customer_since": "2025-03-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00453",
+    "city": "Pune",
+    "customer_since": "2018-07-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00454",
+    "city": "Lucknow",
+    "customer_since": "2016-11-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00455",
+    "city": "Gurugram",
+    "customer_since": "2020-04-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00456",
+    "city": "Noida",
+    "customer_since": "2016-09-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00457",
+    "city": "Jaipur",
+    "customer_since": "2015-03-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00458",
+    "city": "Noida",
+    "customer_since": "2016-08-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00459",
+    "city": "Noida",
+    "customer_since": "2021-09-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00460",
+    "city": "Gurugram",
+    "customer_since": "2018-09-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00461",
+    "city": "Jaipur",
+    "customer_since": "2019-11-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00462",
+    "city": "Noida",
+    "customer_since": "2022-11-19",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00463",
+    "city": "Mumbai",
+    "customer_since": "2020-07-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00464",
+    "city": "Hyderabad",
+    "customer_since": "2021-10-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00465",
+    "city": "Hyderabad",
+    "customer_since": "2021-08-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00466",
+    "city": "Jaipur",
+    "customer_since": "2026-03-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00467",
+    "city": "Noida",
+    "customer_since": "2022-02-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00468",
+    "city": "Hyderabad",
+    "customer_since": "2025-07-25",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00469",
+    "city": "Noida",
+    "customer_since": "2020-11-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00470",
+    "city": "Delhi",
+    "customer_since": "2024-04-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00471",
+    "city": "Pune",
+    "customer_since": "2018-06-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00472",
+    "city": "Lucknow",
+    "customer_since": "2022-04-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00473",
+    "city": "Noida",
+    "customer_since": "2016-04-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00474",
+    "city": "Pune",
+    "customer_since": "2021-12-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00475",
+    "city": "Gurugram",
+    "customer_since": "2015-04-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00476",
+    "city": "Mumbai",
+    "customer_since": "2018-09-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00477",
+    "city": "Lucknow",
+    "customer_since": "2024-08-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00478",
+    "city": "Noida",
+    "customer_since": "2026-02-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00479",
+    "city": "Mumbai",
+    "customer_since": "2023-04-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00480",
+    "city": "Noida",
+    "customer_since": "2020-02-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00481",
+    "city": "Delhi",
+    "customer_since": "2016-01-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00482",
+    "city": "Pune",
+    "customer_since": "2020-01-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00483",
+    "city": "Pune",
+    "customer_since": "2023-05-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00484",
+    "city": "Delhi",
+    "customer_since": "2016-01-12",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00485",
+    "city": "Noida",
+    "customer_since": "2022-05-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00486",
+    "city": "Bengaluru",
+    "customer_since": "2021-10-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00487",
+    "city": "Jaipur",
+    "customer_since": "2019-05-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00488",
+    "city": "Chennai",
+    "customer_since": "2015-07-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00489",
+    "city": "Mumbai",
+    "customer_since": "2021-11-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00490",
+    "city": "Chennai",
+    "customer_since": "2018-03-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00491",
+    "city": "Noida",
+    "customer_since": "2024-04-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00492",
+    "city": "Mumbai",
+    "customer_since": "2026-05-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00493",
+    "city": "Pune",
+    "customer_since": "2024-10-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00494",
+    "city": "Gurugram",
+    "customer_since": "2023-10-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00495",
+    "city": "Mumbai",
+    "customer_since": "2016-09-03",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00496",
+    "city": "Gurugram",
+    "customer_since": "2018-09-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00497",
+    "city": "Mumbai",
+    "customer_since": "2019-08-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00498",
+    "city": "Bengaluru",
+    "customer_since": "2018-07-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00499",
+    "city": "Lucknow",
+    "customer_since": "2018-04-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00500",
+    "city": "Jaipur",
+    "customer_since": "2021-09-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00501",
+    "city": "Gurugram",
+    "customer_since": "2017-02-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00502",
+    "city": "Gurugram",
+    "customer_since": "2017-12-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00503",
+    "city": "Pune",
+    "customer_since": "2020-10-21",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00504",
+    "city": "Noida",
+    "customer_since": "2017-11-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00505",
+    "city": "Mumbai",
+    "customer_since": "2018-10-08",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00506",
+    "city": "Pune",
+    "customer_since": "2024-07-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00507",
+    "city": "Jaipur",
+    "customer_since": "2018-05-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00508",
+    "city": "Hyderabad",
+    "customer_since": "2026-03-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00509",
+    "city": "Chennai",
+    "customer_since": "2023-08-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00510",
+    "city": "Jaipur",
+    "customer_since": "2015-06-09",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00511",
+    "city": "Mumbai",
+    "customer_since": "2022-09-19",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00512",
+    "city": "Chennai",
+    "customer_since": "2015-08-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00513",
+    "city": "Jaipur",
+    "customer_since": "2016-04-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00514",
+    "city": "Bengaluru",
+    "customer_since": "2018-07-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00515",
+    "city": "Jaipur",
+    "customer_since": "2019-12-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00516",
+    "city": "Pune",
+    "customer_since": "2020-04-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00517",
+    "city": "Mumbai",
+    "customer_since": "2018-03-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00518",
+    "city": "Jaipur",
+    "customer_since": "2025-12-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00519",
+    "city": "Delhi",
+    "customer_since": "2025-09-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00520",
+    "city": "Hyderabad",
+    "customer_since": "2018-12-24",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00521",
+    "city": "Mumbai",
+    "customer_since": "2017-06-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00522",
+    "city": "Mumbai",
+    "customer_since": "2017-04-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00523",
+    "city": "Mumbai",
+    "customer_since": "2025-12-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00524",
+    "city": "Gurugram",
+    "customer_since": "2020-01-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00525",
+    "city": "Gurugram",
+    "customer_since": "2017-11-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00526",
+    "city": "Delhi",
+    "customer_since": "2019-01-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00527",
+    "city": "Hyderabad",
+    "customer_since": "2026-02-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00528",
+    "city": "Noida",
+    "customer_since": "2016-12-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00529",
+    "city": "Mumbai",
+    "customer_since": "2020-08-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00530",
+    "city": "Mumbai",
+    "customer_since": "2016-01-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00531",
+    "city": "Pune",
+    "customer_since": "2023-06-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00532",
+    "city": "Pune",
+    "customer_since": "2018-08-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00533",
+    "city": "Delhi",
+    "customer_since": "2017-05-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00534",
+    "city": "Gurugram",
+    "customer_since": "2017-02-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00535",
+    "city": "Hyderabad",
+    "customer_since": "2018-09-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00536",
+    "city": "Pune",
+    "customer_since": "2019-08-11",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00537",
+    "city": "Pune",
+    "customer_since": "2020-12-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00538",
+    "city": "Lucknow",
+    "customer_since": "2026-01-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00539",
+    "city": "Mumbai",
+    "customer_since": "2025-10-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00540",
+    "city": "Delhi",
+    "customer_since": "2016-11-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00541",
+    "city": "Noida",
+    "customer_since": "2025-12-20",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00542",
+    "city": "Lucknow",
+    "customer_since": "2019-02-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00543",
+    "city": "Pune",
+    "customer_since": "2020-11-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00544",
+    "city": "Lucknow",
+    "customer_since": "2018-05-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00545",
+    "city": "Noida",
+    "customer_since": "2024-04-14",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00546",
+    "city": "Hyderabad",
+    "customer_since": "2026-09-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00547",
+    "city": "Chennai",
+    "customer_since": "2021-09-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00548",
+    "city": "Delhi",
+    "customer_since": "2017-09-12",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00549",
+    "city": "Bengaluru",
+    "customer_since": "2017-10-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00550",
+    "city": "Noida",
+    "customer_since": "2020-10-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00551",
+    "city": "Noida",
+    "customer_since": "2022-04-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00552",
+    "city": "Chennai",
+    "customer_since": "2024-05-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00553",
+    "city": "Gurugram",
+    "customer_since": "2017-05-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00554",
+    "city": "Noida",
+    "customer_since": "2024-03-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00555",
+    "city": "Bengaluru",
+    "customer_since": "2018-11-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00556",
+    "city": "Gurugram",
+    "customer_since": "2015-11-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00557",
+    "city": "Mumbai",
+    "customer_since": "2021-01-09",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00558",
+    "city": "Delhi",
+    "customer_since": "2021-12-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00559",
+    "city": "Bengaluru",
+    "customer_since": "2021-09-27",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00560",
+    "city": "Bengaluru",
+    "customer_since": "2017-01-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00561",
+    "city": "Jaipur",
+    "customer_since": "2023-05-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00562",
+    "city": "Chennai",
+    "customer_since": "2024-01-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00563",
+    "city": "Chennai",
+    "customer_since": "2019-07-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00564",
+    "city": "Jaipur",
+    "customer_since": "2019-06-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00565",
+    "city": "Bengaluru",
+    "customer_since": "2015-09-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00566",
+    "city": "Bengaluru",
+    "customer_since": "2022-11-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00567",
+    "city": "Lucknow",
+    "customer_since": "2016-02-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00568",
+    "city": "Hyderabad",
+    "customer_since": "2019-08-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00569",
+    "city": "Pune",
+    "customer_since": "2025-08-19",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00570",
+    "city": "Gurugram",
+    "customer_since": "2020-08-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00571",
+    "city": "Lucknow",
+    "customer_since": "2025-04-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00572",
+    "city": "Bengaluru",
+    "customer_since": "2017-04-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00573",
+    "city": "Mumbai",
+    "customer_since": "2021-09-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00574",
+    "city": "Bengaluru",
+    "customer_since": "2021-03-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00575",
+    "city": "Lucknow",
+    "customer_since": "2016-04-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00576",
+    "city": "Hyderabad",
+    "customer_since": "2015-07-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00577",
+    "city": "Lucknow",
+    "customer_since": "2023-09-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00578",
+    "city": "Hyderabad",
+    "customer_since": "2019-12-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00579",
+    "city": "Bengaluru",
+    "customer_since": "2019-01-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00580",
+    "city": "Bengaluru",
+    "customer_since": "2022-07-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00581",
+    "city": "Jaipur",
+    "customer_since": "2024-06-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00582",
+    "city": "Mumbai",
+    "customer_since": "2025-05-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00583",
+    "city": "Bengaluru",
+    "customer_since": "2025-08-04",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00584",
+    "city": "Chennai",
+    "customer_since": "2021-09-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00585",
+    "city": "Gurugram",
+    "customer_since": "2025-04-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00586",
+    "city": "Gurugram",
+    "customer_since": "2022-01-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00587",
+    "city": "Delhi",
+    "customer_since": "2018-07-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00588",
+    "city": "Noida",
+    "customer_since": "2024-01-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00589",
+    "city": "Bengaluru",
+    "customer_since": "2019-06-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00590",
+    "city": "Delhi",
+    "customer_since": "2019-04-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00591",
+    "city": "Delhi",
+    "customer_since": "2021-12-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00592",
+    "city": "Pune",
+    "customer_since": "2016-06-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00593",
+    "city": "Lucknow",
+    "customer_since": "2026-10-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00594",
+    "city": "Gurugram",
+    "customer_since": "2019-03-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00595",
+    "city": "Pune",
+    "customer_since": "2019-09-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00596",
+    "city": "Hyderabad",
+    "customer_since": "2015-11-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00597",
+    "city": "Lucknow",
+    "customer_since": "2017-06-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00598",
+    "city": "Delhi",
+    "customer_since": "2024-12-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00599",
+    "city": "Chennai",
+    "customer_since": "2019-08-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00600",
+    "city": "Delhi",
+    "customer_since": "2026-09-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00601",
+    "city": "Hyderabad",
+    "customer_since": "2026-06-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00602",
+    "city": "Noida",
+    "customer_since": "2026-03-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00603",
+    "city": "Jaipur",
+    "customer_since": "2023-01-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00604",
+    "city": "Lucknow",
+    "customer_since": "2019-08-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00605",
+    "city": "Bengaluru",
+    "customer_since": "2016-12-30",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00606",
+    "city": "Hyderabad",
+    "customer_since": "2016-09-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00607",
+    "city": "Noida",
+    "customer_since": "2021-08-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00608",
+    "city": "Delhi",
+    "customer_since": "2021-07-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00609",
+    "city": "Mumbai",
+    "customer_since": "2016-01-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00610",
+    "city": "Gurugram",
+    "customer_since": "2021-01-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00611",
+    "city": "Noida",
+    "customer_since": "2017-07-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00612",
+    "city": "Bengaluru",
+    "customer_since": "2024-06-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00613",
+    "city": "Gurugram",
+    "customer_since": "2018-07-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00614",
+    "city": "Hyderabad",
+    "customer_since": "2019-01-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00615",
+    "city": "Mumbai",
+    "customer_since": "2025-11-01",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00616",
+    "city": "Noida",
+    "customer_since": "2020-11-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00617",
+    "city": "Delhi",
+    "customer_since": "2022-08-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00618",
+    "city": "Hyderabad",
+    "customer_since": "2025-10-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00619",
+    "city": "Pune",
+    "customer_since": "2015-04-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00620",
+    "city": "Gurugram",
+    "customer_since": "2018-09-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00621",
+    "city": "Bengaluru",
+    "customer_since": "2016-02-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00622",
+    "city": "Chennai",
+    "customer_since": "2016-10-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00623",
+    "city": "Hyderabad",
+    "customer_since": "2022-02-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00624",
+    "city": "Bengaluru",
+    "customer_since": "2015-10-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00625",
+    "city": "Delhi",
+    "customer_since": "2026-05-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00626",
+    "city": "Bengaluru",
+    "customer_since": "2020-01-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00627",
+    "city": "Mumbai",
+    "customer_since": "2023-02-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00628",
+    "city": "Noida",
+    "customer_since": "2015-01-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00629",
+    "city": "Lucknow",
+    "customer_since": "2016-01-11",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00630",
+    "city": "Bengaluru",
+    "customer_since": "2017-05-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00631",
+    "city": "Jaipur",
+    "customer_since": "2025-04-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00632",
+    "city": "Jaipur",
+    "customer_since": "2016-01-16",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00633",
+    "city": "Hyderabad",
+    "customer_since": "2026-04-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00634",
+    "city": "Bengaluru",
+    "customer_since": "2024-09-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00635",
+    "city": "Bengaluru",
+    "customer_since": "2017-11-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00636",
+    "city": "Hyderabad",
+    "customer_since": "2023-08-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00637",
+    "city": "Hyderabad",
+    "customer_since": "2021-08-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00638",
+    "city": "Gurugram",
+    "customer_since": "2021-09-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00639",
+    "city": "Chennai",
+    "customer_since": "2019-07-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00640",
+    "city": "Lucknow",
+    "customer_since": "2018-12-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00641",
+    "city": "Mumbai",
+    "customer_since": "2024-05-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00642",
+    "city": "Chennai",
+    "customer_since": "2026-09-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00643",
+    "city": "Pune",
+    "customer_since": "2019-06-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00644",
+    "city": "Gurugram",
+    "customer_since": "2016-05-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00645",
+    "city": "Lucknow",
+    "customer_since": "2023-01-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00646",
+    "city": "Noida",
+    "customer_since": "2023-09-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00647",
+    "city": "Lucknow",
+    "customer_since": "2024-05-05",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00648",
+    "city": "Mumbai",
+    "customer_since": "2019-07-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00649",
+    "city": "Bengaluru",
+    "customer_since": "2019-05-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00650",
+    "city": "Jaipur",
+    "customer_since": "2019-03-12",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00651",
+    "city": "Chennai",
+    "customer_since": "2021-04-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00652",
+    "city": "Gurugram",
+    "customer_since": "2022-05-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00653",
+    "city": "Gurugram",
+    "customer_since": "2021-10-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00654",
+    "city": "Hyderabad",
+    "customer_since": "2019-12-07",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00655",
+    "city": "Chennai",
+    "customer_since": "2024-04-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00656",
+    "city": "Pune",
+    "customer_since": "2022-06-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00657",
+    "city": "Lucknow",
+    "customer_since": "2025-08-26",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00658",
+    "city": "Delhi",
+    "customer_since": "2020-05-22",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00659",
+    "city": "Hyderabad",
+    "customer_since": "2023-07-22",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00660",
+    "city": "Noida",
+    "customer_since": "2015-07-22",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00661",
+    "city": "Mumbai",
+    "customer_since": "2025-12-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00662",
+    "city": "Jaipur",
+    "customer_since": "2018-10-03",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00663",
+    "city": "Chennai",
+    "customer_since": "2019-09-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00664",
+    "city": "Jaipur",
+    "customer_since": "2024-10-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00665",
+    "city": "Noida",
+    "customer_since": "2015-11-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00666",
+    "city": "Delhi",
+    "customer_since": "2020-02-08",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00667",
+    "city": "Pune",
+    "customer_since": "2024-09-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00668",
+    "city": "Pune",
+    "customer_since": "2016-01-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00669",
+    "city": "Noida",
+    "customer_since": "2021-07-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00670",
+    "city": "Lucknow",
+    "customer_since": "2023-07-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00671",
+    "city": "Delhi",
+    "customer_since": "2018-01-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00672",
+    "city": "Chennai",
+    "customer_since": "2023-05-15",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00673",
+    "city": "Delhi",
+    "customer_since": "2017-10-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00674",
+    "city": "Hyderabad",
+    "customer_since": "2016-11-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00675",
+    "city": "Mumbai",
+    "customer_since": "2018-03-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00676",
+    "city": "Jaipur",
+    "customer_since": "2017-07-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00677",
+    "city": "Hyderabad",
+    "customer_since": "2025-05-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00678",
+    "city": "Noida",
+    "customer_since": "2017-03-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00679",
+    "city": "Hyderabad",
+    "customer_since": "2020-04-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00680",
+    "city": "Hyderabad",
+    "customer_since": "2025-11-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00681",
+    "city": "Hyderabad",
+    "customer_since": "2023-03-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00682",
+    "city": "Pune",
+    "customer_since": "2019-12-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00683",
+    "city": "Pune",
+    "customer_since": "2022-06-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00684",
+    "city": "Bengaluru",
+    "customer_since": "2025-12-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00685",
+    "city": "Gurugram",
+    "customer_since": "2019-05-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00686",
+    "city": "Noida",
+    "customer_since": "2015-09-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00687",
+    "city": "Hyderabad",
+    "customer_since": "2015-10-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00688",
+    "city": "Chennai",
+    "customer_since": "2023-03-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00689",
+    "city": "Hyderabad",
+    "customer_since": "2026-06-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00690",
+    "city": "Mumbai",
+    "customer_since": "2018-09-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00691",
+    "city": "Gurugram",
+    "customer_since": "2025-11-04",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00692",
+    "city": "Delhi",
+    "customer_since": "2016-05-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00693",
+    "city": "Jaipur",
+    "customer_since": "2023-02-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00694",
+    "city": "Bengaluru",
+    "customer_since": "2017-04-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00695",
+    "city": "Chennai",
+    "customer_since": "2018-11-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00696",
+    "city": "Pune",
+    "customer_since": "2026-08-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00697",
+    "city": "Jaipur",
+    "customer_since": "2025-12-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00698",
+    "city": "Hyderabad",
+    "customer_since": "2018-09-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00699",
+    "city": "Chennai",
+    "customer_since": "2018-07-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00700",
+    "city": "Noida",
+    "customer_since": "2017-07-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00701",
+    "city": "Bengaluru",
+    "customer_since": "2024-03-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00702",
+    "city": "Delhi",
+    "customer_since": "2018-01-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00703",
+    "city": "Delhi",
+    "customer_since": "2020-10-16",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00704",
+    "city": "Chennai",
+    "customer_since": "2021-05-11",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00705",
+    "city": "Jaipur",
+    "customer_since": "2018-10-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00706",
+    "city": "Pune",
+    "customer_since": "2026-06-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00707",
+    "city": "Mumbai",
+    "customer_since": "2020-02-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00708",
+    "city": "Gurugram",
+    "customer_since": "2026-04-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00709",
+    "city": "Gurugram",
+    "customer_since": "2015-11-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00710",
+    "city": "Chennai",
+    "customer_since": "2025-10-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00711",
+    "city": "Hyderabad",
+    "customer_since": "2026-09-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00712",
+    "city": "Delhi",
+    "customer_since": "2023-07-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00713",
+    "city": "Hyderabad",
+    "customer_since": "2025-09-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00714",
+    "city": "Noida",
+    "customer_since": "2020-10-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00715",
+    "city": "Delhi",
+    "customer_since": "2015-02-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00716",
+    "city": "Jaipur",
+    "customer_since": "2018-06-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00717",
+    "city": "Hyderabad",
+    "customer_since": "2023-03-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00718",
+    "city": "Pune",
+    "customer_since": "2019-01-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00719",
+    "city": "Chennai",
+    "customer_since": "2023-12-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00720",
+    "city": "Noida",
+    "customer_since": "2017-04-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00721",
+    "city": "Pune",
+    "customer_since": "2018-08-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00722",
+    "city": "Delhi",
+    "customer_since": "2024-10-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00723",
+    "city": "Lucknow",
+    "customer_since": "2023-08-15",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00724",
+    "city": "Pune",
+    "customer_since": "2016-04-15",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00725",
+    "city": "Gurugram",
+    "customer_since": "2026-08-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00726",
+    "city": "Delhi",
+    "customer_since": "2018-10-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00727",
+    "city": "Mumbai",
+    "customer_since": "2016-12-12",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00728",
+    "city": "Pune",
+    "customer_since": "2019-06-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00729",
+    "city": "Noida",
+    "customer_since": "2022-10-17",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00730",
+    "city": "Lucknow",
+    "customer_since": "2024-01-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00731",
+    "city": "Lucknow",
+    "customer_since": "2016-08-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00732",
+    "city": "Mumbai",
+    "customer_since": "2020-08-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00733",
+    "city": "Pune",
+    "customer_since": "2022-08-14",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00734",
+    "city": "Bengaluru",
+    "customer_since": "2025-10-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00735",
+    "city": "Noida",
+    "customer_since": "2020-02-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00736",
+    "city": "Pune",
+    "customer_since": "2020-11-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00737",
+    "city": "Noida",
+    "customer_since": "2016-09-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00738",
+    "city": "Gurugram",
+    "customer_since": "2021-01-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00739",
+    "city": "Jaipur",
+    "customer_since": "2020-06-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00740",
+    "city": "Jaipur",
+    "customer_since": "2022-12-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00741",
+    "city": "Noida",
+    "customer_since": "2015-02-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00742",
+    "city": "Chennai",
+    "customer_since": "2022-01-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00743",
+    "city": "Hyderabad",
+    "customer_since": "2021-04-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00744",
+    "city": "Hyderabad",
+    "customer_since": "2025-09-23",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00745",
+    "city": "Delhi",
+    "customer_since": "2025-04-03",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00746",
+    "city": "Chennai",
+    "customer_since": "2015-04-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00747",
+    "city": "Pune",
+    "customer_since": "2020-10-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00748",
+    "city": "Lucknow",
+    "customer_since": "2023-03-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00749",
+    "city": "Pune",
+    "customer_since": "2023-03-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00750",
+    "city": "Lucknow",
+    "customer_since": "2020-02-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00751",
+    "city": "Lucknow",
+    "customer_since": "2019-05-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00752",
+    "city": "Gurugram",
+    "customer_since": "2024-06-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00753",
+    "city": "Chennai",
+    "customer_since": "2021-09-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00754",
+    "city": "Hyderabad",
+    "customer_since": "2016-05-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00755",
+    "city": "Lucknow",
+    "customer_since": "2025-02-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00756",
+    "city": "Lucknow",
+    "customer_since": "2022-09-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00757",
+    "city": "Noida",
+    "customer_since": "2018-11-30",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00758",
+    "city": "Lucknow",
+    "customer_since": "2025-12-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00759",
+    "city": "Bengaluru",
+    "customer_since": "2025-05-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00760",
+    "city": "Gurugram",
+    "customer_since": "2024-06-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00761",
+    "city": "Hyderabad",
+    "customer_since": "2018-08-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00762",
+    "city": "Mumbai",
+    "customer_since": "2023-11-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00763",
+    "city": "Bengaluru",
+    "customer_since": "2025-02-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00764",
+    "city": "Gurugram",
+    "customer_since": "2020-08-23",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00765",
+    "city": "Noida",
+    "customer_since": "2017-02-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00766",
+    "city": "Bengaluru",
+    "customer_since": "2026-10-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00767",
+    "city": "Noida",
+    "customer_since": "2016-11-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00768",
+    "city": "Pune",
+    "customer_since": "2024-12-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00769",
+    "city": "Gurugram",
+    "customer_since": "2015-10-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00770",
+    "city": "Mumbai",
+    "customer_since": "2024-12-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00771",
+    "city": "Chennai",
+    "customer_since": "2024-10-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00772",
+    "city": "Chennai",
+    "customer_since": "2020-02-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00773",
+    "city": "Bengaluru",
+    "customer_since": "2018-06-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00774",
+    "city": "Delhi",
+    "customer_since": "2022-09-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00775",
+    "city": "Chennai",
+    "customer_since": "2021-09-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00776",
+    "city": "Pune",
+    "customer_since": "2023-05-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00777",
+    "city": "Chennai",
+    "customer_since": "2023-09-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00778",
+    "city": "Jaipur",
+    "customer_since": "2026-08-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00779",
+    "city": "Hyderabad",
+    "customer_since": "2021-01-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00780",
+    "city": "Noida",
+    "customer_since": "2025-03-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00781",
+    "city": "Lucknow",
+    "customer_since": "2015-06-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00782",
+    "city": "Chennai",
+    "customer_since": "2021-01-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00783",
+    "city": "Bengaluru",
+    "customer_since": "2015-05-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00784",
+    "city": "Mumbai",
+    "customer_since": "2023-05-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00785",
+    "city": "Delhi",
+    "customer_since": "2016-04-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00786",
+    "city": "Pune",
+    "customer_since": "2019-04-24",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00787",
+    "city": "Lucknow",
+    "customer_since": "2020-08-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00788",
+    "city": "Bengaluru",
+    "customer_since": "2025-05-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00789",
+    "city": "Noida",
+    "customer_since": "2023-09-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00790",
+    "city": "Lucknow",
+    "customer_since": "2026-09-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00791",
+    "city": "Bengaluru",
+    "customer_since": "2019-11-20",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00792",
+    "city": "Jaipur",
+    "customer_since": "2021-03-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00793",
+    "city": "Pune",
+    "customer_since": "2018-06-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00794",
+    "city": "Noida",
+    "customer_since": "2022-08-04",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00795",
+    "city": "Delhi",
+    "customer_since": "2017-05-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00796",
+    "city": "Jaipur",
+    "customer_since": "2024-11-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00797",
+    "city": "Delhi",
+    "customer_since": "2020-08-15",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00798",
+    "city": "Bengaluru",
+    "customer_since": "2025-12-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00799",
+    "city": "Gurugram",
+    "customer_since": "2021-03-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00800",
+    "city": "Hyderabad",
+    "customer_since": "2018-06-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00801",
+    "city": "Lucknow",
+    "customer_since": "2026-05-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00802",
+    "city": "Gurugram",
+    "customer_since": "2022-03-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00803",
+    "city": "Chennai",
+    "customer_since": "2018-06-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00804",
+    "city": "Mumbai",
+    "customer_since": "2017-02-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00805",
+    "city": "Noida",
+    "customer_since": "2015-09-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00806",
+    "city": "Bengaluru",
+    "customer_since": "2025-12-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00807",
+    "city": "Hyderabad",
+    "customer_since": "2016-08-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00808",
+    "city": "Jaipur",
+    "customer_since": "2025-07-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00809",
+    "city": "Delhi",
+    "customer_since": "2023-04-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00810",
+    "city": "Delhi",
+    "customer_since": "2016-07-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00811",
+    "city": "Noida",
+    "customer_since": "2020-03-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00812",
+    "city": "Jaipur",
+    "customer_since": "2019-01-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00813",
+    "city": "Chennai",
+    "customer_since": "2025-04-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00814",
+    "city": "Pune",
+    "customer_since": "2024-01-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00815",
+    "city": "Gurugram",
+    "customer_since": "2022-01-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00816",
+    "city": "Mumbai",
+    "customer_since": "2022-04-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00817",
+    "city": "Hyderabad",
+    "customer_since": "2023-01-28",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00818",
+    "city": "Bengaluru",
+    "customer_since": "2021-05-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00819",
+    "city": "Chennai",
+    "customer_since": "2021-09-26",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00820",
+    "city": "Jaipur",
+    "customer_since": "2026-06-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00821",
+    "city": "Hyderabad",
+    "customer_since": "2022-12-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00822",
+    "city": "Lucknow",
+    "customer_since": "2020-03-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00823",
+    "city": "Lucknow",
+    "customer_since": "2016-09-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00824",
+    "city": "Bengaluru",
+    "customer_since": "2021-09-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00825",
+    "city": "Hyderabad",
+    "customer_since": "2022-07-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00826",
+    "city": "Pune",
+    "customer_since": "2015-04-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00827",
+    "city": "Pune",
+    "customer_since": "2022-02-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00828",
+    "city": "Gurugram",
+    "customer_since": "2018-06-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00829",
+    "city": "Pune",
+    "customer_since": "2017-01-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00830",
+    "city": "Lucknow",
+    "customer_since": "2016-11-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00831",
+    "city": "Delhi",
+    "customer_since": "2023-12-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00832",
+    "city": "Gurugram",
+    "customer_since": "2025-12-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00833",
+    "city": "Hyderabad",
+    "customer_since": "2020-07-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00834",
+    "city": "Lucknow",
+    "customer_since": "2017-07-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00835",
+    "city": "Pune",
+    "customer_since": "2022-09-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00836",
+    "city": "Delhi",
+    "customer_since": "2018-04-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00837",
+    "city": "Jaipur",
+    "customer_since": "2016-12-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00838",
+    "city": "Delhi",
+    "customer_since": "2015-04-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00839",
+    "city": "Noida",
+    "customer_since": "2022-06-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00840",
+    "city": "Chennai",
+    "customer_since": "2020-10-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00841",
+    "city": "Hyderabad",
+    "customer_since": "2023-06-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00842",
+    "city": "Chennai",
+    "customer_since": "2021-05-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00843",
+    "city": "Hyderabad",
+    "customer_since": "2016-06-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00844",
+    "city": "Lucknow",
+    "customer_since": "2021-07-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00845",
+    "city": "Pune",
+    "customer_since": "2022-01-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00846",
+    "city": "Hyderabad",
+    "customer_since": "2026-03-25",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00847",
+    "city": "Chennai",
+    "customer_since": "2021-11-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00848",
+    "city": "Pune",
+    "customer_since": "2022-12-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00849",
+    "city": "Jaipur",
+    "customer_since": "2020-10-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00850",
+    "city": "Delhi",
+    "customer_since": "2022-08-31",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00851",
+    "city": "Gurugram",
+    "customer_since": "2020-02-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00852",
+    "city": "Hyderabad",
+    "customer_since": "2025-01-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00853",
+    "city": "Jaipur",
+    "customer_since": "2018-02-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00854",
+    "city": "Chennai",
+    "customer_since": "2018-07-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00855",
+    "city": "Chennai",
+    "customer_since": "2022-02-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00856",
+    "city": "Gurugram",
+    "customer_since": "2024-03-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00857",
+    "city": "Lucknow",
+    "customer_since": "2017-12-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00858",
+    "city": "Hyderabad",
+    "customer_since": "2020-03-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00859",
+    "city": "Delhi",
+    "customer_since": "2018-01-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00860",
+    "city": "Hyderabad",
+    "customer_since": "2019-02-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00861",
+    "city": "Bengaluru",
+    "customer_since": "2020-01-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00862",
+    "city": "Delhi",
+    "customer_since": "2019-08-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00863",
+    "city": "Bengaluru",
+    "customer_since": "2025-04-06",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00864",
+    "city": "Pune",
+    "customer_since": "2022-01-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00865",
+    "city": "Hyderabad",
+    "customer_since": "2026-09-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00866",
+    "city": "Bengaluru",
+    "customer_since": "2023-11-15",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00867",
+    "city": "Delhi",
+    "customer_since": "2019-04-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00868",
+    "city": "Pune",
+    "customer_since": "2025-05-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00869",
+    "city": "Lucknow",
+    "customer_since": "2018-03-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00870",
+    "city": "Bengaluru",
+    "customer_since": "2019-01-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00871",
+    "city": "Chennai",
+    "customer_since": "2025-02-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00872",
+    "city": "Bengaluru",
+    "customer_since": "2025-03-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00873",
+    "city": "Mumbai",
+    "customer_since": "2017-01-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00874",
+    "city": "Bengaluru",
+    "customer_since": "2026-06-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00875",
+    "city": "Gurugram",
+    "customer_since": "2018-10-31",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00876",
+    "city": "Hyderabad",
+    "customer_since": "2016-02-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00877",
+    "city": "Lucknow",
+    "customer_since": "2017-08-21",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00878",
+    "city": "Jaipur",
+    "customer_since": "2015-04-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00879",
+    "city": "Bengaluru",
+    "customer_since": "2020-05-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00880",
+    "city": "Bengaluru",
+    "customer_since": "2015-02-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00881",
+    "city": "Chennai",
+    "customer_since": "2016-02-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00882",
+    "city": "Delhi",
+    "customer_since": "2021-09-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00883",
+    "city": "Noida",
+    "customer_since": "2018-08-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00884",
+    "city": "Hyderabad",
+    "customer_since": "2025-03-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00885",
+    "city": "Mumbai",
+    "customer_since": "2022-03-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00886",
+    "city": "Pune",
+    "customer_since": "2021-07-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00887",
+    "city": "Noida",
+    "customer_since": "2026-10-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00888",
+    "city": "Jaipur",
+    "customer_since": "2016-12-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00889",
+    "city": "Hyderabad",
+    "customer_since": "2020-10-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00890",
+    "city": "Hyderabad",
+    "customer_since": "2026-08-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00891",
+    "city": "Bengaluru",
+    "customer_since": "2021-07-07",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00892",
+    "city": "Delhi",
+    "customer_since": "2019-08-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00893",
+    "city": "Pune",
+    "customer_since": "2019-10-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00894",
+    "city": "Jaipur",
+    "customer_since": "2021-11-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00895",
+    "city": "Chennai",
+    "customer_since": "2022-06-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00896",
+    "city": "Hyderabad",
+    "customer_since": "2019-05-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00897",
+    "city": "Mumbai",
+    "customer_since": "2018-01-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00898",
+    "city": "Bengaluru",
+    "customer_since": "2024-04-14",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00899",
+    "city": "Delhi",
+    "customer_since": "2015-06-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00900",
+    "city": "Mumbai",
+    "customer_since": "2015-09-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00901",
+    "city": "Pune",
+    "customer_since": "2019-03-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00902",
+    "city": "Lucknow",
+    "customer_since": "2024-04-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00903",
+    "city": "Jaipur",
+    "customer_since": "2019-11-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00904",
+    "city": "Gurugram",
+    "customer_since": "2019-07-14",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00905",
+    "city": "Bengaluru",
+    "customer_since": "2026-03-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00906",
+    "city": "Mumbai",
+    "customer_since": "2022-05-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00907",
+    "city": "Noida",
+    "customer_since": "2015-10-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00908",
+    "city": "Chennai",
+    "customer_since": "2016-12-14",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00909",
+    "city": "Delhi",
+    "customer_since": "2015-07-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00910",
+    "city": "Lucknow",
+    "customer_since": "2021-06-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00911",
+    "city": "Mumbai",
+    "customer_since": "2018-05-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00912",
+    "city": "Noida",
+    "customer_since": "2017-04-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00913",
+    "city": "Mumbai",
+    "customer_since": "2021-05-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00914",
+    "city": "Gurugram",
+    "customer_since": "2024-12-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00915",
+    "city": "Delhi",
+    "customer_since": "2017-05-17",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00916",
+    "city": "Noida",
+    "customer_since": "2022-12-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00917",
+    "city": "Jaipur",
+    "customer_since": "2017-12-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00918",
+    "city": "Bengaluru",
+    "customer_since": "2025-07-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00919",
+    "city": "Jaipur",
+    "customer_since": "2023-02-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00920",
+    "city": "Mumbai",
+    "customer_since": "2016-06-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00921",
+    "city": "Mumbai",
+    "customer_since": "2022-10-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00922",
+    "city": "Gurugram",
+    "customer_since": "2022-04-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00923",
+    "city": "Noida",
+    "customer_since": "2024-04-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00924",
+    "city": "Jaipur",
+    "customer_since": "2016-06-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00925",
+    "city": "Hyderabad",
+    "customer_since": "2020-04-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00926",
+    "city": "Noida",
+    "customer_since": "2025-05-20",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00927",
+    "city": "Noida",
+    "customer_since": "2016-07-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00928",
+    "city": "Hyderabad",
+    "customer_since": "2017-01-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00929",
+    "city": "Gurugram",
+    "customer_since": "2018-04-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00930",
+    "city": "Bengaluru",
+    "customer_since": "2019-05-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00931",
+    "city": "Mumbai",
+    "customer_since": "2024-10-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00932",
+    "city": "Mumbai",
+    "customer_since": "2024-01-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00933",
+    "city": "Lucknow",
+    "customer_since": "2015-01-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00934",
+    "city": "Mumbai",
+    "customer_since": "2020-04-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00935",
+    "city": "Hyderabad",
+    "customer_since": "2024-02-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00936",
+    "city": "Chennai",
+    "customer_since": "2018-02-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00937",
+    "city": "Pune",
+    "customer_since": "2021-06-21",
+    "kyc_status": "rejected"
+  },
+  {
+    "customer_id": "C00938",
+    "city": "Gurugram",
+    "customer_since": "2018-03-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00939",
+    "city": "Bengaluru",
+    "customer_since": "2024-04-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00940",
+    "city": "Hyderabad",
+    "customer_since": "2026-06-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00941",
+    "city": "Bengaluru",
+    "customer_since": "2024-07-11",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00942",
+    "city": "Hyderabad",
+    "customer_since": "2026-04-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00943",
+    "city": "Chennai",
+    "customer_since": "2025-11-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00944",
+    "city": "Noida",
+    "customer_since": "2018-03-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00945",
+    "city": "Chennai",
+    "customer_since": "2026-09-27",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00946",
+    "city": "Noida",
+    "customer_since": "2022-01-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00947",
+    "city": "Mumbai",
+    "customer_since": "2025-03-08",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00948",
+    "city": "Bengaluru",
+    "customer_since": "2022-12-01",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00949",
+    "city": "Lucknow",
+    "customer_since": "2020-11-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00950",
+    "city": "Bengaluru",
+    "customer_since": "2021-07-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00951",
+    "city": "Hyderabad",
+    "customer_since": "2017-11-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00952",
+    "city": "Lucknow",
+    "customer_since": "2021-03-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00953",
+    "city": "Delhi",
+    "customer_since": "2025-01-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00954",
+    "city": "Gurugram",
+    "customer_since": "2025-11-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00955",
+    "city": "Chennai",
+    "customer_since": "2018-06-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00956",
+    "city": "Pune",
+    "customer_since": "2018-10-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00957",
+    "city": "Mumbai",
+    "customer_since": "2016-03-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00958",
+    "city": "Pune",
+    "customer_since": "2020-03-29",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00959",
+    "city": "Pune",
+    "customer_since": "2024-10-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00960",
+    "city": "Bengaluru",
+    "customer_since": "2015-12-03",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00961",
+    "city": "Chennai",
+    "customer_since": "2022-07-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00962",
+    "city": "Noida",
+    "customer_since": "2025-05-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00963",
+    "city": "Jaipur",
+    "customer_since": "2022-07-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00964",
+    "city": "Gurugram",
+    "customer_since": "2016-07-10",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00965",
+    "city": "Noida",
+    "customer_since": "2022-11-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00966",
+    "city": "Lucknow",
+    "customer_since": "2017-01-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00967",
+    "city": "Hyderabad",
+    "customer_since": "2017-09-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00968",
+    "city": "Hyderabad",
+    "customer_since": "2017-06-27",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00969",
+    "city": "Lucknow",
+    "customer_since": "2025-03-03",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00970",
+    "city": "Lucknow",
+    "customer_since": "2020-10-09",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00971",
+    "city": "Noida",
+    "customer_since": "2023-09-19",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00972",
+    "city": "Delhi",
+    "customer_since": "2024-11-18",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00973",
+    "city": "Jaipur",
+    "customer_since": "2017-06-07",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00974",
+    "city": "Pune",
+    "customer_since": "2024-11-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00975",
+    "city": "Noida",
+    "customer_since": "2024-12-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00976",
+    "city": "Bengaluru",
+    "customer_since": "2015-11-06",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00977",
+    "city": "Lucknow",
+    "customer_since": "2015-01-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00978",
+    "city": "Bengaluru",
+    "customer_since": "2020-01-25",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00979",
+    "city": "Bengaluru",
+    "customer_since": "2022-06-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00980",
+    "city": "Pune",
+    "customer_since": "2023-03-12",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00981",
+    "city": "Mumbai",
+    "customer_since": "2019-07-22",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00982",
+    "city": "Delhi",
+    "customer_since": "2023-10-01",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00983",
+    "city": "Mumbai",
+    "customer_since": "2019-04-02",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00984",
+    "city": "Jaipur",
+    "customer_since": "2025-12-21",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00985",
+    "city": "Chennai",
+    "customer_since": "2015-05-15",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00986",
+    "city": "Delhi",
+    "customer_since": "2024-02-04",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00987",
+    "city": "Chennai",
+    "customer_since": "2020-03-23",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00988",
+    "city": "Delhi",
+    "customer_since": "2025-07-27",
+    "kyc_status": "pending"
+  },
+  {
+    "customer_id": "C00989",
+    "city": "Hyderabad",
+    "customer_since": "2015-04-28",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00990",
+    "city": "Delhi",
+    "customer_since": "2025-03-26",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00991",
+    "city": "Hyderabad",
+    "customer_since": "2017-07-24",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00992",
+    "city": "Hyderabad",
+    "customer_since": "2024-07-23",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00993",
+    "city": "Pune",
+    "customer_since": "2018-01-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00994",
+    "city": "Jaipur",
+    "customer_since": "2016-06-01",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00995",
+    "city": "Gurugram",
+    "customer_since": "2018-09-13",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00996",
+    "city": "Hyderabad",
+    "customer_since": "2018-07-16",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00997",
+    "city": "Bengaluru",
+    "customer_since": "2016-12-31",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00998",
+    "city": "Hyderabad",
+    "customer_since": "2017-11-05",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C00999",
+    "city": "Lucknow",
+    "customer_since": "2018-11-30",
+    "kyc_status": "verified"
+  },
+  {
+    "customer_id": "C01000",
+    "city": "Delhi",
+    "customer_since": "2016-12-22",
+    "kyc_status": "verified"
+  }
+]

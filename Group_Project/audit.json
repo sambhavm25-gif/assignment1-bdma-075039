@@ -1,0 +1,41 @@
+{
+  "changes": [
+    [
+      "Accounts",
+      15,
+      "A000015",
+      "numeric text converted"
+    ],
+    [
+      "Customers",
+      10,
+      "C00010",
+      "city standardised"
+    ],
+    [
+      "Transactions",
+      20,
+      "T0000020",
+      "negative value removed"
+    ],
+    [
+      "Transactions",
+      30,
+      "T0000030",
+      "invalid date removed"
+    ],
+    [
+      "Transactions",
+      10001,
+      "T0000001",
+      "exact duplicate removed"
+    ]
+  ],
+  "orphans": 0,
+  "missingRetainedFields": 0,
+  "duplicateKeysAfter": 0,
+  "accountsBeforeCustomer": 566,
+  "loansBeforeCustomer": 100,
+  "invalidTransactionChronology": 2066,
+  "eligibleFailures": 298
+}
