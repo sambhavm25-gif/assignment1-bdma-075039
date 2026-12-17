@@ -1,0 +1,20 @@
+{
+ "orphans": 0,
+ "accounts_before_customer_since": 566,
+ "loans_before_customer_since": 100,
+ "transactions_before_account_open": 1150,
+ "transactions_on_inactive_accounts": 935,
+ "under_18_at_report_date": 7,
+ "under_18_when_onboarded": 126,
+ "customers_without_account": 317,
+ "closed_accounts_with_balance": 34,
+ "missing_phone": 1,
+ "T1_chi_square_p": 0.064,
+ "C1_chi_square_p": 0.635,
+ "totals": {
+  "balance_inr": 206956502.58,
+  "loans_under_review": 25,
+  "failed_txns": 381,
+  "kyc_not_verified": 112
+ }
+}

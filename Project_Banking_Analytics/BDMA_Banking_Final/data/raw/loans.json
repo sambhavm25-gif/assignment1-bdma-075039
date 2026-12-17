@@ -1,0 +1,3002 @@
+[
+  {
+    "loan_id": "L00001",
+    "customer_id": "C00220",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 614632.09,
+    "interest_rate_pct": 13.82,
+    "loan_status": "under_review",
+    "start_date": "2025-04-09"
+  },
+  {
+    "loan_id": "L00002",
+    "customer_id": "C00912",
+    "branch_id": "BR009",
+    "loan_type": "education",
+    "principal_inr": 723236.11,
+    "interest_rate_pct": 12.19,
+    "loan_status": "active",
+    "start_date": "2025-02-15"
+  },
+  {
+    "loan_id": "L00003",
+    "customer_id": "C00593",
+    "branch_id": "BR010",
+    "loan_type": "education",
+    "principal_inr": 3099386.38,
+    "interest_rate_pct": 9.76,
+    "loan_status": "active",
+    "start_date": "2022-10-30"
+  },
+  {
+    "loan_id": "L00004",
+    "customer_id": "C00533",
+    "branch_id": "BR001",
+    "loan_type": "education",
+    "principal_inr": 1362518.96,
+    "interest_rate_pct": 11.12,
+    "loan_status": "active",
+    "start_date": "2021-05-03"
+  },
+  {
+    "loan_id": "L00005",
+    "customer_id": "C00459",
+    "branch_id": "BR006",
+    "loan_type": "home",
+    "principal_inr": 521815.8,
+    "interest_rate_pct": 11.8,
+    "loan_status": "active",
+    "start_date": "2023-11-25"
+  },
+  {
+    "loan_id": "L00006",
+    "customer_id": "C00034",
+    "branch_id": "BR004",
+    "loan_type": "home",
+    "principal_inr": 4980255.55,
+    "interest_rate_pct": 15.46,
+    "loan_status": "closed",
+    "start_date": "2021-05-16"
+  },
+  {
+    "loan_id": "L00007",
+    "customer_id": "C00367",
+    "branch_id": "BR008",
+    "loan_type": "personal",
+    "principal_inr": 2165662.95,
+    "interest_rate_pct": 10.3,
+    "loan_status": "active",
+    "start_date": "2024-09-05"
+  },
+  {
+    "loan_id": "L00008",
+    "customer_id": "C00574",
+    "branch_id": "BR001",
+    "loan_type": "home",
+    "principal_inr": 919177.07,
+    "interest_rate_pct": 7.67,
+    "loan_status": "active",
+    "start_date": "2021-05-14"
+  },
+  {
+    "loan_id": "L00009",
+    "customer_id": "C00719",
+    "branch_id": "BR010",
+    "loan_type": "education",
+    "principal_inr": 3659940.92,
+    "interest_rate_pct": 13.54,
+    "loan_status": "active",
+    "start_date": "2023-10-19"
+  },
+  {
+    "loan_id": "L00010",
+    "customer_id": "C00985",
+    "branch_id": "BR010",
+    "loan_type": "vehicle",
+    "principal_inr": 1519134.86,
+    "interest_rate_pct": 16.07,
+    "loan_status": "closed",
+    "start_date": "2025-08-12"
+  },
+  {
+    "loan_id": "L00011",
+    "customer_id": "C00344",
+    "branch_id": "BR001",
+    "loan_type": "personal",
+    "principal_inr": 4023012.95,
+    "interest_rate_pct": 8.96,
+    "loan_status": "closed",
+    "start_date": "2022-04-19"
+  },
+  {
+    "loan_id": "L00012",
+    "customer_id": "C00028",
+    "branch_id": "BR005",
+    "loan_type": "home",
+    "principal_inr": 2798737.86,
+    "interest_rate_pct": 7.65,
+    "loan_status": "active",
+    "start_date": "2021-06-26"
+  },
+  {
+    "loan_id": "L00013",
+    "customer_id": "C00601",
+    "branch_id": "BR007",
+    "loan_type": "home",
+    "principal_inr": 3580075.87,
+    "interest_rate_pct": 10.07,
+    "loan_status": "active",
+    "start_date": "2025-08-07"
+  },
+  {
+    "loan_id": "L00014",
+    "customer_id": "C00238",
+    "branch_id": "BR009",
+    "loan_type": "vehicle",
+    "principal_inr": 1141732.17,
+    "interest_rate_pct": 9.01,
+    "loan_status": "active",
+    "start_date": "2024-05-21"
+  },
+  {
+    "loan_id": "L00015",
+    "customer_id": "C00237",
+    "branch_id": "BR005",
+    "loan_type": "personal",
+    "principal_inr": 4911523.86,
+    "interest_rate_pct": 15.43,
+    "loan_status": "active",
+    "start_date": "2025-08-25"
+  },
+  {
+    "loan_id": "L00016",
+    "customer_id": "C00147",
+    "branch_id": "BR006",
+    "loan_type": "personal",
+    "principal_inr": 4122098.04,
+    "interest_rate_pct": 12.06,
+    "loan_status": "active",
+    "start_date": "2023-02-27"
+  },
+  {
+    "loan_id": "L00017",
+    "customer_id": "C00485",
+    "branch_id": "BR005",
+    "loan_type": "personal",
+    "principal_inr": 3534556.65,
+    "interest_rate_pct": 14.6,
+    "loan_status": "active",
+    "start_date": "2023-12-30"
+  },
+  {
+    "loan_id": "L00018",
+    "customer_id": "C00982",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 1801391.44,
+    "interest_rate_pct": 9.64,
+    "loan_status": "closed",
+    "start_date": "2022-07-27"
+  },
+  {
+    "loan_id": "L00019",
+    "customer_id": "C00372",
+    "branch_id": "BR001",
+    "loan_type": "education",
+    "principal_inr": 4555403.86,
+    "interest_rate_pct": 13.75,
+    "loan_status": "active",
+    "start_date": "2022-02-12"
+  },
+  {
+    "loan_id": "L00020",
+    "customer_id": "C00812",
+    "branch_id": "BR010",
+    "loan_type": "home",
+    "principal_inr": 4984810.63,
+    "interest_rate_pct": 11.74,
+    "loan_status": "closed",
+    "start_date": "2022-10-26"
+  },
+  {
+    "loan_id": "L00021",
+    "customer_id": "C00255",
+    "branch_id": "BR003",
+    "loan_type": "education",
+    "principal_inr": 2864995.64,
+    "interest_rate_pct": 13.71,
+    "loan_status": "active",
+    "start_date": "2021-07-14"
+  },
+  {
+    "loan_id": "L00022",
+    "customer_id": "C00959",
+    "branch_id": "BR003",
+    "loan_type": "home",
+    "principal_inr": 3873099.08,
+    "interest_rate_pct": 9.61,
+    "loan_status": "closed",
+    "start_date": "2020-02-03"
+  },
+  {
+    "loan_id": "L00023",
+    "customer_id": "C00674",
+    "branch_id": "BR004",
+    "loan_type": "personal",
+    "principal_inr": 3191569.93,
+    "interest_rate_pct": 13.35,
+    "loan_status": "active",
+    "start_date": "2025-08-16"
+  },
+  {
+    "loan_id": "L00024",
+    "customer_id": "C00998",
+    "branch_id": "BR009",
+    "loan_type": "education",
+    "principal_inr": 3987292.22,
+    "interest_rate_pct": 13.6,
+    "loan_status": "under_review",
+    "start_date": "2024-11-11"
+  },
+  {
+    "loan_id": "L00025",
+    "customer_id": "C00032",
+    "branch_id": "BR001",
+    "loan_type": "vehicle",
+    "principal_inr": 737771.25,
+    "interest_rate_pct": 11.31,
+    "loan_status": "closed",
+    "start_date": "2020-05-04"
+  },
+  {
+    "loan_id": "L00026",
+    "customer_id": "C00773",
+    "branch_id": "BR009",
+    "loan_type": "vehicle",
+    "principal_inr": 590758.29,
+    "interest_rate_pct": 7.72,
+    "loan_status": "closed",
+    "start_date": "2025-07-23"
+  },
+  {
+    "loan_id": "L00027",
+    "customer_id": "C00486",
+    "branch_id": "BR008",
+    "loan_type": "vehicle",
+    "principal_inr": 981233.13,
+    "interest_rate_pct": 8.76,
+    "loan_status": "active",
+    "start_date": "2022-02-24"
+  },
+  {
+    "loan_id": "L00028",
+    "customer_id": "C00681",
+    "branch_id": "BR008",
+    "loan_type": "education",
+    "principal_inr": 1067440.04,
+    "interest_rate_pct": 11.13,
+    "loan_status": "active",
+    "start_date": "2021-04-21"
+  },
+  {
+    "loan_id": "L00029",
+    "customer_id": "C00453",
+    "branch_id": "BR009",
+    "loan_type": "vehicle",
+    "principal_inr": 3577073.56,
+    "interest_rate_pct": 15.36,
+    "loan_status": "active",
+    "start_date": "2021-10-19"
+  },
+  {
+    "loan_id": "L00030",
+    "customer_id": "C00880",
+    "branch_id": "BR003",
+    "loan_type": "home",
+    "principal_inr": 4076262.98,
+    "interest_rate_pct": 9.9,
+    "loan_status": "active",
+    "start_date": "2024-06-10"
+  },
+  {
+    "loan_id": "L00031",
+    "customer_id": "C00617",
+    "branch_id": "BR002",
+    "loan_type": "education",
+    "principal_inr": 4831106.76,
+    "interest_rate_pct": 10.15,
+    "loan_status": "closed",
+    "start_date": "2022-05-18"
+  },
+  {
+    "loan_id": "L00032",
+    "customer_id": "C00568",
+    "branch_id": "BR001",
+    "loan_type": "education",
+    "principal_inr": 3033029.54,
+    "interest_rate_pct": 8.3,
+    "loan_status": "under_review",
+    "start_date": "2020-08-07"
+  },
+  {
+    "loan_id": "L00033",
+    "customer_id": "C00588",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 4551470.31,
+    "interest_rate_pct": 10.19,
+    "loan_status": "active",
+    "start_date": "2021-06-20"
+  },
+  {
+    "loan_id": "L00034",
+    "customer_id": "C00732",
+    "branch_id": "BR008",
+    "loan_type": "vehicle",
+    "principal_inr": 3208466.99,
+    "interest_rate_pct": 11.96,
+    "loan_status": "active",
+    "start_date": "2020-04-08"
+  },
+  {
+    "loan_id": "L00035",
+    "customer_id": "C00258",
+    "branch_id": "BR002",
+    "loan_type": "home",
+    "principal_inr": 907759.6,
+    "interest_rate_pct": 9.3,
+    "loan_status": "closed",
+    "start_date": "2021-10-17"
+  },
+  {
+    "loan_id": "L00036",
+    "customer_id": "C00575",
+    "branch_id": "BR007",
+    "loan_type": "vehicle",
+    "principal_inr": 4694136.9,
+    "interest_rate_pct": 8.12,
+    "loan_status": "closed",
+    "start_date": "2021-05-30"
+  },
+  {
+    "loan_id": "L00037",
+    "customer_id": "C00503",
+    "branch_id": "BR008",
+    "loan_type": "home",
+    "principal_inr": 1257625.97,
+    "interest_rate_pct": 12.47,
+    "loan_status": "active",
+    "start_date": "2020-10-17"
+  },
+  {
+    "loan_id": "L00038",
+    "customer_id": "C00687",
+    "branch_id": "BR004",
+    "loan_type": "education",
+    "principal_inr": 3296666.0,
+    "interest_rate_pct": 12.74,
+    "loan_status": "closed",
+    "start_date": "2024-11-03"
+  },
+  {
+    "loan_id": "L00039",
+    "customer_id": "C00730",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 423142.55,
+    "interest_rate_pct": 12.25,
+    "loan_status": "active",
+    "start_date": "2021-08-27"
+  },
+  {
+    "loan_id": "L00040",
+    "customer_id": "C00605",
+    "branch_id": "BR004",
+    "loan_type": "home",
+    "principal_inr": 3023996.48,
+    "interest_rate_pct": 8.18,
+    "loan_status": "closed",
+    "start_date": "2023-11-29"
+  },
+  {
+    "loan_id": "L00041",
+    "customer_id": "C00984",
+    "branch_id": "BR006",
+    "loan_type": "vehicle",
+    "principal_inr": 105838.6,
+    "interest_rate_pct": 14.32,
+    "loan_status": "closed",
+    "start_date": "2023-03-19"
+  },
+  {
+    "loan_id": "L00042",
+    "customer_id": "C00529",
+    "branch_id": "BR008",
+    "loan_type": "home",
+    "principal_inr": 4409950.94,
+    "interest_rate_pct": 15.56,
+    "loan_status": "active",
+    "start_date": "2025-07-28"
+  },
+  {
+    "loan_id": "L00043",
+    "customer_id": "C00100",
+    "branch_id": "BR008",
+    "loan_type": "vehicle",
+    "principal_inr": 2443652.45,
+    "interest_rate_pct": 12.91,
+    "loan_status": "closed",
+    "start_date": "2025-04-26"
+  },
+  {
+    "loan_id": "L00044",
+    "customer_id": "C00628",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 755655.01,
+    "interest_rate_pct": 10.83,
+    "loan_status": "active",
+    "start_date": "2025-06-03"
+  },
+  {
+    "loan_id": "L00045",
+    "customer_id": "C00255",
+    "branch_id": "BR007",
+    "loan_type": "personal",
+    "principal_inr": 1034050.47,
+    "interest_rate_pct": 13.74,
+    "loan_status": "closed",
+    "start_date": "2024-07-01"
+  },
+  {
+    "loan_id": "L00046",
+    "customer_id": "C00155",
+    "branch_id": "BR001",
+    "loan_type": "education",
+    "principal_inr": 874707.21,
+    "interest_rate_pct": 15.73,
+    "loan_status": "closed",
+    "start_date": "2022-09-20"
+  },
+  {
+    "loan_id": "L00047",
+    "customer_id": "C00126",
+    "branch_id": "BR009",
+    "loan_type": "vehicle",
+    "principal_inr": 4008067.62,
+    "interest_rate_pct": 14.47,
+    "loan_status": "active",
+    "start_date": "2021-02-18"
+  },
+  {
+    "loan_id": "L00048",
+    "customer_id": "C00963",
+    "branch_id": "BR009",
+    "loan_type": "education",
+    "principal_inr": 753022.66,
+    "interest_rate_pct": 9.5,
+    "loan_status": "active",
+    "start_date": "2024-05-16"
+  },
+  {
+    "loan_id": "L00049",
+    "customer_id": "C00219",
+    "branch_id": "BR010",
+    "loan_type": "vehicle",
+    "principal_inr": 4710975.8,
+    "interest_rate_pct": 12.34,
+    "loan_status": "active",
+    "start_date": "2021-07-01"
+  },
+  {
+    "loan_id": "L00050",
+    "customer_id": "C00261",
+    "branch_id": "BR004",
+    "loan_type": "vehicle",
+    "principal_inr": 2948262.85,
+    "interest_rate_pct": 12.81,
+    "loan_status": "under_review",
+    "start_date": "2022-04-02"
+  },
+  {
+    "loan_id": "L00051",
+    "customer_id": "C00818",
+    "branch_id": "BR005",
+    "loan_type": "personal",
+    "principal_inr": 1961498.78,
+    "interest_rate_pct": 14.41,
+    "loan_status": "closed",
+    "start_date": "2024-08-03"
+  },
+  {
+    "loan_id": "L00052",
+    "customer_id": "C00227",
+    "branch_id": "BR005",
+    "loan_type": "vehicle",
+    "principal_inr": 1532585.01,
+    "interest_rate_pct": 9.39,
+    "loan_status": "active",
+    "start_date": "2020-03-15"
+  },
+  {
+    "loan_id": "L00053",
+    "customer_id": "C00868",
+    "branch_id": "BR006",
+    "loan_type": "vehicle",
+    "principal_inr": 1719575.36,
+    "interest_rate_pct": 15.29,
+    "loan_status": "closed",
+    "start_date": "2024-05-15"
+  },
+  {
+    "loan_id": "L00054",
+    "customer_id": "C00012",
+    "branch_id": "BR002",
+    "loan_type": "personal",
+    "principal_inr": 3202692.45,
+    "interest_rate_pct": 11.91,
+    "loan_status": "closed",
+    "start_date": "2024-05-14"
+  },
+  {
+    "loan_id": "L00055",
+    "customer_id": "C00512",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 2050620.94,
+    "interest_rate_pct": 12.34,
+    "loan_status": "active",
+    "start_date": "2025-07-05"
+  },
+  {
+    "loan_id": "L00056",
+    "customer_id": "C00200",
+    "branch_id": "BR005",
+    "loan_type": "vehicle",
+    "principal_inr": 3498768.29,
+    "interest_rate_pct": 14.2,
+    "loan_status": "active",
+    "start_date": "2021-05-24"
+  },
+  {
+    "loan_id": "L00057",
+    "customer_id": "C00024",
+    "branch_id": "BR008",
+    "loan_type": "home",
+    "principal_inr": 2317192.43,
+    "interest_rate_pct": 7.7,
+    "loan_status": "under_review",
+    "start_date": "2023-08-18"
+  },
+  {
+    "loan_id": "L00058",
+    "customer_id": "C00867",
+    "branch_id": "BR001",
+    "loan_type": "personal",
+    "principal_inr": 2165641.59,
+    "interest_rate_pct": 11.79,
+    "loan_status": "active",
+    "start_date": "2020-11-10"
+  },
+  {
+    "loan_id": "L00059",
+    "customer_id": "C00268",
+    "branch_id": "BR007",
+    "loan_type": "vehicle",
+    "principal_inr": 3960553.92,
+    "interest_rate_pct": 7.92,
+    "loan_status": "active",
+    "start_date": "2024-12-31"
+  },
+  {
+    "loan_id": "L00060",
+    "customer_id": "C00405",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 2889368.45,
+    "interest_rate_pct": 16.12,
+    "loan_status": "closed",
+    "start_date": "2023-11-30"
+  },
+  {
+    "loan_id": "L00061",
+    "customer_id": "C00535",
+    "branch_id": "BR002",
+    "loan_type": "personal",
+    "principal_inr": 1532182.44,
+    "interest_rate_pct": 14.39,
+    "loan_status": "active",
+    "start_date": "2025-03-13"
+  },
+  {
+    "loan_id": "L00062",
+    "customer_id": "C00961",
+    "branch_id": "BR008",
+    "loan_type": "education",
+    "principal_inr": 3746696.54,
+    "interest_rate_pct": 9.59,
+    "loan_status": "active",
+    "start_date": "2024-04-25"
+  },
+  {
+    "loan_id": "L00063",
+    "customer_id": "C00418",
+    "branch_id": "BR004",
+    "loan_type": "education",
+    "principal_inr": 2770571.54,
+    "interest_rate_pct": 16.21,
+    "loan_status": "active",
+    "start_date": "2020-01-22"
+  },
+  {
+    "loan_id": "L00064",
+    "customer_id": "C00860",
+    "branch_id": "BR005",
+    "loan_type": "vehicle",
+    "principal_inr": 4925144.7,
+    "interest_rate_pct": 11.94,
+    "loan_status": "closed",
+    "start_date": "2025-05-27"
+  },
+  {
+    "loan_id": "L00065",
+    "customer_id": "C00869",
+    "branch_id": "BR005",
+    "loan_type": "home",
+    "principal_inr": 1300180.49,
+    "interest_rate_pct": 10.64,
+    "loan_status": "closed",
+    "start_date": "2024-06-09"
+  },
+  {
+    "loan_id": "L00066",
+    "customer_id": "C00808",
+    "branch_id": "BR010",
+    "loan_type": "personal",
+    "principal_inr": 1777331.95,
+    "interest_rate_pct": 8.27,
+    "loan_status": "under_review",
+    "start_date": "2021-05-24"
+  },
+  {
+    "loan_id": "L00067",
+    "customer_id": "C00089",
+    "branch_id": "BR006",
+    "loan_type": "vehicle",
+    "principal_inr": 2172653.55,
+    "interest_rate_pct": 16.23,
+    "loan_status": "closed",
+    "start_date": "2021-12-27"
+  },
+  {
+    "loan_id": "L00068",
+    "customer_id": "C00632",
+    "branch_id": "BR003",
+    "loan_type": "education",
+    "principal_inr": 3359122.11,
+    "interest_rate_pct": 8.62,
+    "loan_status": "active",
+    "start_date": "2021-08-11"
+  },
+  {
+    "loan_id": "L00069",
+    "customer_id": "C00265",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 3871774.1,
+    "interest_rate_pct": 9.9,
+    "loan_status": "active",
+    "start_date": "2022-06-15"
+  },
+  {
+    "loan_id": "L00070",
+    "customer_id": "C00923",
+    "branch_id": "BR004",
+    "loan_type": "personal",
+    "principal_inr": 2936262.47,
+    "interest_rate_pct": 14.59,
+    "loan_status": "active",
+    "start_date": "2025-03-14"
+  },
+  {
+    "loan_id": "L00071",
+    "customer_id": "C00574",
+    "branch_id": "BR007",
+    "loan_type": "personal",
+    "principal_inr": 3393115.1,
+    "interest_rate_pct": 10.97,
+    "loan_status": "closed",
+    "start_date": "2021-03-19"
+  },
+  {
+    "loan_id": "L00072",
+    "customer_id": "C00271",
+    "branch_id": "BR002",
+    "loan_type": "personal",
+    "principal_inr": 1618652.37,
+    "interest_rate_pct": 16.22,
+    "loan_status": "active",
+    "start_date": "2025-01-20"
+  },
+  {
+    "loan_id": "L00073",
+    "customer_id": "C00537",
+    "branch_id": "BR006",
+    "loan_type": "home",
+    "principal_inr": 1533858.97,
+    "interest_rate_pct": 8.14,
+    "loan_status": "active",
+    "start_date": "2020-09-30"
+  },
+  {
+    "loan_id": "L00074",
+    "customer_id": "C00076",
+    "branch_id": "BR010",
+    "loan_type": "home",
+    "principal_inr": 1954946.5,
+    "interest_rate_pct": 16.04,
+    "loan_status": "active",
+    "start_date": "2024-09-07"
+  },
+  {
+    "loan_id": "L00075",
+    "customer_id": "C00558",
+    "branch_id": "BR006",
+    "loan_type": "personal",
+    "principal_inr": 3399931.27,
+    "interest_rate_pct": 11.59,
+    "loan_status": "closed",
+    "start_date": "2023-06-24"
+  },
+  {
+    "loan_id": "L00076",
+    "customer_id": "C00950",
+    "branch_id": "BR008",
+    "loan_type": "education",
+    "principal_inr": 654057.75,
+    "interest_rate_pct": 10.51,
+    "loan_status": "active",
+    "start_date": "2023-03-05"
+  },
+  {
+    "loan_id": "L00077",
+    "customer_id": "C00599",
+    "branch_id": "BR008",
+    "loan_type": "personal",
+    "principal_inr": 2560904.4,
+    "interest_rate_pct": 10.23,
+    "loan_status": "active",
+    "start_date": "2021-03-31"
+  },
+  {
+    "loan_id": "L00078",
+    "customer_id": "C00077",
+    "branch_id": "BR001",
+    "loan_type": "vehicle",
+    "principal_inr": 4246135.03,
+    "interest_rate_pct": 8.32,
+    "loan_status": "active",
+    "start_date": "2025-05-14"
+  },
+  {
+    "loan_id": "L00079",
+    "customer_id": "C00434",
+    "branch_id": "BR007",
+    "loan_type": "education",
+    "principal_inr": 2638093.61,
+    "interest_rate_pct": 13.81,
+    "loan_status": "active",
+    "start_date": "2024-05-11"
+  },
+  {
+    "loan_id": "L00080",
+    "customer_id": "C00779",
+    "branch_id": "BR007",
+    "loan_type": "vehicle",
+    "principal_inr": 1799047.1,
+    "interest_rate_pct": 9.69,
+    "loan_status": "active",
+    "start_date": "2022-07-18"
+  },
+  {
+    "loan_id": "L00081",
+    "customer_id": "C00209",
+    "branch_id": "BR002",
+    "loan_type": "home",
+    "principal_inr": 4035183.36,
+    "interest_rate_pct": 14.9,
+    "loan_status": "closed",
+    "start_date": "2024-11-28"
+  },
+  {
+    "loan_id": "L00082",
+    "customer_id": "C00410",
+    "branch_id": "BR001",
+    "loan_type": "personal",
+    "principal_inr": 476847.77,
+    "interest_rate_pct": 11.73,
+    "loan_status": "active",
+    "start_date": "2024-02-14"
+  },
+  {
+    "loan_id": "L00083",
+    "customer_id": "C00253",
+    "branch_id": "BR004",
+    "loan_type": "education",
+    "principal_inr": 1355549.64,
+    "interest_rate_pct": 9.93,
+    "loan_status": "active",
+    "start_date": "2021-11-05"
+  },
+  {
+    "loan_id": "L00084",
+    "customer_id": "C00493",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 4090590.94,
+    "interest_rate_pct": 12.62,
+    "loan_status": "active",
+    "start_date": "2021-12-19"
+  },
+  {
+    "loan_id": "L00085",
+    "customer_id": "C00469",
+    "branch_id": "BR003",
+    "loan_type": "home",
+    "principal_inr": 3090523.57,
+    "interest_rate_pct": 15.12,
+    "loan_status": "active",
+    "start_date": "2021-11-02"
+  },
+  {
+    "loan_id": "L00086",
+    "customer_id": "C00924",
+    "branch_id": "BR006",
+    "loan_type": "home",
+    "principal_inr": 814686.16,
+    "interest_rate_pct": 16.09,
+    "loan_status": "active",
+    "start_date": "2024-01-07"
+  },
+  {
+    "loan_id": "L00087",
+    "customer_id": "C00349",
+    "branch_id": "BR005",
+    "loan_type": "education",
+    "principal_inr": 2518030.08,
+    "interest_rate_pct": 13.96,
+    "loan_status": "active",
+    "start_date": "2025-04-28"
+  },
+  {
+    "loan_id": "L00088",
+    "customer_id": "C00363",
+    "branch_id": "BR009",
+    "loan_type": "education",
+    "principal_inr": 264477.73,
+    "interest_rate_pct": 16.22,
+    "loan_status": "under_review",
+    "start_date": "2020-03-20"
+  },
+  {
+    "loan_id": "L00089",
+    "customer_id": "C00576",
+    "branch_id": "BR008",
+    "loan_type": "home",
+    "principal_inr": 998505.22,
+    "interest_rate_pct": 8.4,
+    "loan_status": "under_review",
+    "start_date": "2021-05-08"
+  },
+  {
+    "loan_id": "L00090",
+    "customer_id": "C00402",
+    "branch_id": "BR004",
+    "loan_type": "education",
+    "principal_inr": 415817.35,
+    "interest_rate_pct": 8.32,
+    "loan_status": "active",
+    "start_date": "2020-08-07"
+  },
+  {
+    "loan_id": "L00091",
+    "customer_id": "C00106",
+    "branch_id": "BR006",
+    "loan_type": "personal",
+    "principal_inr": 1748473.69,
+    "interest_rate_pct": 15.89,
+    "loan_status": "active",
+    "start_date": "2025-01-12"
+  },
+  {
+    "loan_id": "L00092",
+    "customer_id": "C00999",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 274179.37,
+    "interest_rate_pct": 14.04,
+    "loan_status": "active",
+    "start_date": "2020-06-02"
+  },
+  {
+    "loan_id": "L00093",
+    "customer_id": "C00522",
+    "branch_id": "BR009",
+    "loan_type": "education",
+    "principal_inr": 1003924.99,
+    "interest_rate_pct": 12.52,
+    "loan_status": "active",
+    "start_date": "2023-03-27"
+  },
+  {
+    "loan_id": "L00094",
+    "customer_id": "C00088",
+    "branch_id": "BR010",
+    "loan_type": "education",
+    "principal_inr": 744421.85,
+    "interest_rate_pct": 12.4,
+    "loan_status": "closed",
+    "start_date": "2022-12-07"
+  },
+  {
+    "loan_id": "L00095",
+    "customer_id": "C00270",
+    "branch_id": "BR008",
+    "loan_type": "vehicle",
+    "principal_inr": 1975850.92,
+    "interest_rate_pct": 7.76,
+    "loan_status": "active",
+    "start_date": "2021-11-12"
+  },
+  {
+    "loan_id": "L00096",
+    "customer_id": "C00255",
+    "branch_id": "BR003",
+    "loan_type": "home",
+    "principal_inr": 3865132.31,
+    "interest_rate_pct": 9.28,
+    "loan_status": "active",
+    "start_date": "2024-08-28"
+  },
+  {
+    "loan_id": "L00097",
+    "customer_id": "C00722",
+    "branch_id": "BR009",
+    "loan_type": "vehicle",
+    "principal_inr": 1022175.97,
+    "interest_rate_pct": 12.95,
+    "loan_status": "active",
+    "start_date": "2024-03-16"
+  },
+  {
+    "loan_id": "L00098",
+    "customer_id": "C00130",
+    "branch_id": "BR005",
+    "loan_type": "home",
+    "principal_inr": 3060948.56,
+    "interest_rate_pct": 8.24,
+    "loan_status": "closed",
+    "start_date": "2024-07-03"
+  },
+  {
+    "loan_id": "L00099",
+    "customer_id": "C00241",
+    "branch_id": "BR002",
+    "loan_type": "personal",
+    "principal_inr": 2341329.01,
+    "interest_rate_pct": 10.92,
+    "loan_status": "closed",
+    "start_date": "2024-02-07"
+  },
+  {
+    "loan_id": "L00100",
+    "customer_id": "C00423",
+    "branch_id": "BR009",
+    "loan_type": "education",
+    "principal_inr": 3627051.95,
+    "interest_rate_pct": 12.62,
+    "loan_status": "closed",
+    "start_date": "2025-02-03"
+  },
+  {
+    "loan_id": "L00101",
+    "customer_id": "C00719",
+    "branch_id": "BR004",
+    "loan_type": "education",
+    "principal_inr": 3456417.15,
+    "interest_rate_pct": 14.06,
+    "loan_status": "active",
+    "start_date": "2024-04-17"
+  },
+  {
+    "loan_id": "L00102",
+    "customer_id": "C00548",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 3666702.01,
+    "interest_rate_pct": 12.16,
+    "loan_status": "closed",
+    "start_date": "2024-07-29"
+  },
+  {
+    "loan_id": "L00103",
+    "customer_id": "C00447",
+    "branch_id": "BR006",
+    "loan_type": "personal",
+    "principal_inr": 636342.11,
+    "interest_rate_pct": 10.93,
+    "loan_status": "closed",
+    "start_date": "2023-05-30"
+  },
+  {
+    "loan_id": "L00104",
+    "customer_id": "C00539",
+    "branch_id": "BR008",
+    "loan_type": "education",
+    "principal_inr": 3756711.19,
+    "interest_rate_pct": 16.49,
+    "loan_status": "under_review",
+    "start_date": "2020-04-07"
+  },
+  {
+    "loan_id": "L00105",
+    "customer_id": "C00128",
+    "branch_id": "BR001",
+    "loan_type": "vehicle",
+    "principal_inr": 4641681.61,
+    "interest_rate_pct": 13.35,
+    "loan_status": "active",
+    "start_date": "2021-07-22"
+  },
+  {
+    "loan_id": "L00106",
+    "customer_id": "C00678",
+    "branch_id": "BR007",
+    "loan_type": "vehicle",
+    "principal_inr": 662154.45,
+    "interest_rate_pct": 7.54,
+    "loan_status": "active",
+    "start_date": "2020-07-25"
+  },
+  {
+    "loan_id": "L00107",
+    "customer_id": "C00375",
+    "branch_id": "BR009",
+    "loan_type": "personal",
+    "principal_inr": 1644282.93,
+    "interest_rate_pct": 15.05,
+    "loan_status": "active",
+    "start_date": "2025-05-05"
+  },
+  {
+    "loan_id": "L00108",
+    "customer_id": "C00791",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 3493536.1,
+    "interest_rate_pct": 9.51,
+    "loan_status": "active",
+    "start_date": "2021-12-09"
+  },
+  {
+    "loan_id": "L00109",
+    "customer_id": "C00744",
+    "branch_id": "BR008",
+    "loan_type": "personal",
+    "principal_inr": 4769247.35,
+    "interest_rate_pct": 13.48,
+    "loan_status": "active",
+    "start_date": "2024-12-14"
+  },
+  {
+    "loan_id": "L00110",
+    "customer_id": "C00406",
+    "branch_id": "BR001",
+    "loan_type": "education",
+    "principal_inr": 3565074.96,
+    "interest_rate_pct": 11.6,
+    "loan_status": "active",
+    "start_date": "2024-02-08"
+  },
+  {
+    "loan_id": "L00111",
+    "customer_id": "C00005",
+    "branch_id": "BR010",
+    "loan_type": "home",
+    "principal_inr": 4380955.09,
+    "interest_rate_pct": 11.74,
+    "loan_status": "active",
+    "start_date": "2021-11-18"
+  },
+  {
+    "loan_id": "L00112",
+    "customer_id": "C00893",
+    "branch_id": "BR007",
+    "loan_type": "home",
+    "principal_inr": 516076.45,
+    "interest_rate_pct": 16.07,
+    "loan_status": "active",
+    "start_date": "2020-09-07"
+  },
+  {
+    "loan_id": "L00113",
+    "customer_id": "C00624",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 3529907.8,
+    "interest_rate_pct": 14.58,
+    "loan_status": "active",
+    "start_date": "2022-08-30"
+  },
+  {
+    "loan_id": "L00114",
+    "customer_id": "C00743",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 735513.2,
+    "interest_rate_pct": 9.25,
+    "loan_status": "active",
+    "start_date": "2022-09-10"
+  },
+  {
+    "loan_id": "L00115",
+    "customer_id": "C00410",
+    "branch_id": "BR006",
+    "loan_type": "vehicle",
+    "principal_inr": 3620932.88,
+    "interest_rate_pct": 16.17,
+    "loan_status": "active",
+    "start_date": "2025-05-06"
+  },
+  {
+    "loan_id": "L00116",
+    "customer_id": "C00220",
+    "branch_id": "BR002",
+    "loan_type": "home",
+    "principal_inr": 494366.2,
+    "interest_rate_pct": 9.03,
+    "loan_status": "closed",
+    "start_date": "2021-08-03"
+  },
+  {
+    "loan_id": "L00117",
+    "customer_id": "C00893",
+    "branch_id": "BR008",
+    "loan_type": "personal",
+    "principal_inr": 930377.75,
+    "interest_rate_pct": 11.05,
+    "loan_status": "under_review",
+    "start_date": "2025-06-23"
+  },
+  {
+    "loan_id": "L00118",
+    "customer_id": "C00303",
+    "branch_id": "BR002",
+    "loan_type": "personal",
+    "principal_inr": 4990824.77,
+    "interest_rate_pct": 12.62,
+    "loan_status": "active",
+    "start_date": "2022-09-20"
+  },
+  {
+    "loan_id": "L00119",
+    "customer_id": "C00230",
+    "branch_id": "BR005",
+    "loan_type": "home",
+    "principal_inr": 3050207.53,
+    "interest_rate_pct": 10.52,
+    "loan_status": "active",
+    "start_date": "2023-08-04"
+  },
+  {
+    "loan_id": "L00120",
+    "customer_id": "C00298",
+    "branch_id": "BR007",
+    "loan_type": "personal",
+    "principal_inr": 1285511.44,
+    "interest_rate_pct": 8.75,
+    "loan_status": "closed",
+    "start_date": "2024-10-24"
+  },
+  {
+    "loan_id": "L00121",
+    "customer_id": "C00143",
+    "branch_id": "BR005",
+    "loan_type": "personal",
+    "principal_inr": 2928329.96,
+    "interest_rate_pct": 12.84,
+    "loan_status": "closed",
+    "start_date": "2024-10-05"
+  },
+  {
+    "loan_id": "L00122",
+    "customer_id": "C00913",
+    "branch_id": "BR007",
+    "loan_type": "personal",
+    "principal_inr": 2975117.4,
+    "interest_rate_pct": 15.32,
+    "loan_status": "active",
+    "start_date": "2021-06-23"
+  },
+  {
+    "loan_id": "L00123",
+    "customer_id": "C00678",
+    "branch_id": "BR007",
+    "loan_type": "education",
+    "principal_inr": 1058162.98,
+    "interest_rate_pct": 12.02,
+    "loan_status": "active",
+    "start_date": "2020-12-10"
+  },
+  {
+    "loan_id": "L00124",
+    "customer_id": "C00179",
+    "branch_id": "BR003",
+    "loan_type": "home",
+    "principal_inr": 96014.1,
+    "interest_rate_pct": 14.92,
+    "loan_status": "active",
+    "start_date": "2020-08-13"
+  },
+  {
+    "loan_id": "L00125",
+    "customer_id": "C00648",
+    "branch_id": "BR007",
+    "loan_type": "home",
+    "principal_inr": 3139448.56,
+    "interest_rate_pct": 16.3,
+    "loan_status": "closed",
+    "start_date": "2022-03-11"
+  },
+  {
+    "loan_id": "L00126",
+    "customer_id": "C00074",
+    "branch_id": "BR005",
+    "loan_type": "home",
+    "principal_inr": 2318396.8,
+    "interest_rate_pct": 9.71,
+    "loan_status": "closed",
+    "start_date": "2024-05-14"
+  },
+  {
+    "loan_id": "L00127",
+    "customer_id": "C00116",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 2964209.71,
+    "interest_rate_pct": 9.32,
+    "loan_status": "active",
+    "start_date": "2022-11-18"
+  },
+  {
+    "loan_id": "L00128",
+    "customer_id": "C00352",
+    "branch_id": "BR005",
+    "loan_type": "education",
+    "principal_inr": 1788809.5,
+    "interest_rate_pct": 8.23,
+    "loan_status": "closed",
+    "start_date": "2023-10-10"
+  },
+  {
+    "loan_id": "L00129",
+    "customer_id": "C00162",
+    "branch_id": "BR004",
+    "loan_type": "vehicle",
+    "principal_inr": 2826130.45,
+    "interest_rate_pct": 11.45,
+    "loan_status": "active",
+    "start_date": "2024-04-15"
+  },
+  {
+    "loan_id": "L00130",
+    "customer_id": "C00468",
+    "branch_id": "BR002",
+    "loan_type": "personal",
+    "principal_inr": 751485.96,
+    "interest_rate_pct": 15.3,
+    "loan_status": "closed",
+    "start_date": "2025-01-19"
+  },
+  {
+    "loan_id": "L00131",
+    "customer_id": "C00838",
+    "branch_id": "BR001",
+    "loan_type": "home",
+    "principal_inr": 4425398.1,
+    "interest_rate_pct": 8.44,
+    "loan_status": "active",
+    "start_date": "2024-05-22"
+  },
+  {
+    "loan_id": "L00132",
+    "customer_id": "C00320",
+    "branch_id": "BR005",
+    "loan_type": "personal",
+    "principal_inr": 3037946.7,
+    "interest_rate_pct": 13.82,
+    "loan_status": "active",
+    "start_date": "2022-07-18"
+  },
+  {
+    "loan_id": "L00133",
+    "customer_id": "C00227",
+    "branch_id": "BR010",
+    "loan_type": "vehicle",
+    "principal_inr": 2824497.37,
+    "interest_rate_pct": 15.05,
+    "loan_status": "under_review",
+    "start_date": "2021-07-01"
+  },
+  {
+    "loan_id": "L00134",
+    "customer_id": "C00833",
+    "branch_id": "BR007",
+    "loan_type": "vehicle",
+    "principal_inr": 243727.88,
+    "interest_rate_pct": 13.02,
+    "loan_status": "active",
+    "start_date": "2020-10-16"
+  },
+  {
+    "loan_id": "L00135",
+    "customer_id": "C00518",
+    "branch_id": "BR005",
+    "loan_type": "personal",
+    "principal_inr": 3200401.22,
+    "interest_rate_pct": 10.2,
+    "loan_status": "active",
+    "start_date": "2020-09-12"
+  },
+  {
+    "loan_id": "L00136",
+    "customer_id": "C00253",
+    "branch_id": "BR001",
+    "loan_type": "home",
+    "principal_inr": 1967883.76,
+    "interest_rate_pct": 15.86,
+    "loan_status": "under_review",
+    "start_date": "2020-10-05"
+  },
+  {
+    "loan_id": "L00137",
+    "customer_id": "C00669",
+    "branch_id": "BR004",
+    "loan_type": "vehicle",
+    "principal_inr": 2071323.0,
+    "interest_rate_pct": 14.14,
+    "loan_status": "active",
+    "start_date": "2020-04-22"
+  },
+  {
+    "loan_id": "L00138",
+    "customer_id": "C00394",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 369665.77,
+    "interest_rate_pct": 8.51,
+    "loan_status": "closed",
+    "start_date": "2023-06-28"
+  },
+  {
+    "loan_id": "L00139",
+    "customer_id": "C00484",
+    "branch_id": "BR003",
+    "loan_type": "education",
+    "principal_inr": 2450796.07,
+    "interest_rate_pct": 9.41,
+    "loan_status": "closed",
+    "start_date": "2024-11-13"
+  },
+  {
+    "loan_id": "L00140",
+    "customer_id": "C00553",
+    "branch_id": "BR009",
+    "loan_type": "education",
+    "principal_inr": 2505961.47,
+    "interest_rate_pct": 11.83,
+    "loan_status": "closed",
+    "start_date": "2022-03-23"
+  },
+  {
+    "loan_id": "L00141",
+    "customer_id": "C00562",
+    "branch_id": "BR007",
+    "loan_type": "education",
+    "principal_inr": 2769477.33,
+    "interest_rate_pct": 13.71,
+    "loan_status": "active",
+    "start_date": "2024-12-26"
+  },
+  {
+    "loan_id": "L00142",
+    "customer_id": "C00214",
+    "branch_id": "BR005",
+    "loan_type": "personal",
+    "principal_inr": 555954.46,
+    "interest_rate_pct": 15.62,
+    "loan_status": "active",
+    "start_date": "2025-09-21"
+  },
+  {
+    "loan_id": "L00143",
+    "customer_id": "C00629",
+    "branch_id": "BR004",
+    "loan_type": "home",
+    "principal_inr": 2017165.58,
+    "interest_rate_pct": 15.79,
+    "loan_status": "active",
+    "start_date": "2022-03-27"
+  },
+  {
+    "loan_id": "L00144",
+    "customer_id": "C00738",
+    "branch_id": "BR008",
+    "loan_type": "vehicle",
+    "principal_inr": 1259735.35,
+    "interest_rate_pct": 13.93,
+    "loan_status": "active",
+    "start_date": "2020-04-29"
+  },
+  {
+    "loan_id": "L00145",
+    "customer_id": "C00338",
+    "branch_id": "BR007",
+    "loan_type": "education",
+    "principal_inr": 2537504.44,
+    "interest_rate_pct": 16.16,
+    "loan_status": "active",
+    "start_date": "2024-01-08"
+  },
+  {
+    "loan_id": "L00146",
+    "customer_id": "C00832",
+    "branch_id": "BR003",
+    "loan_type": "education",
+    "principal_inr": 2279753.86,
+    "interest_rate_pct": 16.15,
+    "loan_status": "active",
+    "start_date": "2021-12-23"
+  },
+  {
+    "loan_id": "L00147",
+    "customer_id": "C00637",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 1902462.14,
+    "interest_rate_pct": 13.35,
+    "loan_status": "under_review",
+    "start_date": "2022-03-07"
+  },
+  {
+    "loan_id": "L00148",
+    "customer_id": "C00407",
+    "branch_id": "BR002",
+    "loan_type": "home",
+    "principal_inr": 4075669.73,
+    "interest_rate_pct": 15.53,
+    "loan_status": "active",
+    "start_date": "2020-03-23"
+  },
+  {
+    "loan_id": "L00149",
+    "customer_id": "C00846",
+    "branch_id": "BR006",
+    "loan_type": "home",
+    "principal_inr": 60728.5,
+    "interest_rate_pct": 7.71,
+    "loan_status": "closed",
+    "start_date": "2023-10-31"
+  },
+  {
+    "loan_id": "L00150",
+    "customer_id": "C00004",
+    "branch_id": "BR001",
+    "loan_type": "education",
+    "principal_inr": 889494.47,
+    "interest_rate_pct": 9.94,
+    "loan_status": "active",
+    "start_date": "2025-01-15"
+  },
+  {
+    "loan_id": "L00151",
+    "customer_id": "C00105",
+    "branch_id": "BR007",
+    "loan_type": "education",
+    "principal_inr": 1787489.91,
+    "interest_rate_pct": 8.67,
+    "loan_status": "active",
+    "start_date": "2022-09-29"
+  },
+  {
+    "loan_id": "L00152",
+    "customer_id": "C00945",
+    "branch_id": "BR006",
+    "loan_type": "vehicle",
+    "principal_inr": 437604.3,
+    "interest_rate_pct": 15.08,
+    "loan_status": "closed",
+    "start_date": "2022-08-20"
+  },
+  {
+    "loan_id": "L00153",
+    "customer_id": "C00594",
+    "branch_id": "BR008",
+    "loan_type": "vehicle",
+    "principal_inr": 966054.69,
+    "interest_rate_pct": 14.65,
+    "loan_status": "under_review",
+    "start_date": "2021-09-02"
+  },
+  {
+    "loan_id": "L00154",
+    "customer_id": "C00666",
+    "branch_id": "BR006",
+    "loan_type": "home",
+    "principal_inr": 3140255.32,
+    "interest_rate_pct": 12.73,
+    "loan_status": "active",
+    "start_date": "2025-07-07"
+  },
+  {
+    "loan_id": "L00155",
+    "customer_id": "C00773",
+    "branch_id": "BR005",
+    "loan_type": "education",
+    "principal_inr": 4958144.0,
+    "interest_rate_pct": 8.31,
+    "loan_status": "active",
+    "start_date": "2024-09-30"
+  },
+  {
+    "loan_id": "L00156",
+    "customer_id": "C00698",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 1095695.65,
+    "interest_rate_pct": 14.2,
+    "loan_status": "closed",
+    "start_date": "2020-05-01"
+  },
+  {
+    "loan_id": "L00157",
+    "customer_id": "C00813",
+    "branch_id": "BR004",
+    "loan_type": "personal",
+    "principal_inr": 3232604.69,
+    "interest_rate_pct": 13.45,
+    "loan_status": "active",
+    "start_date": "2022-11-23"
+  },
+  {
+    "loan_id": "L00158",
+    "customer_id": "C00688",
+    "branch_id": "BR009",
+    "loan_type": "education",
+    "principal_inr": 2812321.42,
+    "interest_rate_pct": 16.12,
+    "loan_status": "active",
+    "start_date": "2025-07-15"
+  },
+  {
+    "loan_id": "L00159",
+    "customer_id": "C00130",
+    "branch_id": "BR007",
+    "loan_type": "personal",
+    "principal_inr": 3474177.38,
+    "interest_rate_pct": 10.71,
+    "loan_status": "active",
+    "start_date": "2021-07-17"
+  },
+  {
+    "loan_id": "L00160",
+    "customer_id": "C00898",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 3411247.51,
+    "interest_rate_pct": 12.26,
+    "loan_status": "closed",
+    "start_date": "2021-02-02"
+  },
+  {
+    "loan_id": "L00161",
+    "customer_id": "C00320",
+    "branch_id": "BR004",
+    "loan_type": "home",
+    "principal_inr": 3331464.24,
+    "interest_rate_pct": 8.87,
+    "loan_status": "active",
+    "start_date": "2020-02-17"
+  },
+  {
+    "loan_id": "L00162",
+    "customer_id": "C00669",
+    "branch_id": "BR003",
+    "loan_type": "home",
+    "principal_inr": 1484915.41,
+    "interest_rate_pct": 13.53,
+    "loan_status": "active",
+    "start_date": "2020-07-04"
+  },
+  {
+    "loan_id": "L00163",
+    "customer_id": "C00556",
+    "branch_id": "BR008",
+    "loan_type": "personal",
+    "principal_inr": 4431637.23,
+    "interest_rate_pct": 9.63,
+    "loan_status": "active",
+    "start_date": "2020-01-02"
+  },
+  {
+    "loan_id": "L00164",
+    "customer_id": "C00601",
+    "branch_id": "BR010",
+    "loan_type": "education",
+    "principal_inr": 4411477.55,
+    "interest_rate_pct": 12.04,
+    "loan_status": "active",
+    "start_date": "2020-05-31"
+  },
+  {
+    "loan_id": "L00165",
+    "customer_id": "C00773",
+    "branch_id": "BR007",
+    "loan_type": "home",
+    "principal_inr": 1946479.96,
+    "interest_rate_pct": 9.74,
+    "loan_status": "active",
+    "start_date": "2021-05-11"
+  },
+  {
+    "loan_id": "L00166",
+    "customer_id": "C00471",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 2200994.58,
+    "interest_rate_pct": 9.15,
+    "loan_status": "active",
+    "start_date": "2024-07-06"
+  },
+  {
+    "loan_id": "L00167",
+    "customer_id": "C00627",
+    "branch_id": "BR009",
+    "loan_type": "education",
+    "principal_inr": 1379270.68,
+    "interest_rate_pct": 15.49,
+    "loan_status": "active",
+    "start_date": "2022-08-26"
+  },
+  {
+    "loan_id": "L00168",
+    "customer_id": "C00899",
+    "branch_id": "BR004",
+    "loan_type": "vehicle",
+    "principal_inr": 1557419.34,
+    "interest_rate_pct": 10.3,
+    "loan_status": "active",
+    "start_date": "2025-03-01"
+  },
+  {
+    "loan_id": "L00169",
+    "customer_id": "C00582",
+    "branch_id": "BR006",
+    "loan_type": "vehicle",
+    "principal_inr": 2989794.97,
+    "interest_rate_pct": 10.81,
+    "loan_status": "closed",
+    "start_date": "2020-10-02"
+  },
+  {
+    "loan_id": "L00170",
+    "customer_id": "C00697",
+    "branch_id": "BR002",
+    "loan_type": "education",
+    "principal_inr": 3909925.83,
+    "interest_rate_pct": 10.15,
+    "loan_status": "under_review",
+    "start_date": "2023-06-21"
+  },
+  {
+    "loan_id": "L00171",
+    "customer_id": "C00666",
+    "branch_id": "BR002",
+    "loan_type": "vehicle",
+    "principal_inr": 4665168.37,
+    "interest_rate_pct": 10.98,
+    "loan_status": "active",
+    "start_date": "2023-10-03"
+  },
+  {
+    "loan_id": "L00172",
+    "customer_id": "C00876",
+    "branch_id": "BR002",
+    "loan_type": "personal",
+    "principal_inr": 416737.22,
+    "interest_rate_pct": 14.96,
+    "loan_status": "active",
+    "start_date": "2021-03-25"
+  },
+  {
+    "loan_id": "L00173",
+    "customer_id": "C00717",
+    "branch_id": "BR007",
+    "loan_type": "education",
+    "principal_inr": 4049479.06,
+    "interest_rate_pct": 10.22,
+    "loan_status": "active",
+    "start_date": "2024-01-12"
+  },
+  {
+    "loan_id": "L00174",
+    "customer_id": "C00403",
+    "branch_id": "BR002",
+    "loan_type": "home",
+    "principal_inr": 4947164.22,
+    "interest_rate_pct": 15.82,
+    "loan_status": "active",
+    "start_date": "2020-09-10"
+  },
+  {
+    "loan_id": "L00175",
+    "customer_id": "C00478",
+    "branch_id": "BR007",
+    "loan_type": "vehicle",
+    "principal_inr": 400446.07,
+    "interest_rate_pct": 15.4,
+    "loan_status": "active",
+    "start_date": "2020-08-20"
+  },
+  {
+    "loan_id": "L00176",
+    "customer_id": "C00657",
+    "branch_id": "BR007",
+    "loan_type": "vehicle",
+    "principal_inr": 214948.03,
+    "interest_rate_pct": 15.4,
+    "loan_status": "active",
+    "start_date": "2023-03-25"
+  },
+  {
+    "loan_id": "L00177",
+    "customer_id": "C00980",
+    "branch_id": "BR005",
+    "loan_type": "vehicle",
+    "principal_inr": 560002.27,
+    "interest_rate_pct": 14.72,
+    "loan_status": "active",
+    "start_date": "2021-12-02"
+  },
+  {
+    "loan_id": "L00178",
+    "customer_id": "C00494",
+    "branch_id": "BR003",
+    "loan_type": "vehicle",
+    "principal_inr": 3976745.92,
+    "interest_rate_pct": 15.54,
+    "loan_status": "active",
+    "start_date": "2020-11-04"
+  },
+  {
+    "loan_id": "L00179",
+    "customer_id": "C00113",
+    "branch_id": "BR007",
+    "loan_type": "education",
+    "principal_inr": 4047298.17,
+    "interest_rate_pct": 10.05,
+    "loan_status": "closed",
+    "start_date": "2025-05-02"
+  },
+  {
+    "loan_id": "L00180",
+    "customer_id": "C00167",
+    "branch_id": "BR005",
+    "loan_type": "personal",
+    "principal_inr": 3986605.29,
+    "interest_rate_pct": 10.34,
+    "loan_status": "active",
+    "start_date": "2025-07-21"
+  },
+  {
+    "loan_id": "L00181",
+    "customer_id": "C00308",
+    "branch_id": "BR009",
+    "loan_type": "vehicle",
+    "principal_inr": 3128120.99,
+    "interest_rate_pct": 14.28,
+    "loan_status": "under_review",
+    "start_date": "2022-04-24"
+  },
+  {
+    "loan_id": "L00182",
+    "customer_id": "C00938",
+    "branch_id": "BR008",
+    "loan_type": "vehicle",
+    "principal_inr": 2925975.91,
+    "interest_rate_pct": 14.45,
+    "loan_status": "active",
+    "start_date": "2024-02-12"
+  },
+  {
+    "loan_id": "L00183",
+    "customer_id": "C00807",
+    "branch_id": "BR009",
+    "loan_type": "personal",
+    "principal_inr": 3907791.49,
+    "interest_rate_pct": 9.36,
+    "loan_status": "active",
+    "start_date": "2025-08-18"
+  },
+  {
+    "loan_id": "L00184",
+    "customer_id": "C00501",
+    "branch_id": "BR002",
+    "loan_type": "education",
+    "principal_inr": 2975652.92,
+    "interest_rate_pct": 10.95,
+    "loan_status": "active",
+    "start_date": "2023-11-12"
+  },
+  {
+    "loan_id": "L00185",
+    "customer_id": "C00443",
+    "branch_id": "BR009",
+    "loan_type": "personal",
+    "principal_inr": 3764394.35,
+    "interest_rate_pct": 13.15,
+    "loan_status": "active",
+    "start_date": "2025-02-11"
+  },
+  {
+    "loan_id": "L00186",
+    "customer_id": "C00417",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 2388483.91,
+    "interest_rate_pct": 10.47,
+    "loan_status": "active",
+    "start_date": "2024-12-17"
+  },
+  {
+    "loan_id": "L00187",
+    "customer_id": "C00366",
+    "branch_id": "BR002",
+    "loan_type": "personal",
+    "principal_inr": 510215.67,
+    "interest_rate_pct": 14.21,
+    "loan_status": "active",
+    "start_date": "2024-09-29"
+  },
+  {
+    "loan_id": "L00188",
+    "customer_id": "C00511",
+    "branch_id": "BR007",
+    "loan_type": "personal",
+    "principal_inr": 564469.83,
+    "interest_rate_pct": 13.67,
+    "loan_status": "closed",
+    "start_date": "2024-11-09"
+  },
+  {
+    "loan_id": "L00189",
+    "customer_id": "C00152",
+    "branch_id": "BR010",
+    "loan_type": "vehicle",
+    "principal_inr": 4114271.52,
+    "interest_rate_pct": 12.81,
+    "loan_status": "under_review",
+    "start_date": "2025-03-20"
+  },
+  {
+    "loan_id": "L00190",
+    "customer_id": "C00643",
+    "branch_id": "BR003",
+    "loan_type": "education",
+    "principal_inr": 719056.72,
+    "interest_rate_pct": 10.69,
+    "loan_status": "active",
+    "start_date": "2024-05-15"
+  },
+  {
+    "loan_id": "L00191",
+    "customer_id": "C00614",
+    "branch_id": "BR010",
+    "loan_type": "education",
+    "principal_inr": 1597098.46,
+    "interest_rate_pct": 8.44,
+    "loan_status": "active",
+    "start_date": "2022-10-19"
+  },
+  {
+    "loan_id": "L00192",
+    "customer_id": "C00691",
+    "branch_id": "BR004",
+    "loan_type": "personal",
+    "principal_inr": 2017535.6,
+    "interest_rate_pct": 15.49,
+    "loan_status": "active",
+    "start_date": "2024-11-02"
+  },
+  {
+    "loan_id": "L00193",
+    "customer_id": "C00031",
+    "branch_id": "BR002",
+    "loan_type": "vehicle",
+    "principal_inr": 4711780.63,
+    "interest_rate_pct": 11.93,
+    "loan_status": "active",
+    "start_date": "2025-02-20"
+  },
+  {
+    "loan_id": "L00194",
+    "customer_id": "C00508",
+    "branch_id": "BR002",
+    "loan_type": "vehicle",
+    "principal_inr": 4638846.23,
+    "interest_rate_pct": 9.96,
+    "loan_status": "active",
+    "start_date": "2024-05-27"
+  },
+  {
+    "loan_id": "L00195",
+    "customer_id": "C00081",
+    "branch_id": "BR005",
+    "loan_type": "home",
+    "principal_inr": 4389990.67,
+    "interest_rate_pct": 15.54,
+    "loan_status": "active",
+    "start_date": "2023-06-19"
+  },
+  {
+    "loan_id": "L00196",
+    "customer_id": "C00087",
+    "branch_id": "BR009",
+    "loan_type": "vehicle",
+    "principal_inr": 560396.97,
+    "interest_rate_pct": 15.57,
+    "loan_status": "closed",
+    "start_date": "2022-10-29"
+  },
+  {
+    "loan_id": "L00197",
+    "customer_id": "C00843",
+    "branch_id": "BR001",
+    "loan_type": "vehicle",
+    "principal_inr": 4255340.14,
+    "interest_rate_pct": 9.72,
+    "loan_status": "active",
+    "start_date": "2022-06-24"
+  },
+  {
+    "loan_id": "L00198",
+    "customer_id": "C00863",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 4970957.09,
+    "interest_rate_pct": 11.15,
+    "loan_status": "active",
+    "start_date": "2022-02-19"
+  },
+  {
+    "loan_id": "L00199",
+    "customer_id": "C00713",
+    "branch_id": "BR001",
+    "loan_type": "vehicle",
+    "principal_inr": 3938263.36,
+    "interest_rate_pct": 9.13,
+    "loan_status": "active",
+    "start_date": "2023-02-16"
+  },
+  {
+    "loan_id": "L00200",
+    "customer_id": "C00346",
+    "branch_id": "BR004",
+    "loan_type": "personal",
+    "principal_inr": 3304116.84,
+    "interest_rate_pct": 8.33,
+    "loan_status": "active",
+    "start_date": "2020-11-09"
+  },
+  {
+    "loan_id": "L00201",
+    "customer_id": "C00480",
+    "branch_id": "BR005",
+    "loan_type": "personal",
+    "principal_inr": 3214265.93,
+    "interest_rate_pct": 12.99,
+    "loan_status": "active",
+    "start_date": "2021-10-29"
+  },
+  {
+    "loan_id": "L00202",
+    "customer_id": "C00171",
+    "branch_id": "BR008",
+    "loan_type": "home",
+    "principal_inr": 2610472.77,
+    "interest_rate_pct": 7.6,
+    "loan_status": "active",
+    "start_date": "2022-12-17"
+  },
+  {
+    "loan_id": "L00203",
+    "customer_id": "C00879",
+    "branch_id": "BR008",
+    "loan_type": "home",
+    "principal_inr": 325367.67,
+    "interest_rate_pct": 15.25,
+    "loan_status": "under_review",
+    "start_date": "2025-06-08"
+  },
+  {
+    "loan_id": "L00204",
+    "customer_id": "C00986",
+    "branch_id": "BR004",
+    "loan_type": "home",
+    "principal_inr": 3144844.21,
+    "interest_rate_pct": 14.8,
+    "loan_status": "active",
+    "start_date": "2021-06-13"
+  },
+  {
+    "loan_id": "L00205",
+    "customer_id": "C00026",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 3255092.78,
+    "interest_rate_pct": 9.59,
+    "loan_status": "active",
+    "start_date": "2022-11-26"
+  },
+  {
+    "loan_id": "L00206",
+    "customer_id": "C00050",
+    "branch_id": "BR010",
+    "loan_type": "education",
+    "principal_inr": 2070303.06,
+    "interest_rate_pct": 14.27,
+    "loan_status": "closed",
+    "start_date": "2024-12-20"
+  },
+  {
+    "loan_id": "L00207",
+    "customer_id": "C00088",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 4631658.29,
+    "interest_rate_pct": 14.95,
+    "loan_status": "active",
+    "start_date": "2021-05-17"
+  },
+  {
+    "loan_id": "L00208",
+    "customer_id": "C00021",
+    "branch_id": "BR010",
+    "loan_type": "education",
+    "principal_inr": 3780804.38,
+    "interest_rate_pct": 11.6,
+    "loan_status": "active",
+    "start_date": "2023-05-12"
+  },
+  {
+    "loan_id": "L00209",
+    "customer_id": "C00048",
+    "branch_id": "BR008",
+    "loan_type": "education",
+    "principal_inr": 3860967.38,
+    "interest_rate_pct": 9.77,
+    "loan_status": "under_review",
+    "start_date": "2020-10-27"
+  },
+  {
+    "loan_id": "L00210",
+    "customer_id": "C00985",
+    "branch_id": "BR007",
+    "loan_type": "personal",
+    "principal_inr": 4661110.82,
+    "interest_rate_pct": 10.01,
+    "loan_status": "active",
+    "start_date": "2021-01-10"
+  },
+  {
+    "loan_id": "L00211",
+    "customer_id": "C00139",
+    "branch_id": "BR008",
+    "loan_type": "education",
+    "principal_inr": 1128737.59,
+    "interest_rate_pct": 14.31,
+    "loan_status": "closed",
+    "start_date": "2023-04-27"
+  },
+  {
+    "loan_id": "L00212",
+    "customer_id": "C00696",
+    "branch_id": "BR003",
+    "loan_type": "education",
+    "principal_inr": 2703561.92,
+    "interest_rate_pct": 16.29,
+    "loan_status": "closed",
+    "start_date": "2022-02-14"
+  },
+  {
+    "loan_id": "L00213",
+    "customer_id": "C00490",
+    "branch_id": "BR009",
+    "loan_type": "education",
+    "principal_inr": 842215.0,
+    "interest_rate_pct": 8.75,
+    "loan_status": "active",
+    "start_date": "2020-11-27"
+  },
+  {
+    "loan_id": "L00214",
+    "customer_id": "C00280",
+    "branch_id": "BR001",
+    "loan_type": "education",
+    "principal_inr": 1671992.24,
+    "interest_rate_pct": 8.02,
+    "loan_status": "active",
+    "start_date": "2020-02-02"
+  },
+  {
+    "loan_id": "L00215",
+    "customer_id": "C00848",
+    "branch_id": "BR010",
+    "loan_type": "vehicle",
+    "principal_inr": 1111177.96,
+    "interest_rate_pct": 11.35,
+    "loan_status": "active",
+    "start_date": "2020-07-13"
+  },
+  {
+    "loan_id": "L00216",
+    "customer_id": "C00383",
+    "branch_id": "BR010",
+    "loan_type": "vehicle",
+    "principal_inr": 2772007.88,
+    "interest_rate_pct": 12.5,
+    "loan_status": "closed",
+    "start_date": "2023-10-17"
+  },
+  {
+    "loan_id": "L00217",
+    "customer_id": "C00196",
+    "branch_id": "BR005",
+    "loan_type": "home",
+    "principal_inr": 2440575.5,
+    "interest_rate_pct": 13.19,
+    "loan_status": "under_review",
+    "start_date": "2022-01-07"
+  },
+  {
+    "loan_id": "L00218",
+    "customer_id": "C00551",
+    "branch_id": "BR005",
+    "loan_type": "vehicle",
+    "principal_inr": 1911560.25,
+    "interest_rate_pct": 12.39,
+    "loan_status": "active",
+    "start_date": "2022-08-21"
+  },
+  {
+    "loan_id": "L00219",
+    "customer_id": "C00148",
+    "branch_id": "BR003",
+    "loan_type": "home",
+    "principal_inr": 3205304.0,
+    "interest_rate_pct": 11.82,
+    "loan_status": "closed",
+    "start_date": "2020-05-24"
+  },
+  {
+    "loan_id": "L00220",
+    "customer_id": "C00562",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 4682640.84,
+    "interest_rate_pct": 15.01,
+    "loan_status": "active",
+    "start_date": "2023-01-02"
+  },
+  {
+    "loan_id": "L00221",
+    "customer_id": "C00058",
+    "branch_id": "BR004",
+    "loan_type": "personal",
+    "principal_inr": 1321464.85,
+    "interest_rate_pct": 13.78,
+    "loan_status": "active",
+    "start_date": "2022-10-12"
+  },
+  {
+    "loan_id": "L00222",
+    "customer_id": "C00217",
+    "branch_id": "BR007",
+    "loan_type": "education",
+    "principal_inr": 3904567.9,
+    "interest_rate_pct": 9.58,
+    "loan_status": "active",
+    "start_date": "2023-03-01"
+  },
+  {
+    "loan_id": "L00223",
+    "customer_id": "C00350",
+    "branch_id": "BR005",
+    "loan_type": "home",
+    "principal_inr": 3379600.56,
+    "interest_rate_pct": 11.19,
+    "loan_status": "active",
+    "start_date": "2021-01-21"
+  },
+  {
+    "loan_id": "L00224",
+    "customer_id": "C00215",
+    "branch_id": "BR009",
+    "loan_type": "personal",
+    "principal_inr": 3765553.92,
+    "interest_rate_pct": 13.71,
+    "loan_status": "active",
+    "start_date": "2021-02-09"
+  },
+  {
+    "loan_id": "L00225",
+    "customer_id": "C00627",
+    "branch_id": "BR007",
+    "loan_type": "education",
+    "principal_inr": 3895455.99,
+    "interest_rate_pct": 11.08,
+    "loan_status": "active",
+    "start_date": "2023-07-15"
+  },
+  {
+    "loan_id": "L00226",
+    "customer_id": "C00683",
+    "branch_id": "BR009",
+    "loan_type": "personal",
+    "principal_inr": 4446327.57,
+    "interest_rate_pct": 10.7,
+    "loan_status": "active",
+    "start_date": "2021-11-12"
+  },
+  {
+    "loan_id": "L00227",
+    "customer_id": "C00927",
+    "branch_id": "BR009",
+    "loan_type": "personal",
+    "principal_inr": 945781.44,
+    "interest_rate_pct": 7.58,
+    "loan_status": "active",
+    "start_date": "2025-04-17"
+  },
+  {
+    "loan_id": "L00228",
+    "customer_id": "C00512",
+    "branch_id": "BR008",
+    "loan_type": "education",
+    "principal_inr": 1219083.74,
+    "interest_rate_pct": 12.29,
+    "loan_status": "active",
+    "start_date": "2022-01-08"
+  },
+  {
+    "loan_id": "L00229",
+    "customer_id": "C00593",
+    "branch_id": "BR009",
+    "loan_type": "vehicle",
+    "principal_inr": 4544052.81,
+    "interest_rate_pct": 11.55,
+    "loan_status": "active",
+    "start_date": "2021-07-27"
+  },
+  {
+    "loan_id": "L00230",
+    "customer_id": "C00218",
+    "branch_id": "BR007",
+    "loan_type": "home",
+    "principal_inr": 3377064.73,
+    "interest_rate_pct": 13.98,
+    "loan_status": "active",
+    "start_date": "2024-09-27"
+  },
+  {
+    "loan_id": "L00231",
+    "customer_id": "C00804",
+    "branch_id": "BR004",
+    "loan_type": "education",
+    "principal_inr": 3354277.64,
+    "interest_rate_pct": 8.77,
+    "loan_status": "active",
+    "start_date": "2023-11-11"
+  },
+  {
+    "loan_id": "L00232",
+    "customer_id": "C00834",
+    "branch_id": "BR005",
+    "loan_type": "education",
+    "principal_inr": 402769.34,
+    "interest_rate_pct": 8.15,
+    "loan_status": "closed",
+    "start_date": "2021-01-07"
+  },
+  {
+    "loan_id": "L00233",
+    "customer_id": "C00752",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 2705974.83,
+    "interest_rate_pct": 13.38,
+    "loan_status": "active",
+    "start_date": "2025-01-02"
+  },
+  {
+    "loan_id": "L00234",
+    "customer_id": "C00194",
+    "branch_id": "BR002",
+    "loan_type": "vehicle",
+    "principal_inr": 3662198.59,
+    "interest_rate_pct": 15.02,
+    "loan_status": "active",
+    "start_date": "2022-11-14"
+  },
+  {
+    "loan_id": "L00235",
+    "customer_id": "C00835",
+    "branch_id": "BR010",
+    "loan_type": "personal",
+    "principal_inr": 3240612.04,
+    "interest_rate_pct": 15.79,
+    "loan_status": "active",
+    "start_date": "2021-02-28"
+  },
+  {
+    "loan_id": "L00236",
+    "customer_id": "C00121",
+    "branch_id": "BR009",
+    "loan_type": "vehicle",
+    "principal_inr": 3512599.84,
+    "interest_rate_pct": 16.11,
+    "loan_status": "active",
+    "start_date": "2021-12-26"
+  },
+  {
+    "loan_id": "L00237",
+    "customer_id": "C00007",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 506138.91,
+    "interest_rate_pct": 13.18,
+    "loan_status": "active",
+    "start_date": "2021-02-19"
+  },
+  {
+    "loan_id": "L00238",
+    "customer_id": "C00684",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 2868406.84,
+    "interest_rate_pct": 11.2,
+    "loan_status": "active",
+    "start_date": "2021-09-24"
+  },
+  {
+    "loan_id": "L00239",
+    "customer_id": "C00064",
+    "branch_id": "BR002",
+    "loan_type": "vehicle",
+    "principal_inr": 3729303.1,
+    "interest_rate_pct": 10.42,
+    "loan_status": "active",
+    "start_date": "2025-04-27"
+  },
+  {
+    "loan_id": "L00240",
+    "customer_id": "C00803",
+    "branch_id": "BR004",
+    "loan_type": "home",
+    "principal_inr": 3871958.39,
+    "interest_rate_pct": 12.19,
+    "loan_status": "active",
+    "start_date": "2025-04-12"
+  },
+  {
+    "loan_id": "L00241",
+    "customer_id": "C00150",
+    "branch_id": "BR008",
+    "loan_type": "personal",
+    "principal_inr": 2622480.21,
+    "interest_rate_pct": 8.43,
+    "loan_status": "active",
+    "start_date": "2023-06-10"
+  },
+  {
+    "loan_id": "L00242",
+    "customer_id": "C00872",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 1011640.19,
+    "interest_rate_pct": 13.65,
+    "loan_status": "closed",
+    "start_date": "2023-03-26"
+  },
+  {
+    "loan_id": "L00243",
+    "customer_id": "C00762",
+    "branch_id": "BR001",
+    "loan_type": "vehicle",
+    "principal_inr": 1169976.28,
+    "interest_rate_pct": 7.51,
+    "loan_status": "active",
+    "start_date": "2025-09-05"
+  },
+  {
+    "loan_id": "L00244",
+    "customer_id": "C00103",
+    "branch_id": "BR006",
+    "loan_type": "vehicle",
+    "principal_inr": 3147601.16,
+    "interest_rate_pct": 14.97,
+    "loan_status": "active",
+    "start_date": "2024-02-02"
+  },
+  {
+    "loan_id": "L00245",
+    "customer_id": "C00701",
+    "branch_id": "BR003",
+    "loan_type": "home",
+    "principal_inr": 2278686.96,
+    "interest_rate_pct": 11.75,
+    "loan_status": "active",
+    "start_date": "2024-11-23"
+  },
+  {
+    "loan_id": "L00246",
+    "customer_id": "C00134",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 1172834.81,
+    "interest_rate_pct": 13.59,
+    "loan_status": "closed",
+    "start_date": "2024-08-15"
+  },
+  {
+    "loan_id": "L00247",
+    "customer_id": "C00493",
+    "branch_id": "BR002",
+    "loan_type": "vehicle",
+    "principal_inr": 1397207.36,
+    "interest_rate_pct": 8.17,
+    "loan_status": "active",
+    "start_date": "2021-07-28"
+  },
+  {
+    "loan_id": "L00248",
+    "customer_id": "C00464",
+    "branch_id": "BR005",
+    "loan_type": "personal",
+    "principal_inr": 175400.52,
+    "interest_rate_pct": 11.5,
+    "loan_status": "closed",
+    "start_date": "2024-04-21"
+  },
+  {
+    "loan_id": "L00249",
+    "customer_id": "C00457",
+    "branch_id": "BR005",
+    "loan_type": "home",
+    "principal_inr": 4704809.6,
+    "interest_rate_pct": 8.4,
+    "loan_status": "active",
+    "start_date": "2023-05-13"
+  },
+  {
+    "loan_id": "L00250",
+    "customer_id": "C00476",
+    "branch_id": "BR007",
+    "loan_type": "education",
+    "principal_inr": 2949884.39,
+    "interest_rate_pct": 14.9,
+    "loan_status": "active",
+    "start_date": "2023-11-11"
+  },
+  {
+    "loan_id": "L00251",
+    "customer_id": "C00586",
+    "branch_id": "BR007",
+    "loan_type": "home",
+    "principal_inr": 2246558.04,
+    "interest_rate_pct": 8.29,
+    "loan_status": "active",
+    "start_date": "2020-08-06"
+  },
+  {
+    "loan_id": "L00252",
+    "customer_id": "C00564",
+    "branch_id": "BR005",
+    "loan_type": "education",
+    "principal_inr": 1943942.75,
+    "interest_rate_pct": 13.81,
+    "loan_status": "closed",
+    "start_date": "2023-11-22"
+  },
+  {
+    "loan_id": "L00253",
+    "customer_id": "C00391",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 3446977.31,
+    "interest_rate_pct": 14.35,
+    "loan_status": "active",
+    "start_date": "2020-08-30"
+  },
+  {
+    "loan_id": "L00254",
+    "customer_id": "C00193",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 4040255.75,
+    "interest_rate_pct": 15.06,
+    "loan_status": "active",
+    "start_date": "2022-09-07"
+  },
+  {
+    "loan_id": "L00255",
+    "customer_id": "C00468",
+    "branch_id": "BR002",
+    "loan_type": "home",
+    "principal_inr": 4516834.4,
+    "interest_rate_pct": 13.95,
+    "loan_status": "active",
+    "start_date": "2022-02-05"
+  },
+  {
+    "loan_id": "L00256",
+    "customer_id": "C00389",
+    "branch_id": "BR001",
+    "loan_type": "education",
+    "principal_inr": 3734749.11,
+    "interest_rate_pct": 15.38,
+    "loan_status": "active",
+    "start_date": "2025-02-06"
+  },
+  {
+    "loan_id": "L00257",
+    "customer_id": "C00323",
+    "branch_id": "BR001",
+    "loan_type": "education",
+    "principal_inr": 3474197.66,
+    "interest_rate_pct": 12.7,
+    "loan_status": "active",
+    "start_date": "2021-08-16"
+  },
+  {
+    "loan_id": "L00258",
+    "customer_id": "C00165",
+    "branch_id": "BR002",
+    "loan_type": "education",
+    "principal_inr": 2556813.05,
+    "interest_rate_pct": 11.21,
+    "loan_status": "active",
+    "start_date": "2023-05-31"
+  },
+  {
+    "loan_id": "L00259",
+    "customer_id": "C00872",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 2582216.53,
+    "interest_rate_pct": 16.32,
+    "loan_status": "active",
+    "start_date": "2020-10-01"
+  },
+  {
+    "loan_id": "L00260",
+    "customer_id": "C00409",
+    "branch_id": "BR004",
+    "loan_type": "education",
+    "principal_inr": 2536414.47,
+    "interest_rate_pct": 16.07,
+    "loan_status": "active",
+    "start_date": "2024-10-04"
+  },
+  {
+    "loan_id": "L00261",
+    "customer_id": "C00901",
+    "branch_id": "BR004",
+    "loan_type": "personal",
+    "principal_inr": 2213429.59,
+    "interest_rate_pct": 12.42,
+    "loan_status": "active",
+    "start_date": "2022-09-02"
+  },
+  {
+    "loan_id": "L00262",
+    "customer_id": "C00325",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 1850945.9,
+    "interest_rate_pct": 8.96,
+    "loan_status": "active",
+    "start_date": "2025-07-10"
+  },
+  {
+    "loan_id": "L00263",
+    "customer_id": "C00849",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 3303144.86,
+    "interest_rate_pct": 12.04,
+    "loan_status": "closed",
+    "start_date": "2021-04-13"
+  },
+  {
+    "loan_id": "L00264",
+    "customer_id": "C00742",
+    "branch_id": "BR005",
+    "loan_type": "education",
+    "principal_inr": 1931195.3,
+    "interest_rate_pct": 14.77,
+    "loan_status": "active",
+    "start_date": "2025-09-17"
+  },
+  {
+    "loan_id": "L00265",
+    "customer_id": "C00038",
+    "branch_id": "BR003",
+    "loan_type": "education",
+    "principal_inr": 4076808.04,
+    "interest_rate_pct": 11.89,
+    "loan_status": "closed",
+    "start_date": "2023-03-31"
+  },
+  {
+    "loan_id": "L00266",
+    "customer_id": "C00417",
+    "branch_id": "BR002",
+    "loan_type": "education",
+    "principal_inr": 2338076.24,
+    "interest_rate_pct": 11.85,
+    "loan_status": "closed",
+    "start_date": "2024-07-25"
+  },
+  {
+    "loan_id": "L00267",
+    "customer_id": "C00903",
+    "branch_id": "BR005",
+    "loan_type": "home",
+    "principal_inr": 2618889.88,
+    "interest_rate_pct": 9.87,
+    "loan_status": "active",
+    "start_date": "2022-11-12"
+  },
+  {
+    "loan_id": "L00268",
+    "customer_id": "C00906",
+    "branch_id": "BR010",
+    "loan_type": "home",
+    "principal_inr": 799239.57,
+    "interest_rate_pct": 13.45,
+    "loan_status": "active",
+    "start_date": "2022-03-30"
+  },
+  {
+    "loan_id": "L00269",
+    "customer_id": "C00789",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 2617546.25,
+    "interest_rate_pct": 15.58,
+    "loan_status": "active",
+    "start_date": "2025-01-08"
+  },
+  {
+    "loan_id": "L00270",
+    "customer_id": "C00616",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 3934155.57,
+    "interest_rate_pct": 14.99,
+    "loan_status": "active",
+    "start_date": "2023-05-02"
+  },
+  {
+    "loan_id": "L00271",
+    "customer_id": "C00498",
+    "branch_id": "BR003",
+    "loan_type": "home",
+    "principal_inr": 4696976.26,
+    "interest_rate_pct": 11.41,
+    "loan_status": "closed",
+    "start_date": "2024-09-24"
+  },
+  {
+    "loan_id": "L00272",
+    "customer_id": "C00397",
+    "branch_id": "BR008",
+    "loan_type": "vehicle",
+    "principal_inr": 384192.23,
+    "interest_rate_pct": 11.38,
+    "loan_status": "active",
+    "start_date": "2024-05-07"
+  },
+  {
+    "loan_id": "L00273",
+    "customer_id": "C00469",
+    "branch_id": "BR001",
+    "loan_type": "personal",
+    "principal_inr": 4369683.31,
+    "interest_rate_pct": 15.3,
+    "loan_status": "under_review",
+    "start_date": "2025-05-24"
+  },
+  {
+    "loan_id": "L00274",
+    "customer_id": "C00309",
+    "branch_id": "BR010",
+    "loan_type": "home",
+    "principal_inr": 1519719.79,
+    "interest_rate_pct": 15.95,
+    "loan_status": "active",
+    "start_date": "2024-12-17"
+  },
+  {
+    "loan_id": "L00275",
+    "customer_id": "C00691",
+    "branch_id": "BR006",
+    "loan_type": "home",
+    "principal_inr": 1746780.44,
+    "interest_rate_pct": 9.48,
+    "loan_status": "active",
+    "start_date": "2022-02-25"
+  },
+  {
+    "loan_id": "L00276",
+    "customer_id": "C00218",
+    "branch_id": "BR007",
+    "loan_type": "home",
+    "principal_inr": 4529364.39,
+    "interest_rate_pct": 10.14,
+    "loan_status": "under_review",
+    "start_date": "2025-06-29"
+  },
+  {
+    "loan_id": "L00277",
+    "customer_id": "C00941",
+    "branch_id": "BR002",
+    "loan_type": "vehicle",
+    "principal_inr": 424911.39,
+    "interest_rate_pct": 16.12,
+    "loan_status": "active",
+    "start_date": "2022-01-23"
+  },
+  {
+    "loan_id": "L00278",
+    "customer_id": "C00899",
+    "branch_id": "BR008",
+    "loan_type": "home",
+    "principal_inr": 1242137.22,
+    "interest_rate_pct": 14.17,
+    "loan_status": "active",
+    "start_date": "2025-09-02"
+  },
+  {
+    "loan_id": "L00279",
+    "customer_id": "C00627",
+    "branch_id": "BR002",
+    "loan_type": "personal",
+    "principal_inr": 1914179.54,
+    "interest_rate_pct": 10.25,
+    "loan_status": "active",
+    "start_date": "2023-01-01"
+  },
+  {
+    "loan_id": "L00280",
+    "customer_id": "C00353",
+    "branch_id": "BR006",
+    "loan_type": "education",
+    "principal_inr": 3242063.87,
+    "interest_rate_pct": 11.43,
+    "loan_status": "under_review",
+    "start_date": "2022-10-09"
+  },
+  {
+    "loan_id": "L00281",
+    "customer_id": "C00584",
+    "branch_id": "BR005",
+    "loan_type": "home",
+    "principal_inr": 2703828.29,
+    "interest_rate_pct": 12.64,
+    "loan_status": "active",
+    "start_date": "2023-09-20"
+  },
+  {
+    "loan_id": "L00282",
+    "customer_id": "C00520",
+    "branch_id": "BR005",
+    "loan_type": "personal",
+    "principal_inr": 2469107.04,
+    "interest_rate_pct": 10.82,
+    "loan_status": "active",
+    "start_date": "2025-01-24"
+  },
+  {
+    "loan_id": "L00283",
+    "customer_id": "C00619",
+    "branch_id": "BR003",
+    "loan_type": "personal",
+    "principal_inr": 2348211.59,
+    "interest_rate_pct": 15.46,
+    "loan_status": "active",
+    "start_date": "2021-09-09"
+  },
+  {
+    "loan_id": "L00284",
+    "customer_id": "C00262",
+    "branch_id": "BR007",
+    "loan_type": "education",
+    "principal_inr": 1807318.86,
+    "interest_rate_pct": 10.33,
+    "loan_status": "closed",
+    "start_date": "2024-04-17"
+  },
+  {
+    "loan_id": "L00285",
+    "customer_id": "C00211",
+    "branch_id": "BR004",
+    "loan_type": "education",
+    "principal_inr": 643499.15,
+    "interest_rate_pct": 15.86,
+    "loan_status": "active",
+    "start_date": "2022-04-02"
+  },
+  {
+    "loan_id": "L00286",
+    "customer_id": "C00327",
+    "branch_id": "BR002",
+    "loan_type": "education",
+    "principal_inr": 201956.18,
+    "interest_rate_pct": 12.47,
+    "loan_status": "closed",
+    "start_date": "2024-09-01"
+  },
+  {
+    "loan_id": "L00287",
+    "customer_id": "C00321",
+    "branch_id": "BR001",
+    "loan_type": "home",
+    "principal_inr": 2365388.6,
+    "interest_rate_pct": 9.33,
+    "loan_status": "active",
+    "start_date": "2024-12-04"
+  },
+  {
+    "loan_id": "L00288",
+    "customer_id": "C00405",
+    "branch_id": "BR002",
+    "loan_type": "personal",
+    "principal_inr": 1669394.47,
+    "interest_rate_pct": 10.09,
+    "loan_status": "active",
+    "start_date": "2021-02-25"
+  },
+  {
+    "loan_id": "L00289",
+    "customer_id": "C00439",
+    "branch_id": "BR010",
+    "loan_type": "vehicle",
+    "principal_inr": 1681044.58,
+    "interest_rate_pct": 14.73,
+    "loan_status": "active",
+    "start_date": "2022-11-26"
+  },
+  {
+    "loan_id": "L00290",
+    "customer_id": "C00323",
+    "branch_id": "BR006",
+    "loan_type": "vehicle",
+    "principal_inr": 853097.13,
+    "interest_rate_pct": 13.2,
+    "loan_status": "active",
+    "start_date": "2021-06-30"
+  },
+  {
+    "loan_id": "L00291",
+    "customer_id": "C00286",
+    "branch_id": "BR005",
+    "loan_type": "education",
+    "principal_inr": 1761714.7,
+    "interest_rate_pct": 9.33,
+    "loan_status": "active",
+    "start_date": "2025-01-07"
+  },
+  {
+    "loan_id": "L00292",
+    "customer_id": "C00646",
+    "branch_id": "BR010",
+    "loan_type": "personal",
+    "principal_inr": 3321187.93,
+    "interest_rate_pct": 8.31,
+    "loan_status": "closed",
+    "start_date": "2021-08-29"
+  },
+  {
+    "loan_id": "L00293",
+    "customer_id": "C00919",
+    "branch_id": "BR010",
+    "loan_type": "personal",
+    "principal_inr": 1034420.71,
+    "interest_rate_pct": 11.85,
+    "loan_status": "under_review",
+    "start_date": "2022-01-07"
+  },
+  {
+    "loan_id": "L00294",
+    "customer_id": "C00376",
+    "branch_id": "BR010",
+    "loan_type": "education",
+    "principal_inr": 2691916.49,
+    "interest_rate_pct": 16.24,
+    "loan_status": "active",
+    "start_date": "2024-04-03"
+  },
+  {
+    "loan_id": "L00295",
+    "customer_id": "C00428",
+    "branch_id": "BR001",
+    "loan_type": "home",
+    "principal_inr": 4283951.9,
+    "interest_rate_pct": 8.27,
+    "loan_status": "active",
+    "start_date": "2024-06-21"
+  },
+  {
+    "loan_id": "L00296",
+    "customer_id": "C00363",
+    "branch_id": "BR002",
+    "loan_type": "home",
+    "principal_inr": 1764013.61,
+    "interest_rate_pct": 15.73,
+    "loan_status": "active",
+    "start_date": "2024-01-31"
+  },
+  {
+    "loan_id": "L00297",
+    "customer_id": "C00379",
+    "branch_id": "BR009",
+    "loan_type": "home",
+    "principal_inr": 4017526.93,
+    "interest_rate_pct": 12.39,
+    "loan_status": "active",
+    "start_date": "2020-07-28"
+  },
+  {
+    "loan_id": "L00298",
+    "customer_id": "C00426",
+    "branch_id": "BR007",
+    "loan_type": "home",
+    "principal_inr": 1809706.16,
+    "interest_rate_pct": 15.14,
+    "loan_status": "under_review",
+    "start_date": "2025-06-03"
+  },
+  {
+    "loan_id": "L00299",
+    "customer_id": "C00492",
+    "branch_id": "BR003",
+    "loan_type": "home",
+    "principal_inr": 979610.21,
+    "interest_rate_pct": 11.43,
+    "loan_status": "active",
+    "start_date": "2023-01-24"
+  },
+  {
+    "loan_id": "L00300",
+    "customer_id": "C00751",
+    "branch_id": "BR004",
+    "loan_type": "home",
+    "principal_inr": 4589589.7,
+    "interest_rate_pct": 15.64,
+    "loan_status": "active",
+    "start_date": "2022-10-03"
+  }
+]
